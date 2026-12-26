@@ -1,0 +1,22 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:tendering
+    a skos:ConceptScheme ;
+    skos:prefLabel "Tendering"@en ;
+    skos:definition "How a tender procedure runs: its lots, its notices, its type, and the bids."@en .
+
+tender:notice-codes
+    a rdfs:Datatype ;
+    rdfs:label "Notice codes"@en,
+        "Aankondigingscodes"@nl ;
+    skos:definition "The three letters that TenderNed gives to each kind of notice."@en ;
+    rdfs:isDefinedBy tender:tendering .
+
+tender:procedure-names
+    a rdfs:Datatype ;
+    rdfs:label "Procedure names"@en,
+        "Procedurenamen"@nl ;
+    skos:definition "The names that TenderNed's open data uses for a procedure type. Some changed over the years."@en ;
+    rdfs:isDefinedBy tender:tendering .

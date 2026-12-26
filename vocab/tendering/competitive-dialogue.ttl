@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix procedure-type: <http://publications.europa.eu/resource/authority/procurement-procedure-type/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:competitive-dialogue
+    a skos:Concept ;
+    skos:prefLabel "Competitive dialogue"@en,
+        "Concurrentiegerichte dialoog"@nl ;
+    skos:definition "A procedure type in which the buyer discusses possible solutions with selected companies before they make their final bid."@en,
+        "Een soort procedure waarbij de aanbestedende dienst mogelijke oplossingen bespreekt met geselecteerde bedrijven, voordat die hun definitieve inschrijving doen."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:exactMatch procedure-type:comp-dial ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Concurrentiegerichte dialoog"^^tender:procedure-names .

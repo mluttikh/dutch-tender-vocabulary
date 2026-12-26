@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:number-of-winners
+    a skos:Concept ;
+    skos:prefLabel "Number of winners"@en,
+        "Aantal winnaars"@nl ;
+    skos:definition "How many suppliers won a lot."@en,
+        "Hoeveel leveranciers een perceel hebben gewonnen."@nl ;
+    skos:related tender:award,
+        tender:supplier ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    adms:status admsstatus:UnderDevelopment .

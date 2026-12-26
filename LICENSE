@@ -1,0 +1,12 @@
+Dutch Tender Vocabulary, (c) 2026 the contributors of mluttikh/dutch-tender-vocabulary
+
+This vocabulary is licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The folder external has names from the vocabularies of others, which this license doesn't cover:
+- external/epo.ttl: from the eProcurement Ontology (ePO) 5.2.0, https://github.com/OP-TED/ePO,
+  (c) European Union, 2014, under the EUPL 1.2 (external/EUPL-1.2.txt).
+- external/procedure-type.ttl: from the EU Vocabularies of the Publications Office of the European Union,
+  http://publications.europa.eu/resource/authority/procurement-procedure-type, (c) European Union.
+- external/org.ttl: from the Organization Ontology of the W3C, https://www.w3.org/TR/vocab-org/,
+  in the public domain (PDDL 1.0).

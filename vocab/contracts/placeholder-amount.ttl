@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:placeholder-amount
+    a skos:Concept ;
+    skos:prefLabel "Placeholder amount"@en,
+        "Symbolisch bedrag"@nl ;
+    skos:altLabel "dummy amount"@en ;
+    skos:definition "An amount, such as 1 euro, that was only entered because the form asked for one."@en,
+        "Een bedrag, zoals 1 euro, dat alleen is ingevuld omdat het formulier erom vroeg."@nl ;
+    cmns-av:usageNote "Treat a placeholder amount as unknown, not as zero, because the real amount was only left out."@en ;
+    skos:related tender:award-value,
+        tender:estimated-value ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    adms:status admsstatus:UnderDevelopment .

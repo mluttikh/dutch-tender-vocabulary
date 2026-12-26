@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tenderid: <https://mluttikh.github.io/dutch-tender-vocabulary/id/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tenderid:innovation-partnership
+    a owl:NamedIndividual,
+        tendero:ProcedureType ;
+    rdfs:label "Innovation partnership"@en,
+        "Innovatiepartnerschap"@nl ;
+    skos:definition "A procedure type in which the buyer has something developed that isn't on the market yet, and buys the result from the same company."@en,
+        "Een soort procedure waarin de aanbestedende dienst iets laat ontwikkelen dat nog niet op de markt is, en het resultaat koopt van hetzelfde bedrijf."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:innovation-partnership ;
+    rdfs:isDefinedBy tender:tendering .

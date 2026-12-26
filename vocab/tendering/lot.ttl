@@ -1,0 +1,22 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:lot
+    a skos:Concept ;
+    skos:prefLabel "Lot"@en,
+        "Perceel"@nl ;
+    skos:hiddenLabel "kavel"@en ;
+    skos:definition "A part of what is bought in a tender procedure, for which companies can bid separately."@en,
+        "Een deel van wat in een aanbesteding wordt ingekocht, waarop bedrijven apart kunnen inschrijven."@nl ;
+    skos:scopeNote "A tender procedure that isn't divided counts as one with a single lot."@en,
+        "Een aanbesteding die niet is verdeeld, telt als een aanbesteding met één perceel."@nl ;
+    skos:related tender:award,
+        tender:bid,
+        tender:tender-procedure ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:Lot ;
+    adms:status admsstatus:UnderDevelopment .

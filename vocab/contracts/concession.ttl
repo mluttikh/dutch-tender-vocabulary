@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:concession
+    a skos:Concept ;
+    skos:prefLabel "Concession"@en,
+        "Concessieovereenkomst"@nl ;
+    skos:altLabel "concessie"@nl ;
+    skos:definition "A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that."@en,
+        "Een overeenkomst waarin de leverancier een werk of dienst mag exploiteren, aan het gebruik verdient en daarvan ook het risico draagt."@nl ;
+    skos:broader tender:contract ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:ConcessionContract ;
+    adms:status admsstatus:UnderDevelopment .

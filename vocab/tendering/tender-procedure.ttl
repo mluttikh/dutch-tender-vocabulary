@@ -1,0 +1,25 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:tender-procedure
+    a skos:Concept ;
+    skos:prefLabel "Tender procedure"@en,
+        "Aanbesteding"@nl ;
+    skos:altLabel "procurement procedure"@en,
+        "aanbestedingsprocedure"@nl ;
+    skos:hiddenLabel "tender"@en ;
+    skos:definition "The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract."@en,
+        "De stappen waarmee een aanbestedende dienst bekendmaakt wat die nodig heeft, inschrijvingen ontvangt en kiest wie de opdracht krijgt."@nl ;
+    cmns-av:usageNote "Count tender procedures, not notices, for how many tenders there were, because one procedure can have several notices."@en ;
+    skos:related tender:buyer,
+        tender:lot,
+        tender:notice,
+        tender:procedure-type ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:Procedure ;
+    adms:status admsstatus:UnderDevelopment .

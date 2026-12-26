@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix procedure-type: <http://publications.europa.eu/resource/authority/procurement-procedure-type/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:innovation-partnership
+    a skos:Concept ;
+    skos:prefLabel "Innovation partnership"@en,
+        "Innovatiepartnerschap"@nl ;
+    skos:definition "A procedure type in which the buyer has something developed that isn't on the market yet, and buys the result from the same company."@en,
+        "Een soort procedure waarin de aanbestedende dienst iets laat ontwikkelen dat nog niet op de markt is, en het resultaat koopt van hetzelfde bedrijf."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:exactMatch procedure-type:innovation ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Innovatiepartnerschap"^^tender:procedure-names .

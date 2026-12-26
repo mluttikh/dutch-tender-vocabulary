@@ -1,0 +1,21 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:framework-agreement
+    a skos:Concept ;
+    skos:prefLabel "Framework agreement"@en,
+        "Raamovereenkomst"@nl ;
+    skos:altLabel "framework contract"@en,
+        "raamcontract"@nl ;
+    skos:definition "A contract that sets the terms for orders that a buyer can place later, in a fixed period, without saying how many there will be."@en,
+        "Een overeenkomst met de voorwaarden voor opdrachten die een aanbestedende dienst later kan geven, binnen een vaste periode, zonder te zeggen hoeveel het er worden."@nl ;
+    skos:scopeNote "Unlike a dynamic purchasing system, it is closed to new suppliers once it is signed."@en,
+        "Anders dan een dynamisch aankoopsysteem is het na de ondertekening gesloten voor nieuwe leveranciers."@nl ;
+    skos:broader tender:contract ;
+    skos:related tender:framework-maximum ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:FrameworkAgreement ;
+    adms:status admsstatus:UnderDevelopment .

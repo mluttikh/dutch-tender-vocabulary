@@ -1,0 +1,21 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:notice
+    a skos:Concept ;
+    skos:prefLabel "Notice"@en,
+        "Aankondiging"@nl ;
+    skos:altLabel "publication"@en,
+        "publicatie"@nl ;
+    skos:definition "An official publication about a tender procedure, such as its start, a correction or its result."@en,
+        "Een officiële publicatie over een aanbesteding, zoals de start, een rectificatie of het resultaat."@nl ;
+    cmns-av:usageNote "Count notices for how much was published, not for how many tenders there were, because one tender procedure can have several."@en ;
+    skos:related tender:tender-procedure ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:Notice ;
+    adms:status admsstatus:UnderDevelopment .

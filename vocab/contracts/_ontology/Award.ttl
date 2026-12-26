@@ -1,0 +1,37 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tendero:Award
+    a owl:Class ;
+    rdfs:label "Award"@en,
+        "Gunning"@nl ;
+    skos:definition "The buyer's choice of one supplier for one lot."@en,
+        "De keuze van een aanbestedende dienst voor één leverancier voor één perceel."@nl ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass tendero:Bid ;
+        owl:onProperty tendero:acceptsBid ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ],
+        [
+            a owl:Restriction ;
+            owl:onClass tendero:Lot ;
+            owl:onProperty tendero:forLot ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+        ],
+        [
+            a owl:Restriction ;
+            owl:onClass tendero:Supplier ;
+            owl:onProperty tendero:awardedTo ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+        ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:award ;
+    rdfs:isDefinedBy tender:contracts .

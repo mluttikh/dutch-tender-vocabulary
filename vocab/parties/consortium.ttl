@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:consortium
+    a skos:Concept ;
+    skos:prefLabel "Consortium"@en,
+        "Combinatie"@nl ;
+    skos:altLabel "samenwerkingsverband"@nl ;
+    skos:definition "A group of organizations that makes one bid together."@en,
+        "Een groep organisaties die samen één inschrijving doet."@nl ;
+    skos:broader tender:bidder ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch epo:OrganisationGroup ;
+    adms:status admsstatus:UnderDevelopment .

@@ -1,0 +1,15 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:correction-notice
+    a skos:Concept ;
+    skos:prefLabel "Correction notice"@en,
+        "Rectificatie"@nl ;
+    skos:definition "A notice that changes or adds to an earlier notice of the same tender procedure."@en,
+        "Een aankondiging die een eerdere aankondiging van dezelfde aanbesteding wijzigt of aanvult."@nl ;
+    skos:broader tender:notice ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "REC"^^tender:notice-codes .

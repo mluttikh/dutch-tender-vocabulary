@@ -1,0 +1,23 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:supplier
+    a skos:Concept ;
+    skos:prefLabel "Supplier"@en,
+        "Leverancier"@nl ;
+    skos:altLabel "contractor"@en,
+        "winner"@en,
+        "opdrachtnemer"@nl ;
+    skos:definition "A bidder that won a lot."@en,
+        "Een inschrijver die een perceel heeft gewonnen."@nl ;
+    skos:scopeNote "The source only names the bidders that won."@en,
+        "De bron noemt alleen de inschrijvers die hebben gewonnen."@nl ;
+    skos:broader tender:bidder ;
+    skos:related tender:award,
+        tender:contract ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch epo:Winner ;
+    adms:status admsstatus:UnderDevelopment .

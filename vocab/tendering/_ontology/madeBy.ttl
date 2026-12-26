@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:madeBy
+    a owl:ObjectProperty ;
+    rdfs:label "made by"@en,
+        "gedaan door"@nl ;
+    skos:definition "The organization that made the bid."@en,
+        "De organisatie die de inschrijving deed."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf tendero:madeBid ;
+    rdfs:domain tendero:Bid ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:Organization .

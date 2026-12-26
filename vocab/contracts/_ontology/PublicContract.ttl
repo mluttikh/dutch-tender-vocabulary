@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:PublicContract
+    a owl:Class ;
+    rdfs:label "Public contract"@en,
+        "Overheidsopdracht"@nl ;
+    skos:definition "A contract in which a buyer pays a supplier for works, goods or services."@en,
+        "Een overeenkomst waarin een aanbestedende dienst een leverancier betaalt voor werken, leveringen of diensten."@nl ;
+    rdfs:subClassOf tendero:Contract ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:public-contract ;
+    owl:disjointWith tendero:Concession ;
+    rdfs:isDefinedBy tender:contracts .

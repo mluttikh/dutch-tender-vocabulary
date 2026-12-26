@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:number-of-bids
+    a skos:Concept ;
+    skos:prefLabel "Number of bids"@en,
+        "Aantal inschrijvingen"@nl ;
+    skos:definition "How many bids a buyer received for a lot."@en,
+        "Hoeveel inschrijvingen een aanbestedende dienst voor een perceel heeft ontvangen."@nl ;
+    skos:scopeNote "TenderNed calls this field \"requests\", but it counts bids. Open procedures have it too, and nobody asks to take part in those."@en,
+        "TenderNed noemt dit veld \"requests\", maar het telt inschrijvingen. Openbare procedures hebben het ook, en daar vraagt niemand om deel te nemen."@nl ;
+    skos:related tender:bid,
+        tender:lot ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:hasReceivedTenders ;
+    adms:status admsstatus:UnderDevelopment .

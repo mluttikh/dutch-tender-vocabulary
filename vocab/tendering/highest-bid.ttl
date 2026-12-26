@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:highest-bid
+    a skos:Concept ;
+    skos:prefLabel "Highest bid"@en,
+        "Hoogste inschrijving"@nl ;
+    skos:definition "The highest amount for which a company offered to deliver a lot."@en,
+        "Het hoogste bedrag waarvoor een bedrijf aanbood een perceel te leveren."@nl ;
+    skos:related tender:bid,
+        tender:lowest-bid ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .

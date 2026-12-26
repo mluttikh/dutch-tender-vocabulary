@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:bidForLot
+    a owl:ObjectProperty ;
+    rdfs:label "bid for lot"@en,
+        "inschrijving op perceel"@nl ;
+    skos:definition "A lot that the bid offers to deliver."@en,
+        "Een perceel dat de inschrijving aanbiedt te leveren."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Bid ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:Lot .

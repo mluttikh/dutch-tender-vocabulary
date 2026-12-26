@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:isLotOf
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is lot of"@en,
+        "is perceel van"@nl ;
+    skos:definition "The tender procedure that the lot is a part of."@en,
+        "De aanbesteding waarvan het perceel een deel is."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf tendero:hasLot ;
+    rdfs:domain tendero:Lot ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:TenderProcedure .

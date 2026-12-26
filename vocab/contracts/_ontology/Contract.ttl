@@ -1,0 +1,23 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:Contract
+    a owl:Class ;
+    rdfs:label "Contract"@en,
+        "Overeenkomst"@nl ;
+    skos:definition "An agreement between a buyer and a supplier with binding promises on both sides."@en,
+        "Een afspraak tussen een aanbestedende dienst en een leverancier waarin beide zich ergens toe verplichten."@nl ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty tendero:resultOfAward ;
+        owl:someValuesFrom tendero:Award
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:contract ;
+    rdfs:isDefinedBy tender:contracts .

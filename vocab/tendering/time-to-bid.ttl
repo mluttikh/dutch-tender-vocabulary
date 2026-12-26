@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:time-to-bid
+    a skos:Concept ;
+    skos:prefLabel "Time to bid"@en,
+        "Inschrijftermijn"@nl ;
+    skos:definition "The time between the contract notice and the last day on which a company can send in its bid."@en,
+        "De tijd tussen de aankondiging van de opdracht en de laatste dag waarop een bedrijf kan inschrijven."@nl ;
+    skos:related tender:contract-notice,
+        tender:submission-deadline ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .

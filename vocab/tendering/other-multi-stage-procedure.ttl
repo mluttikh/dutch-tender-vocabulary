@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix procedure-type: <http://publications.europa.eu/resource/authority/procurement-procedure-type/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:other-multi-stage-procedure
+    a skos:Concept ;
+    skos:prefLabel "Other procedure in several stages"@en,
+        "Andere procedure in meerdere fasen"@nl ;
+    skos:definition "A procedure type with rules that the buyer sets itself, in which only companies that got through an earlier stage can send a bid."@en,
+        "Een soort procedure met regels die de aanbestedende dienst zelf bepaalt, waarin alleen bedrijven die een eerdere fase doorkwamen kunnen inschrijven."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch procedure-type:oth-mult ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Andere procedure in meerdere fasen"^^tender:procedure-names .

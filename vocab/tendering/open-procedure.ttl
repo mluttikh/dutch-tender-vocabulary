@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix procedure-type: <http://publications.europa.eu/resource/authority/procurement-procedure-type/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:open-procedure
+    a skos:Concept ;
+    skos:prefLabel "Open procedure"@en,
+        "Openbare procedure"@nl ;
+    skos:definition "A procedure type in which any interested company can bid at once."@en,
+        "Een soort procedure waarbij elk geïnteresseerd bedrijf meteen kan inschrijven."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:exactMatch procedure-type:open ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Openbaar"^^tender:procedure-names .

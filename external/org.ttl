@@ -1,0 +1,226 @@
+# The names of the Organization Ontology of the W3C, https://www.w3.org/TR/vocab-org/, without its definitions.
+# It is in the public domain: https://opendatacommons.org/licenses/pddl/1-0/
+
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+org:ChangeEvent
+    a owl:Class,
+        rdfs:Class ;
+    rdfs:label "Change Event"@en .
+
+org:FormalOrganization
+    a owl:Class,
+        rdfs:Class ;
+    rdfs:label "Formal Organization"@en .
+
+org:Membership
+    a owl:Class,
+        rdfs:Class ;
+    rdfs:label "Membership"@en .
+
+org:Organization
+    a owl:Class,
+        rdfs:Class ;
+    rdfs:label "Organization"@en .
+
+org:OrganizationalCollaboration
+    a owl:Class,
+        rdfs:Class ;
+    rdfs:label "Endeavour"@en .
+
+org:OrganizationalUnit
+    a owl:Class,
+        rdfs:Class ;
+    rdfs:label "OrganizationalUnit"@en .
+
+org:Post
+    a owl:Class,
+        rdfs:Class ;
+    rdfs:label "Post"@en .
+
+org:Role
+    a owl:Class,
+        rdfs:Class ;
+    rdfs:label "Role"@en .
+
+org:Site
+    a owl:Class,
+        rdfs:Class ;
+    rdfs:label "Site"@en .
+
+org:basedAt
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "based At"@en .
+
+org:changedBy
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "changed by"@en .
+
+org:classification
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "classification"@en .
+
+org:hasMember
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "has member"@en .
+
+org:hasMembership
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "membership"@en .
+
+org:hasPost
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "post"@en .
+
+org:hasPrimarySite
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "primary Site"@en .
+
+org:hasRegisteredSite
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "registered Site"@en .
+
+org:hasSite
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "has site"@en .
+
+org:hasSubOrganization
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "has SubOrganization"@en .
+
+org:hasUnit
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "has Unit"@en .
+
+org:headOf
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "head of"@en .
+
+org:heldBy
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "held by"@en .
+
+org:holds
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "holds"@en .
+
+org:identifier
+    a owl:DatatypeProperty,
+        rdf:Property ;
+    rdfs:label "identifier"@en .
+
+org:linkedTo
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "linked to"@en .
+
+org:location
+    a owl:DatatypeProperty,
+        rdf:Property ;
+    rdfs:label "location"@en .
+
+org:member
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "member"@en .
+
+org:memberDuring
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "member During"@en .
+
+org:memberOf
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "member of"@en .
+
+org:organization
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "organization"@en .
+
+org:originalOrganization
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "original organization"@en .
+
+org:postIn
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "post in"@en .
+
+org:purpose
+    a rdf:Property ;
+    rdfs:label "purpose"@en .
+
+org:remuneration
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "remuneration"@en .
+
+org:reportsTo
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "reports to"@en .
+
+org:resultedFrom
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "resulted from"@en .
+
+org:resultingOrganization
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "resulted in"@en .
+
+org:role
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "role"@en .
+
+org:roleProperty
+    a owl:AnnotationProperty,
+        rdf:Property ;
+    rdfs:label "role (property)"@en .
+
+org:siteAddress
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "site Address"@en .
+
+org:siteOf
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "site Of"@en .
+
+org:subOrganizationOf
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "subOrganization of"@en .
+
+org:transitiveSubOrganizationOf
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "transitive sub-organization"@en .
+
+org:unitOf
+    a owl:ObjectProperty,
+        rdf:Property ;
+    rdfs:label "unit Of"@en .

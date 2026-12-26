@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:lowest-bid
+    a skos:Concept ;
+    skos:prefLabel "Lowest bid"@en,
+        "Laagste inschrijving"@nl ;
+    skos:definition "The lowest amount for which a company offered to deliver a lot."@en,
+        "Het laagste bedrag waarvoor een bedrijf aanbood een perceel te leveren."@nl ;
+    skos:related tender:bid,
+        tender:highest-bid ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .

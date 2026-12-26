@@ -1,0 +1,16 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:small-or-medium-enterprise
+    a skos:Concept ;
+    skos:prefLabel "Small or medium-sized enterprise"@en,
+        "Midden- en kleinbedrijf"@nl ;
+    skos:altLabel "SME"@en,
+        "mkb"@nl ;
+    skos:definition "A company with fewer than 250 people, and with a yearly turnover or balance sheet below the limits of the European Union."@en,
+        "Een bedrijf met minder dan 250 medewerkers en met een jaaromzet of balanstotaal onder de grenzen van de Europese Unie."@nl ;
+    skos:broader tender:organization ;
+    skos:inScheme tender:parties ;
+    adms:status admsstatus:UnderDevelopment .

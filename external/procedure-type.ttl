@@ -1,0 +1,52 @@
+# The names of the procedure types that this vocabulary links to, in English and Dutch.
+# From the EU Vocabularies of the Publications Office of the European Union, (c) European Union:
+# http://publications.europa.eu/resource/authority/procurement-procedure-type
+# Changed on 26 December 2026: only these names were kept.
+
+@prefix procedure-type: <http://publications.europa.eu/resource/authority/procurement-procedure-type/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+procedure-type:comp-dial
+    a skos:Concept ;
+    skos:prefLabel "Competitive dialogue"@en,
+        "Concurrentiegerichte dialoog"@nl .
+
+procedure-type:comp-tend
+    a skos:Concept ;
+    skos:prefLabel "Competitive tendering (article 5(3) of Regulation 1370/2007)"@en,
+        "Openbare aanbesteding (artikel 5, lid 3, van Verordening (EG) nr. 1370/2007)"@nl .
+
+procedure-type:innovation
+    a skos:Concept ;
+    skos:prefLabel "Innovation partnership"@en,
+        "Innovatiepartnerschap"@nl .
+
+procedure-type:neg-w-call
+    a skos:Concept ;
+    skos:prefLabel "Negotiated with prior publication of a call for competition / competitive with negotiation"@en,
+        "Onderhandelingsprocedure met voorafgaande oproep tot mededinging / mededingingsprocedure met onderhandeling"@nl .
+
+procedure-type:neg-wo-call
+    a skos:Concept ;
+    skos:prefLabel "Negotiated without prior call for competition"@en,
+        "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging"@nl .
+
+procedure-type:open
+    a skos:Concept ;
+    skos:prefLabel "Open"@en,
+        "Openbaar"@nl .
+
+procedure-type:oth-mult
+    a skos:Concept ;
+    skos:prefLabel "Other multiple stage procedure"@en,
+        "Andere procedure in meerdere fasen"@nl .
+
+procedure-type:oth-single
+    a skos:Concept ;
+    skos:prefLabel "Other single stage procedure"@en,
+        "Andere procedure in één fase"@nl .
+
+procedure-type:restricted
+    a skos:Concept ;
+    skos:prefLabel "Restricted"@en,
+        "Niet-openbaar"@nl .

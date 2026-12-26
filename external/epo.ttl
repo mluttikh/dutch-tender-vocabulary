@@ -1,0 +1,120 @@
+# The names of the classes and properties of the eProcurement Ontology (ePO) that this vocabulary links to.
+# From ePO 5.2.0, https://github.com/OP-TED/ePO, (c) European Union, 2014.
+# Licensed under the EUPL 1.2: the text is in EUPL-1.2.txt, beside this file.
+# Changed on 26 December 2026: only these names and what each one is were kept, not the definitions.
+
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+epo:AwardCriterion
+    a owl:Class ;
+    skos:prefLabel "Award Criterion"@en .
+
+epo:Buyer
+    a owl:Class ;
+    skos:prefLabel "Buyer"@en .
+
+epo:CompetitionNotice
+    a owl:Class ;
+    skos:prefLabel "Competition Notice"@en .
+
+epo:ConcessionContract
+    a owl:Class ;
+    skos:prefLabel "Concession Contract"@en .
+
+epo:Contract
+    a owl:Class ;
+    skos:prefLabel "Contract"@en .
+
+epo:ContractModificationNotice
+    a owl:Class ;
+    skos:prefLabel "Contract Modification Notice"@en .
+
+epo:DynamicPurchaseSystemTechnique
+    a owl:Class ;
+    skos:prefLabel "Dynamic Purchase System Technique"@en .
+
+epo:FrameworkAgreement
+    a owl:Class ;
+    skos:prefLabel "Framework Agreement"@en .
+
+epo:Lot
+    a owl:Class ;
+    skos:prefLabel "Lot"@en .
+
+epo:Notice
+    a owl:Class ;
+    skos:prefLabel "Notice"@en .
+
+epo:OrganisationGroup
+    a owl:Class ;
+    skos:prefLabel "Organisation Group"@en .
+
+epo:PlanningNotice
+    a owl:Class ;
+    skos:prefLabel "Planning Notice"@en .
+
+epo:PreMarketConsultationNotice
+    a owl:Class ;
+    skos:prefLabel "Pre Market Consultation Notice"@en .
+
+epo:Procedure
+    a owl:Class ;
+    skos:prefLabel "Procedure"@en .
+
+epo:ResultNotice
+    a owl:Class ;
+    skos:prefLabel "Result Notice"@en .
+
+epo:Subcontractor
+    a owl:Class ;
+    skos:prefLabel "Subcontractor"@en .
+
+epo:Tender
+    a owl:Class ;
+    skos:prefLabel "Tender"@en .
+
+epo:TenderAwardOutcome
+    a owl:Class ;
+    skos:prefLabel "Tender Award Outcome"@en .
+
+epo:Tenderer
+    a owl:Class ;
+    skos:prefLabel "Tenderer"@en .
+
+epo:Winner
+    a owl:Class ;
+    skos:prefLabel "Winner"@en .
+
+epo:hasAwardDecisionDate
+    a owl:DatatypeProperty ;
+    skos:prefLabel "has Award Decision Date"@en .
+
+epo:hasAwardedValue
+    a owl:ObjectProperty ;
+    skos:prefLabel "has Awarded Value"@en .
+
+epo:hasContractConclusionDate
+    a owl:DatatypeProperty ;
+    skos:prefLabel "has Contract Conclusion Date"@en .
+
+epo:hasEstimatedValue
+    a owl:ObjectProperty ;
+    skos:prefLabel "has Estimated Value"@en .
+
+epo:hasFrameworkAgreementMaximumValue
+    a owl:ObjectProperty ;
+    skos:prefLabel "has Framework Agreement Maximum Value"@en .
+
+epo:hasProcedureType
+    a owl:ObjectProperty ;
+    skos:prefLabel "has Procedure Type"@en .
+
+epo:hasReceiptTenderDeadline
+    a owl:DatatypeProperty ;
+    skos:prefLabel "has Receipt Tender Deadline"@en .
+
+epo:hasReceivedTenders
+    a owl:DatatypeProperty ;
+    skos:prefLabel "has Received Tenders"@en .

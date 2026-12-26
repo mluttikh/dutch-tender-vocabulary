@@ -1,0 +1,13 @@
+# What the module Parties must be able to answer.
+- question: Which organizations are a buyer in one tender procedure and a supplier in another?
+  phrasings:
+    - "Who both buys and sells?"
+    - "Welke organisaties zijn zowel aanbestedende dienst als leverancier?"
+  onboarding: true
+- question: Which kinds of bidder are there?
+
+# What the ontology must say itself. Buyer and Supplier are roles, so one organization can have both.
+- test: Every Buyer is an Organization
+- test: Every Supplier is an Organization
+- test: Every Supplier is a Bidder
+- test: No Organization is a Lot

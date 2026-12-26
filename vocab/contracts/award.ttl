@@ -1,0 +1,21 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:award
+    a skos:Concept ;
+    skos:prefLabel "Award"@en,
+        "Gunning"@nl ;
+    skos:definition "The buyer's choice of one supplier for one lot."@en,
+        "De keuze van een aanbestedende dienst voor één leverancier voor één perceel."@nl ;
+    skos:scopeNote "A lot that is awarded to three suppliers has three awards."@en,
+        "Een perceel dat aan drie leveranciers wordt gegund, heeft drie gunningen."@nl ;
+    skos:related tender:contract,
+        tender:lot,
+        tender:supplier ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:TenderAwardOutcome ;
+    adms:status admsstatus:UnderDevelopment .

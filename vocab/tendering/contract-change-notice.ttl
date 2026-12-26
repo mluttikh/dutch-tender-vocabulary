@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:contract-change-notice
+    a skos:Concept ;
+    skos:prefLabel "Contract change notice"@en,
+        "Aankondiging van een wijziging"@nl ;
+    skos:altLabel "contract modification notice"@en ;
+    skos:definition "A notice that a contract was changed after it was signed."@en,
+        "Een aankondiging dat een overeenkomst na de ondertekening is gewijzigd."@nl ;
+    skos:broader tender:notice ;
+    skos:related tender:contract ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:ContractModificationNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "AAW"^^tender:notice-codes .

@@ -1,0 +1,1317 @@
+{
+ "@context": "https://mluttikh.github.io/termloom/schemas/binding-manifest-1.context.json",
+ "format": "binding-manifest/1",
+ "source": {
+  "name": "dutch-tender-mart",
+  "title": "Dutch tender mart",
+  "version": "0.1.0",
+  "sources": [
+   {
+    "title": "TenderNed",
+    "url": "https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen"
+   },
+   {
+    "title": "CPV and NUTS, Publications Office of the European Union",
+    "url": "https://op.europa.eu/en/web/eu-vocabularies"
+   }
+  ],
+  "engine": "duckdb",
+  "schema": "mart",
+  "repository": "https://github.com/mluttikh/dutch-tender-mart",
+  "site": "https://mluttikh.github.io/dutch-tender-mart/",
+  "producer": "varda"
+ },
+ "ontologies": [
+  {
+   "name": "tender",
+   "title": "Dutch Tender Vocabulary",
+   "site": "https://mluttikh.github.io/dutch-tender-vocabulary/"
+  }
+ ],
+ "tables": [
+  {
+   "name": "mart.bridge_product_tree",
+   "model": "ProductTree",
+   "role": "bridge",
+   "title": "Product tree",
+   "description": "The tree of product codes flattened: a row for each code and every code above it, and one for each code and itself. With it, a sum for a broad code holds everything below it.",
+   "page": "tables/product-tree.html",
+   "grain": [
+    "above_key",
+    "product_key"
+   ],
+   "grain_statement": "one row per product code per code above it, itself included",
+   "unbound": "technical",
+   "columns": [
+    {
+     "name": "above_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/product-tree.html#above_key",
+     "joins": "mart.dim_product_code",
+     "on": "product_code_key"
+    },
+    {
+     "name": "product_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/product-tree.html#product_key",
+     "joins": "mart.dim_product_code",
+     "on": "product_code_key"
+    },
+    {
+     "name": "depth",
+     "type": "integer",
+     "required": true,
+     "role": "attribute",
+     "description": "Steps from the upper code down. 0 for itself.",
+     "page": "tables/product-tree.html#depth"
+    }
+   ]
+  },
+  {
+   "name": "mart.bridge_tender_region",
+   "model": "TenderRegion",
+   "role": "bridge",
+   "title": "Tender region",
+   "description": "Where the work is done or the goods are delivered. Most tenders name one region, and some name up to sixteen.",
+   "page": "tables/tender-region.html",
+   "grain": [
+    "tender_key",
+    "region_key"
+   ],
+   "grain_statement": "one row per tender per region",
+   "unbound": "out_of_scope",
+   "columns": [
+    {
+     "name": "tender_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/tender-region.html#tender_key",
+     "joins": "mart.dim_tender",
+     "on": "tender_key"
+    },
+    {
+     "name": "region_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/tender-region.html#region_key",
+     "joins": "mart.dim_region",
+     "on": "region_key"
+    },
+    {
+     "name": "region_share",
+     "type": "decimal",
+     "required": true,
+     "role": "measure",
+     "description": "An equal part for each region of the tender. Multiply by it to count a tender once. How the work is really divided isn't known.",
+     "page": "tables/tender-region.html#region_share",
+     "unit": "ratio",
+     "additivity": "non_additive",
+     "unbound": "technical"
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_date",
+   "model": "Date",
+   "role": "dimension",
+   "title": "Date",
+   "description": "The calendar, one row per day from the first to the last date in the mart.",
+   "page": "tables/date.html",
+   "unbound": "out_of_scope",
+   "columns": [
+    {
+     "name": "date_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key",
+     "description": "The day as a number, as in 20251031."
+    },
+    {
+     "name": "calendar_date",
+     "type": "date",
+     "required": true,
+     "role": "natural_key",
+     "description": "The day this row describes.",
+     "page": "tables/date.html#calendar_date"
+    },
+    {
+     "name": "calendar_year",
+     "type": "integer",
+     "required": true,
+     "role": "attribute",
+     "page": "tables/date.html#calendar_year"
+    },
+    {
+     "name": "calendar_month",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The month with its year, as in 2025-10.",
+     "page": "tables/date.html#calendar_month"
+    },
+    {
+     "name": "day_of_week",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The day's English name, as in Monday.",
+     "page": "tables/date.html#day_of_week"
+    },
+    {
+     "name": "is_weekend",
+     "type": "boolean",
+     "required": true,
+     "role": "attribute",
+     "description": "Whether it is a Saturday or a Sunday.",
+     "page": "tables/date.html#is_weekend"
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_lot",
+   "model": "Lot",
+   "role": "dimension",
+   "title": "Lot",
+   "description": "A part of a tender that has its own bids and its own winner. Most tenders have one.",
+   "page": "tables/lot.html",
+   "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+   "columns": [
+    {
+     "name": "lot_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key"
+    },
+    {
+     "name": "lot_number",
+     "type": "integer",
+     "required": true,
+     "role": "natural_key",
+     "page": "tables/lot.html#lot_number"
+    },
+    {
+     "name": "lot_title",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The title in the latest notice.",
+     "page": "tables/lot.html#lot_title",
+     "is": "http://purl.org/dc/terms/title"
+    },
+    {
+     "name": "tender_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The tender that the lot is a part of.",
+     "page": "tables/lot.html#tender_key",
+     "joins": "mart.dim_tender",
+     "on": "tender_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/isLotOf"
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_organization",
+   "model": "Organization",
+   "role": "dimension",
+   "title": "Organization",
+   "description": "A buyer or a supplier. TenderNed numbers its buyers itself, and suppliers have a number of the Chamber of Commerce (KvK). So an organization that both buys and sells has two rows.",
+   "page": "tables/organization.html",
+   "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+   "columns": [
+    {
+     "name": "organization_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key"
+    },
+    {
+     "name": "organization_id",
+     "type": "string",
+     "required": true,
+     "role": "natural_key",
+     "description": "The kind of number with the number, as in kvk:30046822. Without a number it is the name, as in name:Trigon Deutschland GmbH.",
+     "page": "tables/organization.html#organization_id",
+     "is": "http://purl.org/dc/terms/identifier"
+    },
+    {
+     "name": "organization_name",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The name in the latest notice.",
+     "page": "tables/organization.html#organization_name",
+     "is": "http://purl.org/dc/terms/title"
+    },
+    {
+     "name": "number_kind",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "page": "tables/organization.html#number_kind",
+     "codes": "NumberKind"
+    },
+    {
+     "name": "organization_number",
+     "type": "string",
+     "required": false,
+     "role": "attribute",
+     "description": "The number as the notice has it, without spaces around it. Empty if it has none.",
+     "page": "tables/organization.html#organization_number"
+    },
+    {
+     "name": "buyer_kind",
+     "type": "string",
+     "required": false,
+     "role": "attribute",
+     "description": "Only for buyers.",
+     "page": "tables/organization.html#buyer_kind",
+     "codes": "BuyerKind"
+    },
+    {
+     "name": "buyer_activity",
+     "type": "string",
+     "required": false,
+     "role": "attribute",
+     "description": "What the buyer mainly does, as in Onderwijs (education). Only for buyers.",
+     "page": "tables/organization.html#buyer_activity"
+    },
+    {
+     "name": "is_sme",
+     "type": "boolean",
+     "required": false,
+     "role": "attribute",
+     "description": "Whether the latest notice calls the supplier a small or medium-sized enterprise. A notice only says yes, so no can also mean that nobody filled it in. Empty for buyers.",
+     "page": "tables/organization.html#is_sme",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/small-or-medium-enterprise",
+       "match": "close"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_product_code",
+   "model": "ProductCode",
+   "role": "dimension",
+   "title": "Product code",
+   "description": "A kind of works, goods or services in the CPV, the list of the European Union that buyers classify their tenders with.",
+   "page": "tables/product-code.html",
+   "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+   "columns": [
+    {
+     "name": "product_code_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key"
+    },
+    {
+     "name": "cpv_code",
+     "type": "string",
+     "required": true,
+     "role": "natural_key",
+     "description": "The code without its check digit, as in 98392000.",
+     "page": "tables/product-code.html#cpv_code",
+     "is": "http://purl.org/dc/terms/identifier"
+    },
+    {
+     "name": "product_name",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The English name.",
+     "page": "tables/product-code.html#product_name",
+     "is": "http://purl.org/dc/terms/title"
+    },
+    {
+     "name": "product_name_nl",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The Dutch name.",
+     "page": "tables/product-code.html#product_name_nl"
+    },
+    {
+     "name": "parent_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "The code one level up. Empty at the top.",
+     "page": "tables/product-code.html#parent_key",
+     "joins": "mart.dim_product_code",
+     "on": "product_code_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBroaderCode"
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_region",
+   "model": "Region",
+   "role": "dimension",
+   "title": "Region",
+   "description": "A region of the NUTS, the European division of countries into regions. NL is the whole country, NL3 a part of it, NL36 a province and NL366 an area in it.",
+   "page": "tables/region.html",
+   "unbound": "out_of_scope",
+   "columns": [
+    {
+     "name": "region_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key"
+    },
+    {
+     "name": "region_code",
+     "type": "string",
+     "required": true,
+     "role": "natural_key",
+     "description": "As in NL366.",
+     "page": "tables/region.html#region_code"
+    },
+    {
+     "name": "region_name",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "page": "tables/region.html#region_name"
+    },
+    {
+     "name": "region_level",
+     "type": "integer",
+     "required": true,
+     "role": "attribute",
+     "description": "0 for a country, 3 for the smallest areas.",
+     "page": "tables/region.html#region_level"
+    },
+    {
+     "name": "part_of_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "The region it is a part of. Empty for a country.",
+     "page": "tables/region.html#part_of_key",
+     "joins": "mart.dim_region",
+     "on": "region_key"
+    }
+   ]
+  },
+  {
+   "name": "mart.dim_tender",
+   "model": "Tender",
+   "role": "dimension",
+   "title": "Tender",
+   "description": "A tender, as its latest notice describes it. A tender keeps its number from the first plan to the last correction.",
+   "page": "tables/tender.html",
+   "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure",
+   "columns": [
+    {
+     "name": "tender_key",
+     "type": "integer",
+     "required": true,
+     "role": "surrogate_key"
+    },
+    {
+     "name": "tender_number",
+     "type": "string",
+     "required": true,
+     "role": "natural_key",
+     "description": "TenderNed's own number, as in ocds-1l04xe-504476.",
+     "page": "tables/tender.html#tender_number",
+     "is": "http://purl.org/dc/terms/identifier"
+    },
+    {
+     "name": "tender_title",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "page": "tables/tender.html#tender_title",
+     "is": "http://purl.org/dc/terms/title"
+    },
+    {
+     "name": "procedure_type",
+     "type": "string",
+     "required": false,
+     "role": "attribute",
+     "description": "Empty for a market consultation, and for most plans.",
+     "page": "tables/tender.html#procedure_type",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProcedureType",
+     "codes": "ProcedureCode"
+    },
+    {
+     "name": "category",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "page": "tables/tender.html#category",
+     "codes": "CategoryCode"
+    },
+    {
+     "name": "contract_kind",
+     "type": "string",
+     "required": false,
+     "role": "attribute",
+     "description": "Empty where the notice says that it isn't available.",
+     "page": "tables/tender.html#contract_kind",
+     "codes": "ContractKind"
+    },
+    {
+     "name": "is_european",
+     "type": "boolean",
+     "required": true,
+     "role": "attribute",
+     "description": "Whether the tender is above the amount from which the European rules hold.",
+     "page": "tables/tender.html#is_european"
+    },
+    {
+     "name": "legal_basis",
+     "type": "string",
+     "required": true,
+     "role": "attribute",
+     "description": "The Dutch law or rules it follows.",
+     "page": "tables/tender.html#legal_basis"
+    }
+   ]
+  },
+  {
+   "name": "mart.fct_award",
+   "model": "Award",
+   "role": "fact",
+   "title": "Award",
+   "description": "A supplier that won a lot, with the contract that followed. If several notices award the lot, the latest one counts.",
+   "page": "tables/award.html",
+   "grain": [
+    "lot_key",
+    "supplier_key",
+    "award_sequence"
+   ],
+   "grain_statement": "one row per lot per supplier, or more when a notice names the supplier twice for the lot",
+   "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+   "columns": [
+    {
+     "name": "published_on_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The day of the award notice.",
+     "page": "tables/award.html#published_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key"
+    },
+    {
+     "name": "awarded_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "Many notices don't say.",
+     "page": "tables/award.html#awarded_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedOn"
+    },
+    {
+     "name": "signed_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "Empty if the notice doesn't say, or if it isn't clear which contract is this one.",
+     "page": "tables/award.html#signed_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/signedOn",
+       "match": "related"
+      }
+     ]
+    },
+    {
+     "name": "lot_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/award.html#lot_key",
+     "joins": "mart.dim_lot",
+     "on": "lot_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/forLot"
+    },
+    {
+     "name": "tender_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/award.html#tender_key",
+     "joins": "mart.dim_tender",
+     "on": "tender_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/isLotOf",
+     "of": {
+      "column": "lot_key",
+      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+     }
+    },
+    {
+     "name": "buyer_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/award.html#buyer_key",
+     "joins": "mart.dim_organization",
+     "on": "organization_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer",
+     "of": {
+      "column": "tender_key",
+      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+     }
+    },
+    {
+     "name": "supplier_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/award.html#supplier_key",
+     "joins": "mart.dim_organization",
+     "on": "organization_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedTo"
+    },
+    {
+     "name": "product_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The product code of the lot.",
+     "page": "tables/award.html#product_key",
+     "joins": "mart.dim_product_code",
+     "on": "product_code_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProductCode",
+     "of": {
+      "column": "lot_key",
+      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+     }
+    },
+    {
+     "name": "notice_number",
+     "type": "integer",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "The award notice.",
+     "page": "tables/award.html#notice_number"
+    },
+    {
+     "name": "award_sequence",
+     "type": "integer",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "1, unless the notice names the supplier more than once for the lot.",
+     "page": "tables/award.html#award_sequence"
+    },
+    {
+     "name": "currency",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "description": "The currency of the amount. Empty without one.",
+     "page": "tables/award.html#currency",
+     "codes": "CurrencyCode"
+    },
+    {
+     "name": "has_placeholder",
+     "type": "boolean",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "Whether the notice has an amount of 1 or less, which was only entered because the form asks for one.",
+     "page": "tables/award.html#has_placeholder",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/placeholder-amount",
+       "match": "exact"
+      }
+     ]
+    },
+    {
+     "name": "award_value",
+     "type": "decimal",
+     "required": false,
+     "role": "measure",
+     "description": "What the supplier won the lot for, without VAT, as the notice gives it. Many notices repeat the value of the whole lot for each of its winners. So add up the lots of one supplier, but take lot_value of LotResult for a total. Empty where the notice gives none, or an amount of 1 or less.",
+     "page": "tables/award.html#award_value",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasAwardValue",
+     "unit_from": "currency",
+     "additivity": "semi_additive",
+     "not_summed_over": [
+      "supplier_key",
+      "currency"
+     ],
+     "aggregate": "max"
+    }
+   ]
+  },
+  {
+   "name": "mart.fct_lot_result",
+   "model": "LotResult",
+   "role": "fact",
+   "title": "Lot result",
+   "description": "The result of a lot: how many bids there were, and between which amounts. If several notices award the lot, the latest one counts.",
+   "page": "tables/lot-result.html",
+   "grain": [
+    "lot_key"
+   ],
+   "grain_statement": "one row per awarded lot",
+   "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+   "columns": [
+    {
+     "name": "published_on_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The day of the award notice.",
+     "page": "tables/lot-result.html#published_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key"
+    },
+    {
+     "name": "lot_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/lot-result.html#lot_key",
+     "joins": "mart.dim_lot",
+     "on": "lot_key"
+    },
+    {
+     "name": "tender_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/lot-result.html#tender_key",
+     "joins": "mart.dim_tender",
+     "on": "tender_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/isLotOf",
+     "of": {
+      "column": "lot_key",
+      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+     }
+    },
+    {
+     "name": "buyer_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/lot-result.html#buyer_key",
+     "joins": "mart.dim_organization",
+     "on": "organization_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer",
+     "of": {
+      "column": "tender_key",
+      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+     }
+    },
+    {
+     "name": "product_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The product code of the lot.",
+     "page": "tables/lot-result.html#product_key",
+     "joins": "mart.dim_product_code",
+     "on": "product_code_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProductCode",
+     "of": {
+      "column": "lot_key",
+      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+     }
+    },
+    {
+     "name": "notice_number",
+     "type": "integer",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "The award notice.",
+     "page": "tables/lot-result.html#notice_number"
+    },
+    {
+     "name": "currency",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "description": "The currency of the amounts. Empty without any.",
+     "page": "tables/lot-result.html#currency",
+     "codes": "CurrencyCode"
+    },
+    {
+     "name": "number_of_bids",
+     "type": "integer",
+     "required": false,
+     "role": "measure",
+     "description": "Empty where the notice doesn't say.",
+     "page": "tables/lot-result.html#number_of_bids",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/numberOfBids",
+     "unit": "count",
+     "additivity": "additive"
+    },
+    {
+     "name": "number_of_winners",
+     "type": "integer",
+     "required": true,
+     "role": "measure",
+     "description": "The suppliers that got an award.",
+     "page": "tables/lot-result.html#number_of_winners",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-winners",
+       "match": "exact"
+      }
+     ],
+     "unit": "count",
+     "additivity": "additive"
+    },
+    {
+     "name": "lot_value",
+     "type": "decimal",
+     "required": false,
+     "role": "measure",
+     "description": "What the lot was won for by all winners together, without VAT. If they all have the same amount, it is taken for the value of the whole lot and counted once. Otherwise it is their sum. Some notices give the value of the whole tender with each lot, and a sum counts that more than once. Empty where no winner has an amount.",
+     "page": "tables/lot-result.html#lot_value",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value",
+       "match": "close"
+      }
+     ],
+     "unit_from": "currency",
+     "additivity": "additive",
+     "not_summed_over": [
+      "currency"
+     ]
+    },
+    {
+     "name": "lowest_bid",
+     "type": "decimal",
+     "required": false,
+     "role": "measure",
+     "description": "The lowest valid bid. Few notices have it.",
+     "page": "tables/lot-result.html#lowest_bid",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/lowest-bid",
+       "match": "exact"
+      }
+     ],
+     "unit_from": "currency",
+     "additivity": "non_additive",
+     "not_summed_over": [
+      "currency"
+     ]
+    },
+    {
+     "name": "highest_bid",
+     "type": "decimal",
+     "required": false,
+     "role": "measure",
+     "description": "The highest valid bid. Few notices have it.",
+     "page": "tables/lot-result.html#highest_bid",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/highest-bid",
+       "match": "exact"
+      }
+     ],
+     "unit_from": "currency",
+     "additivity": "non_additive",
+     "not_summed_over": [
+      "currency"
+     ]
+    },
+    {
+     "name": "framework_maximum",
+     "type": "decimal",
+     "required": false,
+     "role": "measure",
+     "description": "The most that can be ordered from all winners of the lot together. Some notices give the maximum of the whole tender with each lot, and a sum counts that more than once. Empty for an amount of 1 or less.",
+     "page": "tables/lot-result.html#framework_maximum",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasFrameworkMaximum",
+     "unit_from": "currency",
+     "additivity": "additive",
+     "not_summed_over": [
+      "currency"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "mart.fct_notice",
+   "model": "Notice",
+   "role": "fact",
+   "title": "Notice",
+   "description": "A notice that a buyer published on TenderNed. It has no numbers, so count the rows.",
+   "page": "tables/notice.html",
+   "grain": [
+    "notice_number"
+   ],
+   "grain_statement": "one row per notice",
+   "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+   "columns": [
+    {
+     "name": "published_on_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/notice.html#published_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/publishedOn"
+    },
+    {
+     "name": "tender_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/notice.html#tender_key",
+     "joins": "mart.dim_tender",
+     "on": "tender_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/aboutProcedure"
+    },
+    {
+     "name": "buyer_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/notice.html#buyer_key",
+     "joins": "mart.dim_organization",
+     "on": "organization_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer",
+     "of": {
+      "column": "tender_key",
+      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+     }
+    },
+    {
+     "name": "product_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The main product code.",
+     "page": "tables/notice.html#product_key",
+     "joins": "mart.dim_product_code",
+     "on": "product_code_key",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMainProductCode",
+       "match": "related"
+      }
+     ]
+    },
+    {
+     "name": "notice_number",
+     "type": "integer",
+     "required": true,
+     "role": "degenerate_dimension",
+     "page": "tables/notice.html#notice_number",
+     "is": "http://purl.org/dc/terms/identifier"
+    },
+    {
+     "name": "notice_kind",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "page": "tables/notice.html#notice_kind",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice",
+       "match": "exact"
+      }
+     ],
+     "codes": "NoticeCode"
+    },
+    {
+     "name": "sent_by",
+     "type": "string",
+     "required": false,
+     "role": "degenerate_dimension",
+     "description": "The other platform that the notice came from, as in Mercell. Empty if it was filled in on TenderNed.",
+     "page": "tables/notice.html#sent_by"
+    }
+   ]
+  },
+  {
+   "name": "mart.fct_tender_progress",
+   "model": "TenderProgress",
+   "role": "fact",
+   "title": "Tender progress",
+   "description": "How far a tender has got. A row changes with each new notice. Only what was published in the years of this mart is known, so an older tender can lack its first steps.",
+   "page": "tables/tender-progress.html",
+   "grain": [
+    "tender_key"
+   ],
+   "grain_statement": "one row per tender",
+   "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure",
+   "columns": [
+    {
+     "name": "tender_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/tender-progress.html#tender_key",
+     "joins": "mart.dim_tender",
+     "on": "tender_key"
+    },
+    {
+     "name": "buyer_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "page": "tables/tender-progress.html#buyer_key",
+     "joins": "mart.dim_organization",
+     "on": "organization_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer"
+    },
+    {
+     "name": "product_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The main product code.",
+     "page": "tables/tender-progress.html#product_key",
+     "joins": "mart.dim_product_code",
+     "on": "product_code_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMainProductCode"
+    },
+    {
+     "name": "first_notice_on_key",
+     "type": "integer",
+     "required": true,
+     "role": "foreign_key",
+     "description": "The first notice of any kind.",
+     "page": "tables/tender-progress.html#first_notice_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key"
+    },
+    {
+     "name": "announced_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "The first contract notice.",
+     "page": "tables/tender-progress.html#announced_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key"
+    },
+    {
+     "name": "bids_due_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "As the latest notice has it.",
+     "page": "tables/tender-progress.html#bids_due_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/bidsDueOn"
+    },
+    {
+     "name": "award_published_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "The first award notice.",
+     "page": "tables/tender-progress.html#award_published_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key"
+    },
+    {
+     "name": "stopped_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "The latest early termination notice. It can be about some of the lots only.",
+     "page": "tables/tender-progress.html#stopped_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key"
+    },
+    {
+     "name": "number_of_notices",
+     "type": "integer",
+     "required": true,
+     "role": "measure",
+     "description": "The notices in this mart.",
+     "page": "tables/tender-progress.html#number_of_notices",
+     "unit": "count",
+     "additivity": "additive",
+     "unbound": "technical"
+    },
+    {
+     "name": "number_of_lots",
+     "type": "integer",
+     "required": true,
+     "role": "measure",
+     "description": "The lots in the latest notice. 0 for a notice without lots.",
+     "page": "tables/tender-progress.html#number_of_lots",
+     "unit": "count",
+     "additivity": "additive",
+     "unbound": "technical"
+    },
+    {
+     "name": "days_to_bid",
+     "type": "integer",
+     "required": false,
+     "role": "measure",
+     "description": "From the first contract notice to the day the bids are due. Empty without either.",
+     "page": "tables/tender-progress.html#days_to_bid",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-bid",
+       "match": "exact"
+      }
+     ],
+     "unit": "day",
+     "additivity": "non_additive"
+    }
+   ]
+  }
+ ],
+ "code_lists": [
+  {
+   "name": "BuyerKind",
+   "codes": [
+    {
+     "code": "Regionale of plaatselijke instantie",
+     "title": "Regional or local authority"
+    },
+    {
+     "code": "Publiekrechtelijke instelling",
+     "title": "Body governed by public law"
+    },
+    {
+     "code": "Centrale overheidsinstantie",
+     "title": "Central government authority"
+    },
+    {
+     "code": "Entiteit met bijzondere of uitsluitende rechten",
+     "title": "Entity with special or exclusive rights"
+    },
+    {
+     "code": "Overheidsonderneming",
+     "title": "Public undertaking"
+    },
+    {
+     "code": "Organisatie die een door een aanbestedende dienst gesubsidieerde opdracht gunt",
+     "title": "Organization awarding a contract subsidized by a buyer"
+    },
+    {
+     "code": "Contractant op defensiegebied",
+     "title": "Defence contractor"
+    },
+    {
+     "code": "Europese instelling/Europees agentschap of internationale organisatie",
+     "title": "European institution or agency, or international organization"
+    }
+   ]
+  },
+  {
+   "name": "CategoryCode",
+   "codes": [
+    {
+     "code": "goods",
+     "title": "Goods"
+    },
+    {
+     "code": "services",
+     "title": "Services"
+    },
+    {
+     "code": "works",
+     "title": "Works"
+    }
+   ]
+  },
+  {
+   "name": "ContractKind",
+   "codes": [
+    {
+     "code": "Overheidsopdracht",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract",
+     "title": "Public contract"
+    },
+    {
+     "code": "Opdracht",
+     "title": "Contract"
+    },
+    {
+     "code": "Raamovereenkomst",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement",
+     "title": "Framework agreement"
+    },
+    {
+     "code": "Instellen van dynamisch aankoopsysteem",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system",
+     "title": "Dynamic purchasing system"
+    },
+    {
+     "code": "Concessieovereenkomst",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/concession",
+     "title": "Concession"
+    },
+    {
+     "code": "Prijsvraag",
+     "title": "Design contest"
+    },
+    {
+     "code": "Instellen erkenningsregeling",
+     "title": "Qualification system"
+    }
+   ]
+  },
+  {
+   "name": "CurrencyCode",
+   "codes": [
+    {
+     "code": "EUR",
+     "title": "Euro"
+    },
+    {
+     "code": "GBP",
+     "title": "Pound sterling"
+    },
+    {
+     "code": "USD",
+     "title": "US dollar"
+    }
+   ]
+  },
+  {
+   "name": "NoticeCode",
+   "kinds_of": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice-codes",
+   "codes": [
+    {
+     "code": "AAO",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice",
+     "title": "Contract notice"
+    },
+    {
+     "code": "AAW",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-change-notice",
+     "title": "Contract change notice"
+    },
+    {
+     "code": "AGO",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-notice",
+     "title": "Award notice"
+    },
+    {
+     "code": "MAC",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/market-consultation-notice",
+     "title": "Market consultation notice"
+    },
+    {
+     "code": "REC",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/correction-notice",
+     "title": "Correction notice"
+    },
+    {
+     "code": "VAK",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/planning-notice",
+     "title": "Planning notice"
+    },
+    {
+     "code": "VBE",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/early-termination-notice",
+     "title": "Early termination notice"
+    }
+   ]
+  },
+  {
+   "name": "NumberKind",
+   "codes": [
+    {
+     "code": "tenderned",
+     "title": "TenderNed"
+    },
+    {
+     "code": "kvk",
+     "title": "KvK"
+    },
+    {
+     "code": "other",
+     "title": "Another number"
+    },
+    {
+     "code": "name",
+     "title": "No number"
+    }
+   ]
+  },
+  {
+   "name": "ProcedureCode",
+   "kinds_of": "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-names",
+   "codes": [
+    {
+     "code": "Andere procedure in meerdere fasen",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-multi-stage-procedure",
+     "title": "Other procedure in several stages"
+    },
+    {
+     "code": "Andere procedure in één fase",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-one-stage-procedure",
+     "title": "Other procedure in one stage"
+    },
+    {
+     "code": "Concurrentiegerichte aanbesteding",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-tendering",
+     "title": "Competitive tendering for public transport"
+    },
+    {
+     "code": "Concurrentiegerichte dialoog",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue",
+     "title": "Competitive dialogue"
+    },
+    {
+     "code": "Innovatiepartnerschap",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership",
+     "title": "Innovation partnership"
+    },
+    {
+     "code": "Mededingingsprocedure met onderhandeling",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation",
+     "title": "Competitive procedure with negotiation"
+    },
+    {
+     "code": "Niet-openbaar",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/restricted-procedure",
+     "title": "Restricted procedure"
+    },
+    {
+     "code": "Onderhandeling zonder bekendmaking",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
+     "title": "Negotiated procedure without prior call for competition"
+    },
+    {
+     "code": "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
+     "title": "Negotiated procedure without prior call for competition"
+    },
+    {
+     "code": "Onderhandse procedure",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/private-procedure",
+     "title": "Private procedure"
+    },
+    {
+     "code": "Open House",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure",
+     "title": "Open house procedure"
+    },
+    {
+     "code": "Openbaar",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-procedure",
+     "title": "Open procedure"
+    }
+   ]
+  }
+ ]
+}

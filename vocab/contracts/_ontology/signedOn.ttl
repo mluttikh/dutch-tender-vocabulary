@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tendero:signedOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "signed on"@en,
+        "getekend op"@nl ;
+    skos:definition "The day on which the contract was signed."@en,
+        "De dag waarop het contract is getekend."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Contract ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range xsd:date .

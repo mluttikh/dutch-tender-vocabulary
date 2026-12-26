@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tendero:bidsDueOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "bids due on"@en,
+        "inschrijven tot"@nl ;
+    skos:definition "The last day on which a company can send in its bid."@en,
+        "De laatste dag waarop een bedrijf kan inschrijven."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:TenderProcedure ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range xsd:date .

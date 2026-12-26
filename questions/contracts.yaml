@@ -1,0 +1,19 @@
+# What the module Awards and contracts must be able to answer.
+- question: How much was awarded, without counting a framework maximum more than once?
+  phrasings:
+    - "What did the government buy for in total?"
+    - "Voor hoeveel geld is er gegund?"
+  onboarding: true
+- question: How much was awarded for construction, including every product code below it?
+  phrasings:
+    - "What was awarded for building work?"
+    - "Voor hoeveel is er gegund in de bouw?"
+- question: Which kinds of contract are there?
+
+# What the ontology must say itself.
+- test: Every Award for lot exactly 1 Lot
+- test: Every Award accepts bid exactly 1 Bid
+- test: Every Award awarded to a Supplier
+- test: Every Framework agreement is a Contract
+- test: No Concession is a Public contract
+- test: No Award is a Contract

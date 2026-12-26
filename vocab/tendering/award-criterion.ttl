@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:award-criterion
+    a skos:Concept ;
+    skos:prefLabel "Award criterion"@en,
+        "Gunningscriterium"@nl ;
+    skos:definition "What a buyer compares bids on to choose the best one, such as the price or the quality."@en,
+        "Waarop een aanbestedende dienst inschrijvingen vergelijkt om de beste te kiezen, zoals de prijs of de kwaliteit."@nl ;
+    skos:related tender:award,
+        tender:bid ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:AwardCriterion ;
+    adms:status admsstatus:UnderDevelopment .

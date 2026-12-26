@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tenderid: <https://mluttikh.github.io/dutch-tender-vocabulary/id/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tenderid:competitive-tendering-for-public-transport
+    a owl:NamedIndividual,
+        tendero:ProcedureType ;
+    rdfs:label "Competitive tendering for public transport"@en,
+        "Concurrentiegerichte aanbesteding"@nl ;
+    skos:definition "A procedure type for running public transport, under the European rules for passenger transport by rail and road."@en,
+        "Een soort procedure voor het uitvoeren van openbaar vervoer, volgens de Europese regels voor personenvervoer per spoor en over de weg."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:competitive-tendering ;
+    rdfs:isDefinedBy tender:tendering .

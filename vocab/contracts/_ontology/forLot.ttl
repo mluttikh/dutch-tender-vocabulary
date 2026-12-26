@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:forLot
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "for lot"@en,
+        "voor perceel"@nl ;
+    skos:definition "The lot that is awarded."@en,
+        "Het perceel dat wordt gegund."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Award ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range tendero:Lot .

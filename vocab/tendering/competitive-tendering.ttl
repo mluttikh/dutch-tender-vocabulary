@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix procedure-type: <http://publications.europa.eu/resource/authority/procurement-procedure-type/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:competitive-tendering
+    a skos:Concept ;
+    skos:prefLabel "Competitive tendering for public transport"@en,
+        "Concurrentiegerichte aanbesteding"@nl ;
+    skos:definition "A procedure type for running public transport, under the European rules for passenger transport by rail and road."@en,
+        "Een soort procedure voor het uitvoeren van openbaar vervoer, volgens de Europese regels voor personenvervoer per spoor en over de weg."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch procedure-type:comp-tend ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Concurrentiegerichte aanbesteding"^^tender:procedure-names .

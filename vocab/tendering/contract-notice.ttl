@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:contract-notice
+    a skos:Concept ;
+    skos:prefLabel "Contract notice"@en,
+        "Aankondiging van een opdracht"@nl ;
+    skos:altLabel "aankondiging opdracht"@nl ;
+    skos:definition "A notice that starts a tender procedure and says how companies can bid or ask to take part."@en,
+        "Een aankondiging waarmee een aanbesteding begint en waarin staat hoe bedrijven kunnen inschrijven of zich kunnen aanmelden."@nl ;
+    skos:broader tender:notice ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:CompetitionNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "AAO"^^tender:notice-codes .

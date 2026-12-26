@@ -1,0 +1,29 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:Buyer
+    a owl:Class ;
+    rdfs:label "Buyer"@en,
+        "Aanbestedende dienst"@nl ;
+    skos:definition "An organization in the role of the one that buys in a tender procedure."@en,
+        "Een organisatie in de rol van degene die in een aanbesteding inkoopt."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:buyer ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            tendero:Organization
+            [
+                a owl:Restriction ;
+                owl:onProperty tendero:buysIn ;
+                owl:someValuesFrom tendero:TenderProcedure
+            ]
+        )
+    ] ;
+    rdfs:isDefinedBy tender:parties .

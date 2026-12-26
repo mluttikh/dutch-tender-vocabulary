@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:subcontractor
+    a skos:Concept ;
+    skos:prefLabel "Subcontractor"@en,
+        "Onderaannemer"@nl ;
+    skos:definition "An organization that does a part of the work for the supplier, and has no contract with the buyer."@en,
+        "Een organisatie die een deel van het werk voor de leverancier doet en geen overeenkomst met de aanbestedende dienst heeft."@nl ;
+    skos:related tender:organization,
+        tender:supplier ;
+    skos:topConceptOf tender:parties ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch epo:Subcontractor ;
+    adms:status admsstatus:UnderDevelopment .

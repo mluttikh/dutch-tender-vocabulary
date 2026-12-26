@@ -1,0 +1,6 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+_:b0
+    a owl:AllDisjointClasses ;
+    owl:members ( tendero:AwardNotice tendero:ContractNotice tendero:ContractChangeNotice tendero:CorrectionNotice tendero:EarlyTerminationNotice tendero:MarketConsultationNotice tendero:PlanningNotice ) .

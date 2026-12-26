@@ -1,0 +1,7 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:contracts
+    a skos:ConceptScheme ;
+    skos:prefLabel "Awards and contracts"@en ;
+    skos:definition "Who wins what, in what kind of contract, and for which amount."@en .

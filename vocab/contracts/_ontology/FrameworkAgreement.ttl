@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:FrameworkAgreement
+    a owl:Class ;
+    rdfs:label "Framework agreement"@en,
+        "Raamovereenkomst"@nl ;
+    skos:definition "A contract that sets the terms for orders that a buyer can place later, in a fixed period, without saying how many there will be."@en,
+        "Een overeenkomst met de voorwaarden voor opdrachten die een aanbestedende dienst later kan geven, binnen een vaste periode, zonder te zeggen hoeveel het er worden."@nl ;
+    rdfs:subClassOf tendero:Contract ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:framework-agreement ;
+    rdfs:isDefinedBy tender:contracts .

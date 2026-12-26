@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tendero:hasFrameworkMaximum
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "has framework maximum"@en,
+        "heeft maximum van raamovereenkomst"@nl ;
+    skos:definition "The most that can be ordered under the framework agreements for the lot, by all suppliers together."@en,
+        "Het meeste dat onder de raamovereenkomsten voor het perceel kan worden besteld, bij alle leveranciers samen."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Lot ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range xsd:decimal .

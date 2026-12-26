@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:organization
+    a skos:Concept ;
+    skos:prefLabel "Organization"@en,
+        "Organisatie"@nl ;
+    skos:altLabel "organisation"@en ;
+    skos:definition "A company, a public body or an association that can act as one party."@en,
+        "Een bedrijf, overheidsinstelling of vereniging die als één partij kan optreden."@nl ;
+    cmns-av:usageNote "Don't recognize an organization by its number in the source, because it has another number as a buyer than as a supplier."@en ;
+    skos:topConceptOf tender:parties ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch org:Organization ;
+    adms:status admsstatus:UnderDevelopment .

@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tenderid: <https://mluttikh.github.io/dutch-tender-vocabulary/id/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tenderid:other-procedure-in-one-stage
+    a owl:NamedIndividual,
+        tendero:ProcedureType ;
+    rdfs:label "Other procedure in one stage"@en,
+        "Andere procedure in één fase"@nl ;
+    skos:definition "A procedure type with rules that the buyer sets itself, in which every company can send a bid at once."@en,
+        "Een soort procedure met regels die de aanbestedende dienst zelf bepaalt, waarin elk bedrijf meteen kan inschrijven."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:other-one-stage-procedure ;
+    rdfs:isDefinedBy tender:tendering .

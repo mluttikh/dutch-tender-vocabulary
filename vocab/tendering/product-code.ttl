@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:product-code
+    a skos:Concept ;
+    skos:prefLabel "Product code"@en,
+        "Productcode"@nl ;
+    skos:altLabel "CPV code"@en,
+        "CPV-code"@nl ;
+    skos:definition "A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought."@en,
+        "Een code uit de Gemeenschappelijke woordenlijst overheidsopdrachten (CPV) van de Europese Unie voor het soort leveringen, diensten of werken dat wordt ingekocht."@nl ;
+    cmns-av:usageNote "Include every code below a product code when a question is about a whole field, such as construction, because buyers use the most precise code they can."@en ;
+    skos:related tender:lot ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .

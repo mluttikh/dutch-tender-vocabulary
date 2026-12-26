@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:madeBid
+    a owl:ObjectProperty ;
+    rdfs:label "made bid"@en,
+        "deed inschrijving"@nl ;
+    skos:definition "A bid that the organization made, alone or for a group."@en,
+        "Een inschrijving die de organisatie deed, alleen of namens een groep."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:propertyChainAxiom ( tendero:wonAward tendero:acceptsBid ) ;
+    rdfs:domain tendero:Organization ;
+    rdfs:isDefinedBy tender:parties ;
+    rdfs:range tendero:Bid .

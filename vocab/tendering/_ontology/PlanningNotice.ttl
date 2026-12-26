@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:PlanningNotice
+    a owl:Class ;
+    rdfs:label "Planning notice"@en,
+        "Vooraankondiging"@nl ;
+    skos:definition "A notice in which a buyer says what it plans to buy."@en,
+        "Een aankondiging waarin een aanbestedende dienst laat weten wat die van plan is in te kopen."@nl ;
+    rdfs:subClassOf tendero:Notice ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:planning-notice ;
+    rdfs:isDefinedBy tender:tendering .

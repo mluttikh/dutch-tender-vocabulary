@@ -1,0 +1,15 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:open-house-procedure
+    a skos:Concept ;
+    skos:prefLabel "Open house procedure"@en,
+        "Open-houseprocedure"@nl ;
+    skos:definition "A procedure type in which every company that meets the conditions gets a contract, without a choice between them."@en,
+        "Een soort procedure waarin elk bedrijf dat aan de voorwaarden voldoet een overeenkomst krijgt, zonder dat er tussen hen wordt gekozen."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Open House"^^tender:procedure-names .

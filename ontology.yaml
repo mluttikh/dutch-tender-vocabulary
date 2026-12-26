@@ -1,0 +1,100 @@
+# termloom project configuration. See README.md for how to work in this repository.
+title: Dutch Tender Vocabulary
+description: "What the words in the open data about Dutch public tenders mean: tender procedures, lots, bids, awards and the amounts in them."
+
+# Every term's identifier is base_iri + id. Choose these once; never change them later.
+base_iri: https://mluttikh.github.io/dutch-tender-vocabulary/def/
+prefix: tender
+
+# What others may do with it, and what it was made from: at the foot of every page and in the downloads.
+license:
+  title: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+sources:
+  - title: TenderNed
+    url: https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen
+  - title: "names from the eProcurement Ontology (ePO) 5.2.0, © European Union, EUPL 1.2"
+    url: https://github.com/OP-TED/ePO
+  - title: "names of procedure types from the EU Vocabularies, © European Union"
+    url: http://publications.europa.eu/resource/authority/procurement-procedure-type
+
+# The first language is the default. Add more for translations, e.g. [en, nl, de].
+languages: [en, nl]
+
+github:
+  repo: mluttikh/dutch-tender-vocabulary   # owner/name; enables the feedback buttons and "view on GitHub" links
+  branch: main
+  path: ""         # folder of this project inside the repository, if not the root
+  host: github.com # github.com, <company>.ghe.com, or the address of your GitHub Enterprise Server
+
+site:
+  url: "https://mluttikh.github.io/dutch-tender-vocabulary/"   # address of the published site; 'termloom setup-github' fills it in
+  # branch:  the gh-pages branch holds the site and a preview of every pull request (default)
+  # actions: GitHub's own Pages deployment, official site only, for organisations whose rules
+  #          don't allow workflows to update any branch
+  publishing: branch
+  # true: the Network page, every term and class as a dot, coloured for what needs attention
+  network: false
+
+# Feedback without a GitHub account: the address of your feedback bot (see feedback-bot/README.md).
+# When empty, the feedback buttons open GitHub's own issue forms.
+feedback:
+  endpoint: ""
+  turnstile_site_key: ""   # optional, for Cloudflare Turnstile spam protection
+
+# Folders with SHACL rules that every term must satisfy.
+shapes: [shapes]
+
+# Extra prefixes for links to other vocabularies, e.g.  wd: http://www.wikidata.org/entity/
+prefixes: {}
+
+# Ready for data and AI (termloom readiness --ai): the checks that count (all when left out), the lowest
+# score the Ontology checks workflow accepts, and abbreviations names may use.
+# readiness:
+#   ai:
+#     checks: [definition, names, synonyms, datatype, owner, approved, ai-checked, disambiguated, clean-text, guidance, prefixes]
+#     minimum: 80
+#     allow: [SKU, ETA]
+
+# Modules: each has its own folder, steward and aim: vocabulary (shared words) or ontology (also classes and rules).
+modules:
+  - id: tendering
+    title: "Tendering"
+    path: vocab/tendering
+    aim: ontology
+    steward: "@mluttikh"
+    description: "How a tender procedure runs: its lots, its notices, its type, and the bids."
+  - id: contracts
+    title: "Awards and contracts"
+    path: vocab/contracts
+    aim: ontology
+    steward: "@mluttikh"
+    description: "Who wins what, in what kind of contract, and for which amount."
+  - id: parties
+    title: "Parties"
+    path: vocab/parties
+    aim: ontology
+    steward: "@mluttikh"
+    description: "The organizations in a tender procedure, and the role each one has."
+
+# Ontologies and vocabularies used read-only (termloom external add).
+external:
+  - prefix: epo
+    namespace: "http://data.europa.eu/a4g/ontology#"
+    title: "eProcurement Ontology (ePO) 5.2.0"
+    names_only: true
+  - prefix: procedure-type
+    namespace: "http://publications.europa.eu/resource/authority/procurement-procedure-type/"
+    title: "EU procurement procedure types"
+    names_only: true
+  - prefix: org
+    namespace: "http://www.w3.org/ns/org#"
+    title: "Organization ontology"
+    source: "https://www.w3.org/ns/org.ttl"
+    names_only: true
+
+# Data sources whose tables and columns are bound to this vocabulary (termloom data pull).
+data:
+  - name: dutch-tender-mart
+    title: Dutch tender mart
+    manifest: https://mluttikh.github.io/dutch-tender-mart/bindings.json

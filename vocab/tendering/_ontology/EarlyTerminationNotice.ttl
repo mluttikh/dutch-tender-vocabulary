@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:EarlyTerminationNotice
+    a owl:Class ;
+    rdfs:label "Early termination notice"@en,
+        "Vroegtijdige beëindiging"@nl ;
+    skos:definition "A notice that a tender procedure, or a part of it, stopped without an award."@en,
+        "Een aankondiging dat een aanbesteding, of een deel ervan, is gestopt zonder gunning."@nl ;
+    rdfs:subClassOf tendero:Notice ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:early-termination-notice ;
+    rdfs:isDefinedBy tender:tendering .
