@@ -3,12 +3,12 @@
   {
    "name": "dutch-tender-mart",
    "title": "Dutch tender mart",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "publish": "full",
    "page": "data/dutch-tender-mart.html",
    "site": "https://mluttikh.github.io/dutch-tender-mart/",
    "tables": 12,
-   "columns": 86
+   "columns": 95
   }
  ],
  "entities": {
@@ -91,6 +91,15 @@
     "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#lot_value"
    }
   ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "has_call_for_competition",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#has_call_for_competition"
+   }
+  ],
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue": [
    {
     "source": "dutch-tender-mart",
@@ -151,6 +160,16 @@
     "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
    }
   ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-under-dynamic-purchasing-system": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "contract_kind",
+    "how": "code",
+    "code": "In het kader van een dynamisch aankoopsysteem",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#contract_kind"
+   }
+  ],
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/correction-notice": [
    {
     "source": "dutch-tender-mart",
@@ -198,6 +217,25 @@
     "column": "highest_bid",
     "how": "about",
     "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#highest_bid"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/hiring-website": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "is_from_hiring_website",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#is_from_hiring_website"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Procedure IIB diensten",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
    }
   ],
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership": [
@@ -414,7 +452,7 @@
     "source": "dutch-tender-mart",
     "table": "mart.fct_notice",
     "column": "buyer_key",
-    "how": "is",
+    "how": "about",
     "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#buyer_key"
    },
    {
@@ -523,6 +561,13 @@
     "column": "signed_on_key",
     "how": "about",
     "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#signed_on_key"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_tender_progress",
+    "column": "signed_on_key",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender-progress.html#signed_on_key"
    }
   ],
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure": [
@@ -639,6 +684,15 @@
     "column": "days_to_bid",
     "how": "about",
     "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender-progress.html#days_to_bid"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_tender_progress",
+    "column": "days_to_contract",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender-progress.html#days_to_contract"
    }
   ]
  }

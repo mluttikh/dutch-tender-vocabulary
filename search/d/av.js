@@ -1,1 +1,1 @@
-TermloomShard("d/av",{"available":[124]});
+TermloomShard("d/av",{"available":[125],"average":[150]});

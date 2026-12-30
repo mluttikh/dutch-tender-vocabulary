@@ -1,1 +1,1 @@
-TermloomShard("d/ot",{"other":[90],"otherwise":[129]});
+TermloomShard("d/ot",{"other":[10,90],"otherwise":[130]});

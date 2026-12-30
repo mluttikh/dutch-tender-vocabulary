@@ -1,1 +1,1 @@
-TermloomShard("d/pu",{"public":[38,69,74,173,174],"publication":[8],"published":[9,43,60],"publishes":[47],"purchasing":[174]});
+TermloomShard("d/pu",{"public":[38,69,74,174,181,182],"publication":[8],"published":[9,11,43,60,169],"publishes":[47],"purchasing":[182]});

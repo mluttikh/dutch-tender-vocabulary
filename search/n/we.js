@@ -1,1 +1,1 @@
-TermloomShard("n/we",[[47,"Hiring website","Inhuurplatform"],[92,"mart.dim_date.is_weekend","is_weekend"],[96,"mart.dim_date.day_of_week","day_of_week"]]);
+TermloomShard("n/we",[[47,"Hiring website","Inhuurplatform"],[92,"mart.dim_date.is_weekend","is_weekend"],[96,"mart.dim_date.day_of_week","day_of_week"],[169,"mart.dim_tender.is_from_hiring_website","is_from_hiring_website","Hiring website"]]);

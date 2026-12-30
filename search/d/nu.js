@@ -1,1 +1,1 @@
-TermloomShard("d/nu",{"number":[11,39,84,125,159,171],"numbers":[9,39],"nuts":[10]});
+TermloomShard("d/nu",{"number":[2,11,39,60,84,126,161,169,174,177,178,180],"numbers":[9,39],"nuts":[10,118]});
