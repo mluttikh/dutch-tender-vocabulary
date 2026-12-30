@@ -4,7 +4,7 @@
  "source": {
   "name": "dutch-tender-mart",
   "title": "Dutch tender mart",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "sources": [
    {
     "title": "TenderNed",
@@ -25,7 +25,7 @@
   {
    "name": "tender",
    "title": "Dutch Tender Vocabulary",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "site": "https://mluttikh.github.io/dutch-tender-vocabulary/"
   }
  ],
@@ -179,7 +179,7 @@
    "model": "Lot",
    "role": "dimension",
    "title": "Lot",
-   "description": "A part of a tender that has its own bids and its own winner. Most tenders have one.",
+   "description": "A part of a tender that has its own bids and its own winner. A tender that isn't divided has one lot, with number 1.",
    "page": "tables/lot.html",
    "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
    "columns": [
@@ -201,7 +201,7 @@
      "type": "string",
      "required": true,
      "role": "attribute",
-     "description": "The title in the latest notice.",
+     "description": "The title in the latest notice. For a tender that isn't divided it is often that of the tender.",
      "page": "tables/lot.html#lot_title",
      "is": "http://purl.org/dc/terms/title"
     },
@@ -359,7 +359,7 @@
    "model": "Region",
    "role": "dimension",
    "title": "Region",
-   "description": "A region of the NUTS, the European division of countries into regions. NL is the whole country, NL3 a part of it, NL36 a province and NL366 an area in it.",
+   "description": "A region of the NUTS, the European division of countries into regions. NL is the whole country, NL3 a part of it, NL36 a province and NL366 an area in it. Regions of older versions and of other countries are in it too.",
    "page": "tables/region.html",
    "unbound": "out_of_scope",
    "columns": [
@@ -383,6 +383,14 @@
      "required": true,
      "role": "attribute",
      "page": "tables/region.html#region_name"
+    },
+    {
+     "name": "last_version",
+     "type": "integer",
+     "required": true,
+     "role": "attribute",
+     "description": "The last version of the NUTS that has this code, until 2024. Older notices name regions that are no longer in it, such as NL326.",
+     "page": "tables/region.html#last_version"
     },
     {
      "name": "region_level",
@@ -409,7 +417,7 @@
    "model": "Tender",
    "role": "dimension",
    "title": "Tender",
-   "description": "A tender, as its latest notice describes it. A tender keeps its number from the first plan to the last correction.",
+   "description": "A tender, as its latest notice describes it. A tender that is published on TenderNed itself keeps its number from the first plan to the last correction. A platform such as Mercell gives the award another number, and then the tender has two rows. TenderProgress links them where we can.",
    "page": "tables/tender.html",
    "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure",
    "columns": [
@@ -447,6 +455,20 @@
      "codes": "ProcedureCode"
     },
     {
+     "name": "has_call_for_competition",
+     "type": "boolean",
+     "required": false,
+     "role": "attribute",
+     "description": "Whether the buyer asked for bids in public, so that every company could bid or ask to take part. It follows from the procedure. Without a call, one bid is what you would expect, so number_of_bids of LotResult says when to count only tenders where this is true. Empty when it isn't known: without a procedure, and for IIB services, which didn't have to be announced beforehand.",
+     "page": "tables/tender.html#has_call_for_competition",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
+       "match": "related"
+      }
+     ]
+    },
+    {
      "name": "category",
      "type": "string",
      "required": true,
@@ -470,6 +492,20 @@
      "role": "attribute",
      "description": "Whether the tender is above the amount from which the European rules hold.",
      "page": "tables/tender.html#is_european"
+    },
+    {
+     "name": "is_from_hiring_website",
+     "type": "boolean",
+     "required": true,
+     "role": "attribute",
+     "description": "Whether a website for hiring temporary staff published it, such as WerkenInZuidoostBrabant.nl. Each assignment is a tender there. In 2017 and since April 2026, nearly all of them say that there was one bid, so number_of_bids of LotResult says when to leave these out.",
+     "page": "tables/tender.html#is_from_hiring_website",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/hiring-website",
+       "match": "related"
+      }
+     ]
     },
     {
      "name": "legal_basis",
@@ -586,7 +622,7 @@
      "type": "integer",
      "required": true,
      "role": "foreign_key",
-     "description": "The product code of the lot.",
+     "description": "The product code of the lot, or else of the tender.",
      "page": "tables/award.html#product_key",
      "joins": "mart.dim_product_code",
      "on": "product_code_key",
@@ -622,11 +658,19 @@
      "codes": "CurrencyCode"
     },
     {
+     "name": "is_product_of_tender",
+     "type": "boolean",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "Whether the product code is that of the whole tender, because the notice gives the lot none. Only for a tender with several lots, and mostly before 2025.",
+     "page": "tables/award.html#is_product_of_tender"
+    },
+    {
      "name": "has_placeholder",
      "type": "boolean",
      "required": true,
      "role": "degenerate_dimension",
-     "description": "Whether the notice has an amount of 1 or less, which was only entered because the form asks for one.",
+     "description": "Whether the notice has an amount that was only entered because the form asks for one: 1 or less, or only nines, as in 999,999,999.",
      "page": "tables/award.html#has_placeholder",
      "about": [
       {
@@ -640,7 +684,7 @@
      "type": "decimal",
      "required": false,
      "role": "measure",
-     "description": "What the supplier won the lot for, without VAT, as the notice gives it. Many notices repeat the value of the whole lot for each of its winners. So add up the lots of one supplier, but take lot_value of LotResult for a total. Empty where the notice gives none, or an amount of 1 or less.",
+     "description": "What the supplier won the lot for, without VAT, as the notice gives it. Many notices repeat the value of the whole lot for each of its winners. So add up the lots of one supplier, but take lot_value of LotResult for a total. Empty where the notice gives none, or a placeholder.",
      "page": "tables/award.html#award_value",
      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasAwardValue",
      "unit_from": "currency",
@@ -718,7 +762,7 @@
      "type": "integer",
      "required": true,
      "role": "foreign_key",
-     "description": "The product code of the lot.",
+     "description": "The product code of the lot, or else of the tender.",
      "page": "tables/lot-result.html#product_key",
      "joins": "mart.dim_product_code",
      "on": "product_code_key",
@@ -737,6 +781,14 @@
      "page": "tables/lot-result.html#notice_number"
     },
     {
+     "name": "is_product_of_tender",
+     "type": "boolean",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "Whether the product code is that of the whole tender, because the notice gives the lot none. Only for a tender with several lots, and mostly before 2025.",
+     "page": "tables/lot-result.html#is_product_of_tender"
+    },
+    {
      "name": "currency",
      "type": "string",
      "required": false,
@@ -750,7 +802,7 @@
      "type": "integer",
      "required": false,
      "role": "measure",
-     "description": "Empty where the notice doesn't say.",
+     "description": "Empty where the notice doesn't say. In a question about competition, such as how often there is one bid, or how many there are on average, count only the lots of a Tender where has_call_for_competition is true and is_from_hiring_website is false. But if the question itself names a procedure or the hiring websites, count what it names, without this rule.",
      "page": "tables/lot-result.html#number_of_bids",
      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/numberOfBids",
      "unit": "count",
@@ -834,7 +886,7 @@
      "type": "decimal",
      "required": false,
      "role": "measure",
-     "description": "The most that can be ordered from all winners of the lot together. Some notices give the maximum of the whole tender with each lot, and a sum counts that more than once. Empty for an amount of 1 or less.",
+     "description": "The most that can be ordered from all winners of the lot together. Some notices give the maximum of the whole tender with each lot, and a sum counts that more than once. Empty for a placeholder, such as 1 euro.",
      "page": "tables/lot-result.html#framework_maximum",
      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasFrameworkMaximum",
      "unit_from": "currency",
@@ -883,21 +935,23 @@
      "type": "integer",
      "required": true,
      "role": "foreign_key",
+     "description": "The buyer that the notice names. A few tenders got another buyer on the way.",
      "page": "tables/notice.html#buyer_key",
      "joins": "mart.dim_organization",
      "on": "organization_key",
-     "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer",
-     "of": {
-      "column": "tender_key",
-      "is": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
-     }
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer",
+       "match": "related"
+      }
+     ]
     },
     {
      "name": "product_key",
      "type": "integer",
-     "required": true,
+     "required": false,
      "role": "foreign_key",
-     "description": "The main product code.",
+     "description": "The main product code. A few market consultations have none.",
      "page": "tables/notice.html#product_key",
      "joins": "mart.dim_product_code",
      "on": "product_code_key",
@@ -945,7 +999,7 @@
    "model": "TenderProgress",
    "role": "fact",
    "title": "Tender progress",
-   "description": "How far a tender has got. A row changes with each new notice. Only what was published in the years of this mart is known, so an older tender can lack its first steps.",
+   "description": "How far a tender has got. A row changes with each new notice. Only what was published in the years of this mart is known, so an older tender can lack its first steps. If the award has another number than the contract notice, both have a row. Count the different announced_as, or the tender itself where that is empty, to count such a tender once.",
    "page": "tables/tender-progress.html",
    "grain": [
     "tender_key"
@@ -963,10 +1017,22 @@
      "on": "tender_key"
     },
     {
+     "name": "announced_as_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "The tender number of its contract notice: its own, or another one that we found. Empty if there is none, as with a negotiated procedure, or if we don't know.",
+     "page": "tables/tender-progress.html#announced_as_key",
+     "joins": "mart.dim_tender",
+     "on": "tender_key",
+     "unbound": "technical"
+    },
+    {
      "name": "buyer_key",
      "type": "integer",
      "required": true,
      "role": "foreign_key",
+     "description": "The buyer in the latest notice.",
      "page": "tables/tender-progress.html#buyer_key",
      "joins": "mart.dim_organization",
      "on": "organization_key",
@@ -975,9 +1041,9 @@
     {
      "name": "product_key",
      "type": "integer",
-     "required": true,
+     "required": false,
      "role": "foreign_key",
-     "description": "The main product code.",
+     "description": "The main product code. A few market consultations have none.",
      "page": "tables/tender-progress.html#product_key",
      "joins": "mart.dim_product_code",
      "on": "product_code_key",
@@ -1025,6 +1091,22 @@
      "on": "date_key"
     },
     {
+     "name": "signed_on_key",
+     "type": "integer",
+     "required": false,
+     "role": "foreign_key",
+     "description": "The first day on which a contract for one of its lots was signed.",
+     "page": "tables/tender-progress.html#signed_on_key",
+     "joins": "mart.dim_date",
+     "on": "date_key",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/signedOn",
+       "match": "related"
+      }
+     ]
+    },
+    {
      "name": "stopped_on_key",
      "type": "integer",
      "required": false,
@@ -1033,6 +1115,15 @@
      "page": "tables/tender-progress.html#stopped_on_key",
      "joins": "mart.dim_date",
      "on": "date_key"
+    },
+    {
+     "name": "announcement_found_by",
+     "type": "string",
+     "required": true,
+     "role": "degenerate_dimension",
+     "description": "How we know announced_as.",
+     "page": "tables/tender-progress.html#announcement_found_by",
+     "codes": "AnnouncementLink"
     },
     {
      "name": "number_of_notices",
@@ -1050,7 +1141,7 @@
      "type": "integer",
      "required": true,
      "role": "measure",
-     "description": "The lots in the latest notice. 0 for a notice without lots.",
+     "description": "The lots in the latest notice. 1 for a tender that isn't divided.",
      "page": "tables/tender-progress.html#number_of_lots",
      "unit": "count",
      "additivity": "additive",
@@ -1071,11 +1162,48 @@
      ],
      "unit": "day",
      "additivity": "non_additive"
+    },
+    {
+     "name": "days_to_contract",
+     "type": "integer",
+     "required": false,
+     "role": "measure",
+     "description": "From the first contract notice, also one that we found under another number, to the first signed contract. Empty without either.",
+     "page": "tables/tender-progress.html#days_to_contract",
+     "about": [
+      {
+       "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract",
+       "match": "exact"
+      }
+     ],
+     "unit": "day",
+     "additivity": "non_additive"
     }
    ]
   }
  ],
  "code_lists": [
+  {
+   "name": "AnnouncementLink",
+   "codes": [
+    {
+     "code": "number",
+     "title": "Same number"
+    },
+    {
+     "code": "buyer_and_title",
+     "title": "Same buyer and title"
+    },
+    {
+     "code": "several",
+     "title": "Several"
+    },
+    {
+     "code": "none",
+     "title": "None"
+    }
+   ]
+  },
   {
    "name": "BuyerKind",
    "codes": [
@@ -1102,6 +1230,22 @@
     {
      "code": "Organisatie die een door een aanbestedende dienst gesubsidieerde opdracht gunt",
      "title": "Organization awarding a contract subsidized by a buyer"
+    },
+    {
+     "code": "Ministerie of andere nationale of federale instantie, met regionale of plaatselijke onderverdeling ervan",
+     "title": "Ministry or other national authority"
+    },
+    {
+     "code": "Nationale of federaal agentschap/bureau",
+     "title": "National agency"
+    },
+    {
+     "code": "Regionale of plaatselijke agentschap/bureau",
+     "title": "Regional or local agency"
+    },
+    {
+     "code": "Speciale sector",
+     "title": "Special sector"
     },
     {
      "code": "Contractant op defensiegebied",
@@ -1153,6 +1297,11 @@
      "title": "Dynamic purchasing system"
     },
     {
+     "code": "In het kader van een dynamisch aankoopsysteem",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-under-dynamic-purchasing-system",
+     "title": "Contract under a dynamic purchasing system"
+    },
+    {
      "code": "Concessieovereenkomst",
      "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/concession",
      "title": "Concession"
@@ -1171,12 +1320,24 @@
    "name": "CurrencyCode",
    "codes": [
     {
+     "code": "CHF",
+     "title": "Swiss franc"
+    },
+    {
+     "code": "DKK",
+     "title": "Danish krone"
+    },
+    {
      "code": "EUR",
      "title": "Euro"
     },
     {
      "code": "GBP",
      "title": "Pound sterling"
+    },
+    {
+     "code": "HUF",
+     "title": "Hungarian forint"
     },
     {
      "code": "USD",
@@ -1311,6 +1472,11 @@
      "code": "Openbaar",
      "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-procedure",
      "title": "Open procedure"
+    },
+    {
+     "code": "Procedure IIB diensten",
+     "means": "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure",
+     "title": "IIB services procedure"
     }
    ]
   }
