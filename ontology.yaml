@@ -6,6 +6,9 @@ description: "What the words in the open data about Dutch public tenders mean: t
 base_iri: https://mluttikh.github.io/dutch-tender-vocabulary/def/
 prefix: tender
 
+# The version of the last release (termloom release prepare sets it).
+version: 0.1.0
+
 # What others may do with it, and what it was made from: at the foot of every page and in the downloads.
 license:
   title: CC BY 4.0
@@ -48,7 +51,7 @@ shapes: [shapes]
 # Extra prefixes for links to other vocabularies, e.g.  wd: http://www.wikidata.org/entity/
 prefixes: {}
 
-# Ready for data and AI (termloom readiness --ai): the checks that count (all when left out), the lowest
+# Ready for data and AI (termloom guide --ai): the checks that count (all when left out), the lowest
 # score the Ontology checks workflow accepts, and abbreviations names may use.
 # readiness:
 #   ai:
