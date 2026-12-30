@@ -7,7 +7,7 @@ base_iri: https://mluttikh.github.io/dutch-tender-vocabulary/def/
 prefix: tender
 
 # The version of the last release (termloom release prepare sets it).
-version: 0.1.0
+version: 0.2.0
 
 # What others may do with it, and what it was made from: at the foot of every page and in the downloads.
 license:
