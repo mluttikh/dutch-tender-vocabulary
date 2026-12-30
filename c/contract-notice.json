@@ -49,7 +49,9 @@
  ],
  "narrower": [],
  "related": [
-  "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-bid"
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract"
  ],
  "codes": [
   {
@@ -72,7 +74,13 @@
  ],
  "valueOf": [],
  "notConfusedWith": [],
- "mentionedIn": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract",
+   "name": "Time to contract",
+   "field": "usage"
+  }
+ ],
  "memberOf": [],
  "more": [],
  "usedBy": [],
@@ -91,7 +99,7 @@
   },
   {
    "aspect": "is",
-   "text": "It is related to Time to bid."
+   "text": "It is related to Call for competition, Time to bid and Time to contract."
   },
   {
    "aspect": "is",

@@ -91,6 +91,18 @@ An organization in the role of the one that buys in a tender procedure.
 - Also called: contracting authority.
 - Scope: The same organization can be a supplier in another tender procedure.
 
+## Call for competition
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/call-for-competition.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition>
+
+A public request to companies to bid for a contract, or to ask to take part.
+
+- Call for competition is a top term of Tendering.
+- It is related to Contract notice and Procedure type.
+- Also called: call for bids.
+- Usage: In a question about competition, count only tender procedures with a call, because without one the buyer didn't have to ask for more bids. But if the question names a procedure type, count that one.
+- Scope: Not in a negotiated procedure without prior call, nor in a private procedure. An IIB services procedure didn't have to be announced beforehand, so there it isn't known. Every other procedure type has one.
+
 ## Competitive dialogue
 
 Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/competitive-dialogue.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue>
@@ -170,7 +182,7 @@ Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tend
 The day on which a contract was signed.
 
 - Contract date is a top term of Awards and contracts.
-- It is related to Award date and Contract.
+- It is related to Award date, Contract and Time to contract.
 - Also called: date of signature.
 - Usage: Use the contract date, not the award date, for when the work was agreed, because an award can still be challenged before the contract is signed.
 - Not to be confused with: Award date.
@@ -182,9 +194,20 @@ Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabula
 A notice that starts a tender procedure and says how companies can bid or ask to take part.
 
 - Contract notice is a kind of Notice.
-- It is related to Time to bid.
+- It is related to Call for competition, Time to bid and Time to contract.
 - In the ontology it is the class Contract notice.
 - Code: AAO (Notice codes).
+
+## Contract under a dynamic purchasing system
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/contract-under-dynamic-purchasing-system.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-under-dynamic-purchasing-system>
+
+A public contract for which only the suppliers in a dynamic purchasing system can bid.
+
+- Contract under a dynamic purchasing system is a kind of Public contract.
+- It is related to Dynamic purchasing system.
+- Scope: It isn't the system itself: that is a dynamic purchasing system.
+- History: TenderNed used it as a kind of contract mostly in 2016 and 2017, and hardly after that. The last is from December 2023.
 
 ## Correction notice
 
@@ -203,7 +226,7 @@ Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabula
 An electronic system for buying common things, which new suppliers can join for as long as it runs.
 
 - Dynamic purchasing system is a top term of Tendering.
-- It is related to Framework agreement.
+- It is related to Contract under a dynamic purchasing system, Framework agreement and Hiring website.
 - Also called: DPS.
 - Scope: Unlike a framework agreement, it stays open to new suppliers.
 - Not to be confused with: Framework agreement.
@@ -262,6 +285,29 @@ The highest amount for which a company offered to deliver a lot.
 - Highest bid is a top term of Tendering.
 - It is related to Bid and Lowest bid.
 
+## Hiring website
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/hiring-website.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/hiring-website>
+
+A website where buyers ask for temporary staff, and that publishes each assignment as a tender procedure of its own.
+
+- Hiring website is a top term of Tendering.
+- It is related to Dynamic purchasing system and Notice.
+- Usage: Leave these notices out of a question about competition, unless it asks about hiring websites, because in some years nearly every assignment has one bid, whatever the real number was.
+- Example: WerkenInZuidoostBrabant.nl
+
+## IIB services procedure
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/iib-services-procedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure>
+
+A procedure type for services that the European rules of 2004 freed from most of their requirements, such as health care, education and legal advice.
+
+- IIB services procedure is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Procedure IIB diensten (Procedure names).
+- Scope: Only for notices from the time of the old rules. The open data has almost only award notices, because such a tender procedure didn't have to be announced beforehand.
+- History: In use until 2016: the Dutch law with the new European rules began on 1 July 2016. TenderNed has almost none after that year; the last is from May 2018.
+
 ## Innovation partnership
 
 Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/innovation-partnership.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership>
@@ -315,6 +361,7 @@ A procedure type in which the buyer negotiates with one or more companies of its
 - Codes: Onderhandeling zonder bekendmaking (Procedure names); Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging (Procedure names).
 - Usage: Show these apart in a question about competition, because the buyer didn't have to ask for more bids.
 - Scope: The law allows it only in special cases, such as extreme urgency, or when only one company can deliver.
+- History: TenderNed called it 'Onderhandeling zonder bekendmaking' until the end of 2020.
 
 ## Notice
 
@@ -324,7 +371,7 @@ An official publication about a tender procedure, such as its start, a correctio
 
 - Notice is a top term of Tendering.
 - It has 7 narrower terms: Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice, Market consultation notice and 1 more.
-- It is related to Tender procedure.
+- It is related to Hiring website and Tender procedure.
 - In the ontology it is the class Notice.
 - Also called: publication.
 - Usage: Count notices for how much was published, not for how many tenders there were, because one tender procedure can have several.
@@ -442,8 +489,8 @@ Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabula
 The rules that decide who can bid in a tender procedure and whether the buyer can negotiate.
 
 - Procedure type is a top term of Tendering.
-- It has 11 narrower terms: Competitive dialogue, Competitive procedure with negotiation, Competitive tendering for public transport, Innovation partnership, Negotiated procedure without prior call for competition, Open house procedure and 5 more.
-- It is related to Tender procedure.
+- It has 12 narrower terms: Competitive dialogue, Competitive procedure with negotiation, Competitive tendering for public transport, IIB services procedure, Innovation partnership, Negotiated procedure without prior call for competition and 6 more.
+- It is related to Call for competition and Tender procedure.
 - In the ontology it is the class Procedure type.
 
 ## Product code
@@ -465,6 +512,7 @@ Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tend
 A contract in which a buyer pays a supplier for works, goods or services.
 
 - Public contract is a kind of Contract.
+- It has 1 narrower term: Contract under a dynamic purchasing system.
 - In the ontology it is the class Public contract.
 
 ## Restricted procedure
@@ -538,6 +586,16 @@ The time between the contract notice and the last day on which a company can sen
 
 - Time to bid is a top term of Tendering.
 - It is related to Contract notice and Submission deadline.
+
+## Time to contract
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/time-to-contract.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract>
+
+The time between the contract notice of a tender procedure and the day on which the contract is signed.
+
+- Time to contract is a top term of Tendering.
+- It is related to Contract date and Contract notice.
+- Usage: Only compare tender procedures with a contract notice. Say how many you leave out, because many award notices can't be linked to one.
 
 ## Award
 
@@ -736,7 +794,7 @@ Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabul
 The rules that decide who can bid in a tender procedure and whether the buyer can negotiate.
 
 - Procedure type is a top class: it is not a kind of another class.
-- Its values are the terms under Procedure type: 11 now.
+- Its values are the terms under Procedure type: 12 now.
 - A Procedure type is never also an Award, Bid, Contract, Lot, Notice, Organization and 2 more.
 
 ## Product code

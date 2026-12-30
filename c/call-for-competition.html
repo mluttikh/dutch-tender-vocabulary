@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Call for competition · Dutch Tender Vocabulary</title>
+<link rel="stylesheet" href="../assets/tokens.css?v=97a96f13b1">
+<link rel="stylesheet" href="../assets/style.css?v=97a96f13b1">
+<script>(function () {
+  var root = document.documentElement, dark = [], locked = false;
+  root.classList.add("js");
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    var sheet = document.styleSheets[i], rules;
+    try { rules = sheet.cssRules; } catch (e) { locked = locked || /(tokens|style|site|editor)\.css/.test(sheet.href); continue; }
+    for (var j = 0; j < rules.length; j++) {
+      var m = rules[j].media;
+      if (m && /prefers-color-scheme:\s*dark/.test(m.mediaText)) dark.push([m, m.mediaText]);
+    }
+  }
+  function apply() {
+    var t;
+    try { t = localStorage.getItem("termloom-theme"); } catch (e) {}
+    if (locked || (t !== "light" && t !== "dark")) t = "";
+    dark.forEach(function (d) { d[0].mediaText = t ? (t === "dark" ? "all" : "not all") : d[1]; });
+    if (t) root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
+    root.style.colorScheme = t;
+    return t;
+  }
+  window.termloomTheme = function (theme) {
+    if (theme === undefined) return apply();
+    try { if (theme) localStorage.setItem("termloom-theme", theme); else localStorage.removeItem("termloom-theme"); } catch (e) {}
+    theme = apply();
+    dispatchEvent(new Event("termloom-theme"));
+    return theme;
+  };
+  window.termloomTheme.locked = locked; /* pages opened from a file: the browser keeps their rules from scripts */
+  addEventListener("storage", function (e) {
+    if (e.key === "termloom-theme") { apply(); dispatchEvent(new Event("termloom-theme")); }
+  });
+  apply();
+})();</script><script src="../assets/search.js?v=97a96f13b1" defer></script>
+<script src="../m/tendering.tree.js" defer></script><script src="../assets/app.js?v=97a96f13b1" defer></script>
+<script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": {"pathname": "/*.html"}}, {"not": {"href_matches": {"pathname": "/edit/*"}}}, {"not": {"href_matches": {"pathname": "/*/edit/*"}}}, {"not": {"selector_matches": "[target], [download], [rel~=nofollow]"}}]}, "eagerness": "moderate"}]}</script><link rel="alternate" type="application/atom+xml" title="Changes · Dutch Tender Vocabulary" href="../feed.xml">
+<link rel="alternate" type="text/turtle" href="call-for-competition.ttl">
+<link rel="alternate" type="application/ld+json" href="call-for-competition.jsonld">
+<link rel="alternate" type="application/json" href="call-for-competition.json">
+<link rel="alternate" type="text/markdown" href="call-for-competition.md">
+</head>
+<body class="site has-side" data-root="../" data-v="97a96f13b1">
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="../index.html">Dutch Tender Vocabulary</a>    <nav class="site-switch" aria-label="Vocabulary or data"><a href="../index.html" aria-current="true">Vocabulary</a><a href="https://mluttikh.github.io/dutch-tender-mart/" title="Dutch tender mart">Data</a></nav><nav class="site-nav" aria-label="Sections">
+      <ul class="nav-list">
+        <li><a href="../terms.html">Terms</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-modules">
+          <summary aria-current="page">Modules</summary>
+          <ul class="nav-menu-list">
+<li><a href="../m/tendering.html" aria-current="page">Tendering</a></li><li><a href="../m/contracts.html">Awards and contracts</a></li><li><a href="../m/parties.html">Parties</a></li>            <li class="nav-all"><a href="../index.html#modules">All 3 modules, with their progress</a></li>
+          </ul>
+        </details></li>        <li><a href="../recent.html">Changes</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-explore">
+          <summary>Explore</summary>
+          <ul class="nav-menu-list">
+            <li class="js-only"><a href="../map.html">Map</a></li>            <li><a href="../sources.html">Sources</a></li>            <li><a href="../data/index.html">Data sources</a></li>          </ul>
+        </details></li>      </ul>
+      <details class="nav-menu nav-more js-only" hidden>
+        <summary>More</summary>
+        <ul class="nav-menu-list nav-more-list"></ul>
+      </details>
+    </nav>
+    <div class="search js-only">
+      <input id="q" type="search" placeholder="Search terms and tables" autocomplete="off" aria-label="Search terms and tables"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results"        data-propose="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=new-term.yml" data-ask="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=term-comment.yml">
+      <div class="search-pop" hidden>
+        <div class="search-facets" hidden>
+          <select id="q-module" aria-label="Only in module"></select>
+          <select id="q-status" aria-label="Only with status"></select>
+        </div>
+        <ol id="results" class="results" role="listbox" aria-label="Search results"></ol>
+      </div>
+    </div>
+    <button type="button" class="theme-toggle js-only" data-theme-now="" hidden><span data-for=""><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</span><span data-for="light"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</span><span data-for="dark"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</span></button>
+  </div>
+</header>
+<main class="wrap with-side">
+<nav class="side-tree js-only" aria-label="Terms in Tendering" data-module="tendering" data-kind="terms" data-current="c/call-for-competition.html">
+  <p class="side-tree-head"><a href="../m/tendering.html">Tendering</a> <span class="muted small">terms</span></p>
+</nav>
+<div class="main-col">
+<div class="concept">
+  <div>
+  <article class="entity entity-term" data-key="https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition"><nav class="crumbs" aria-label="Where it sits"><div><a href="../index.html">Home</a> › <a href="../m/tendering.html">Tendering</a></div></nav>
+<div class="card-top"><div class="card-lead">
+<p class="kind"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg>Term<span class="kind-means">: what people mean by this word</span></p>
+<h1 lang="en">Call for competition <span class="badge s-draft"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.1 2.182a10 10 0 0 1 3.8 0"/><path d="M13.9 21.818a10 10 0 0 1-3.8 0"/><path d="M17.609 3.721a10 10 0 0 1 2.69 2.7"/><path d="M2.182 13.9a10 10 0 0 1 0-3.8"/><path d="M20.279 17.609a10 10 0 0 1-2.7 2.69"/><path d="M21.818 10.1a10 10 0 0 1 0 3.8"/><path d="M3.721 6.391a10 10 0 0 1 2.7-2.69"/><path d="M6.391 20.279a10 10 0 0 1-2.69-2.7"/></svg>Draft</span></h1>
+<p class="ident"><code>tender:call-for-competition</code> <button type="button" class="copy js-only" data-copy="https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition" title="Copy the full identifier" aria-label="Copy the full identifier">Copy</button></p>
+<p class="definition" lang="en">A public request to companies to bid for a <a class="mention" href="../c/contract.html">contract</a>, or to ask to take part.</p>
+<p class="fb-jump">Is this right? <a href="#fb-title">Ask or comment</a> · <a href="#fb-title">Suggest a change</a></p>
+<p class="also" lang="en"><span class="label">Other names</span> <span class="also-name">call for bids</span></p>
+
+</div>
+<aside class="facts-box" aria-label="About this term"><dl><dt>Module</dt><dd><a href="../m/tendering.html">Tendering</a></dd><dt>Steward</dt><dd><a href="https://github.com/mluttikh" rel="noopener">@mluttikh</a></dd><dt>Changed</dt><dd>31 December 2026</dd><dt>Standard</dt><dd>SKOS concept</dd></dl><div class="facts-actions"><p><a href="#ask">Ask a question</a></p><details class="page-actions"><summary>Use this page</summary><div class="pa-menu"><button type="button" class="pa-item js-only" data-copy-url="call-for-competition.md">Copy as Markdown<span class="pa-hint">As text, for a document or a chat</span></button><button type="button" class="pa-item js-only" data-copy="https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition">Copy the identifier<span class="pa-hint">https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition</span></button><p class="pa-row"><span class="pa-label">As data</span> <a href="call-for-competition.md">Markdown</a> · <a href="call-for-competition.ttl">Turtle</a> · <a href="call-for-competition.jsonld">JSON-LD</a> · <a href="call-for-competition.json">JSON</a></p><p class="pa-row"><span class="pa-label">On GitHub</span> <a href="https://github.com/mluttikh/dutch-tender-vocabulary/blob/main/vocab/tendering/call-for-competition.ttl" rel="noopener">The file</a> · <a href="https://github.com/mluttikh/dutch-tender-vocabulary/commits/main/vocab/tendering/call-for-competition.ttl" rel="noopener">Its history</a> · <a href="https://github.com/mluttikh/dutch-tender-vocabulary/edit/main/vocab/tendering/call-for-competition.ttl" rel="noopener">Edit it</a></p></div></details></div></aside>
+</div>
+<div class="part part-use"><p class="part-head">Using this term</p>
+<section class="usage"><h2>How to use</h2>
+<p lang="en"><span class="label">Scope</span> Not in a negotiated procedure without prior call, nor in a <a class="mention" href="../c/private-procedure.html">private procedure</a>. An <a class="mention" href="../c/iib-services-procedure.html">IIB services procedure</a> didn&#39;t have to be announced beforehand, so there it isn&#39;t known. Every other <a class="mention" href="../c/procedure-type.html">procedure type</a> has one.</p>
+<h3>Usage rules</h3><ul class="usage-rules" lang="en"><li>In a question about competition, count only <a class="mention" href="../c/tender-procedure.html">tender procedures</a> with a call, because without one the <a class="mention" href="../c/buyer.html">buyer</a> didn&#39;t have to ask for more bids. But if the question names a <a class="mention" href="../c/procedure-type.html">procedure type</a>, count that one.</li></ul>
+</section>
+<h2>Connections</h2>
+<figure class="graph-wrap lens-wrap"><style>@container lens (width < 350px) { #lens-fit > .lens-across { display: none; } #lens-fit > .lens-down { display: block; } }</style><div class="lens-fit" id="lens-fit"><div class="lens-scroll lens-across"><svg class="lens" style="min-width:350px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 154" width="398" height="154" aria-hidden="true" data-focus="https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition"><defs><marker id="lens-to" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="lens-head"/></marker></defs><path d="M192,65 H208 C228,65 228,47 248,47" class="lens-e lens-related"/><path d="M192,87 H208 C228,87 228,99 248,99" class="lens-e lens-related"/><a href="../c/call-for-competition.html" tabindex="-1"><g class="lens-n lens-term lens-focus lens-s-draft" transform="translate(12,59)" data-key="https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition"><title>Call for competition (term), draft</title><rect x="0" y="0" width="180" height="34" rx="7"/><circle class="lens-mark" cx="23" cy="17" r="4"/><text x="32" y="17" dominant-baseline="central" class="lens-name">Call for competition</text></g></a><a href="../c/contract-notice.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(248,30)" data-key="https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice"><title>Contract notice (term), draft</title><rect x="0" y="0" width="138" height="34" rx="7"/><circle class="lens-mark" cx="20" cy="17" r="4"/><text x="29" y="17" dominant-baseline="central" class="lens-name">Contract notice</text></g></a><a href="../c/procedure-type.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(248,76)" data-key="https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"><title>Procedure type (term), draft · 12 narrower</title><rect x="0" y="0" width="136" height="46" rx="7"/><circle class="lens-mark" cx="19" cy="15" r="4"/><text x="28" y="15" dominant-baseline="central" class="lens-name">Procedure type</text><text x="68" y="33" text-anchor="middle" dominant-baseline="central" class="lens-count">12 narrower</text></g></a></svg></div><div class="lens-scroll lens-down"><svg class="lens" style="min-width:179px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 173" width="204" height="173" aria-hidden="true" data-focus="https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition"><defs><marker id="lens-column-to" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="lens-head"/></marker></defs><path d="M30,46 V138" class="lens-e"/><path d="M30,90 H52" class="lens-e lens-related"/><path d="M30,138 H52" class="lens-e lens-related"/><text x="52" y="68" class="lens-el">related</text><a href="../c/call-for-competition.html" tabindex="-1"><g class="lens-n lens-term lens-focus lens-s-draft" transform="translate(12,12)" data-key="https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition"><title>Call for competition (term), draft</title><rect x="0" y="0" width="180" height="34" rx="7"/><circle class="lens-mark" cx="23" cy="17" r="4"/><text x="32" y="17" dominant-baseline="central" class="lens-name">Call for competition</text></g></a><a href="../c/contract-notice.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(52,73)" data-key="https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice"><title>Contract notice (term), draft</title><rect x="0" y="0" width="138" height="34" rx="7"/><circle class="lens-mark" cx="20" cy="17" r="4"/><text x="29" y="17" dominant-baseline="central" class="lens-name">Contract notice</text></g></a><a href="../c/procedure-type.html" tabindex="-1"><g class="lens-n lens-term lens-s-draft" transform="translate(52,115)" data-key="https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"><title>Procedure type (term), draft · 12 narrower</title><rect x="0" y="0" width="136" height="46" rx="7"/><circle class="lens-mark" cx="19" cy="15" r="4"/><text x="28" y="15" dominant-baseline="central" class="lens-name">Procedure type</text><text x="68" y="33" text-anchor="middle" dominant-baseline="central" class="lens-count">12 narrower</text></g></a></svg></div></div><figcaption><p class="lens-draft-key small"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><circle class="lens-mark" cx="6" cy="6" r="4"/></svg> draft</p><details class="lens-words"><summary>The picture in words</summary><ul class="lens-list"><li><a href="../c/call-for-competition.html">Call for competition</a> is related to <a href="../c/contract-notice.html">Contract notice</a></li><li><a href="../c/call-for-competition.html">Call for competition</a> is related to <a href="../c/procedure-type.html">Procedure type</a></li><li>Draft: <a href="../c/call-for-competition.html">Call for competition</a>, <a href="../c/contract-notice.html">Contract notice</a>, <a href="../c/procedure-type.html">Procedure type</a></li><li><a href="../c/procedure-type.html">Procedure type</a> has 12 narrower terms</li></ul></details></figcaption></figure>
+<dl class="relations"><dt>Broader <a class="explain" data-word="Broader term" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#broader-term" title="What this means" aria-label="Broader term: what this means">?</a></dt><dd><span class="muted">None: a top term of Tendering</span></dd><dt>Related <a class="explain" data-word="Related term" href="https://mluttikh.github.io/termloom/concepts/building-blocks/#related-term" title="What this means" aria-label="Related term: what this means">?</a></dt><dd><span class="chip chip-link"><a href="../c/contract-notice.html" title="A notice that starts a tender procedure and says how companies can bid or ask to take part.">Contract notice</a></span><span class="chip chip-link"><a href="../c/procedure-type.html" title="The rules that decide who can bid in a tender procedure and whether the buyer can negotiate.">Procedure type</a></span></dd></dl>
+
+<p class="ask muted small" id="ask"><span class="label">Ask about this term</span> <a href="https://github.com/mluttikh" rel="noopener">@mluttikh</a> (steward of Tendering)</p>
+</div>
+<div class="part part-ref"><p class="part-head">Reference</p>
+<h2>Other languages</h2><table class="langs"><thead><tr><th>Language</th><th>Name</th><th>Other names</th><th>Definition</th></tr></thead><tbody><tr><td>English</td><td lang="en">Call for competition</td><td lang="en">call for bids</td><td lang="en">A public request to companies to bid for a contract, or to ask to take part.</td></tr><tr><td>Dutch</td><td lang="nl">Oproep tot mededinging</td><td lang="nl"></td><td lang="nl">Een openbare vraag aan bedrijven om in te schrijven op een opdracht, of om zich aan te melden.<p><span class="label" lang="en">Scope</span> Niet bij een onderhandelingsprocedure zonder voorafgaande oproep en bij een onderhandse procedure. Een IIB-dienstenprocedure hoefde niet vooraf te worden aangekondigd, dus daar is het niet bekend. Bij elke andere soort procedure hoort er een.</p></td></tr></tbody></table>
+<details class="ref-fold history"><summary><h2>History</h2> <span class="muted small">last changed 31 December 2026</span></summary><ol class="history"><li><span class="muted small">31 December 2026</span> The advice about competition is shorter, and gives its reason <span class="muted small">· mluttikh</span></li><li><span class="muted small">31 December 2026</span> The advice about competition says when it doesn&#39;t apply <span class="muted small">· mluttikh</span></li><li><span class="muted small">31 December 2026</span> Call for competition is a term: which procedures have none, and what to count in a question about competition <span class="muted small">· mluttikh</span></li></ol><p class="muted small">Contributors: mluttikh. <a href="https://github.com/mluttikh/dutch-tender-vocabulary/commits/main/vocab/tendering/call-for-competition.ttl">All changes</a></p></details>
+<details class="expert"><summary>Technical details</summary><p><span class="label">Identifier</span> <code class="iri">https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition</code> <button type="button" class="copy js-only" data-copy="https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition">Copy</button></p><p><span class="label">Short form</span> <code>tender:call-for-competition</code> · <span class="label">File</span> <code>vocab/tendering/call-for-competition.ttl</code></p><div class="copy-box"><pre class="source" tabindex="0"><code>@prefix adms: &lt;http://www.w3.org/ns/adms#&gt; .
+@prefix admsstatus: &lt;http://purl.org/adms/status/&gt; .
+@prefix cmns-av: &lt;https://www.omg.org/spec/Commons/AnnotationVocabulary/&gt; .
+@prefix skos: &lt;http://www.w3.org/2004/02/skos/core#&gt; .
+@prefix tender: &lt;https://mluttikh.github.io/dutch-tender-vocabulary/def/&gt; .
+
+tender:call-for-competition
+    a skos:Concept ;
+    skos:prefLabel &quot;Call for competition&quot;@en,
+        &quot;Oproep tot mededinging&quot;@nl ;
+    skos:altLabel &quot;call for bids&quot;@en ;
+    skos:definition &quot;A public request to companies to bid for a contract, or to ask to take part.&quot;@en,
+        &quot;Een openbare vraag aan bedrijven om in te schrijven op een opdracht, of om zich aan te melden.&quot;@nl ;
+    skos:scopeNote &quot;Not in a negotiated procedure without prior call, nor in a private procedure. An IIB services procedure didn&#39;t have to be announced beforehand, so there it isn&#39;t known. Every other procedure type has one.&quot;@en,
+        &quot;Niet bij een onderhandelingsprocedure zonder voorafgaande oproep en bij een onderhandse procedure. Een IIB-dienstenprocedure hoefde niet vooraf te worden aangekondigd, dus daar is het niet bekend. Bij elke andere soort procedure hoort er een.&quot;@nl ;
+    cmns-av:usageNote &quot;In a question about competition, count only tender procedures with a call, because without one the buyer didn&#39;t have to ask for more bids. But if the question names a procedure type, count that one.&quot;@en ;
+    skos:related tender:contract-notice,
+        tender:procedure-type ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .
+</code></pre><button type="button" class="copy-icon js-only" title="Copy the file" aria-label="Copy the file"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></button><span class="copy-said" role="status"></span></div></details>
+</div></article>
+  </div>  <aside class="feedback" aria-labelledby="fb-title">
+<h2 id="fb-title">Is this right?</h2>    <p>Your input goes straight to the people who maintain this term (@mluttikh).</p>
+    <div class="fb-buttons">
+<a class="btn primary" href="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=term-comment.yml&amp;title=%5Bcomment%5D+Call+for+competition&amp;concept=Call+for+competition+%28https%3A%2F%2Fmluttikh.github.io%2Fdutch-tender-vocabulary%2Fdef%2Fcall-for-competition%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fdutch-tender-vocabulary%2Fc%2Fcall-for-competition.html&amp;version=2a076fa&amp;current=A+public+request+to+companies+to+bid+for+a+contract%2C+or+to+ask+to+take+part." target="_blank" rel="noopener">Ask or comment</a>    <details class="fb-more">
+      <summary class="btn">Suggest a change</summary>
+      <div class="fb-choices">
+        <button type="button" class="btn js-only" hidden data-suggest-open data-json="../c/call-for-competition.json" data-root="../"
+          data-base="https://mluttikh.github.io/dutch-tender-vocabulary/def/" data-languages="en,nl" data-label="Call for competition"          data-gh="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=suggest-change.yml&amp;title=%5Bchange%5D+Call+for+competition&amp;concept=Call+for+competition+%28https%3A%2F%2Fmluttikh.github.io%2Fdutch-tender-vocabulary%2Fdef%2Fcall-for-competition%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fdutch-tender-vocabulary%2Fc%2Fcall-for-competition.html&amp;version=2a076fa&amp;current=A+public+request+to+companies+to+bid+for+a+contract%2C+or+to+ask+to+take+part.">Change the text fields</button>
+<a class="btn" href="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=suggest-change.yml&amp;title=%5Bchange%5D+Call+for+competition&amp;concept=Call+for+competition+%28https%3A%2F%2Fmluttikh.github.io%2Fdutch-tender-vocabulary%2Fdef%2Fcall-for-competition%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fdutch-tender-vocabulary%2Fc%2Fcall-for-competition.html&amp;version=2a076fa&amp;current=A+public+request+to+companies+to+bid+for+a+contract%2C+or+to+ask+to+take+part." target="_blank" rel="noopener">Describe it in words</a>
+<a class="btn" href="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=new-term.yml&amp;title=%5Bnew+term%5D+under+Call+for+competition&amp;concept=Call+for+competition+%28https%3A%2F%2Fmluttikh.github.io%2Fdutch-tender-vocabulary%2Fdef%2Fcall-for-competition%29&amp;page=https%3A%2F%2Fmluttikh.github.io%2Fdutch-tender-vocabulary%2Fc%2Fcall-for-competition.html&amp;version=2a076fa&amp;parent=Call+for+competition+%28https%3A%2F%2Fmluttikh.github.io%2Fdutch-tender-vocabulary%2Fdef%2Fcall-for-competition%29" target="_blank" rel="noopener">Propose a narrower term</a>      </div>
+    </details>
+    <p class="muted small">Opens a short form on GitHub with this term already filled in. <a href="../feedback.html">How this works</a></p>
+    </div>
+<p class="muted small edit-link">Maintainer? <a href="../edit/#term=call-for-competition">Edit this term</a></p>  </aside><script src="../assets/suggest.js?v=97a96f13b1" defer></script></div>
+</div></main>
+<footer class="wrap foot">
+  <span>Dutch Tender Vocabulary · version 0.2.0 · this page: 2a076fa, changed 31 December 2026<br>License: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · Made from <a href="https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen">TenderNed</a>, <a href="https://github.com/OP-TED/ePO">names from the eProcurement Ontology (ePO) 5.2.0, © European Union, EUPL 1.2</a>, <a href="http://publications.europa.eu/resource/authority/procurement-procedure-type">names of procedure types from the EU Vocabularies, © European Union</a></span>
+  <div class="theme-switch js-only" role="group" aria-label="Theme">
+    <button type="button" data-theme-choice="" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</button><button type="button" data-theme-choice="light" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</button><button type="button" data-theme-choice="dark" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</button>
+  </div>
+  <span><a href="../feedback.html">How to give feedback</a> · <a href="../picker.html">Use these terms in your forms</a> · made with termloom 0.25.0</span>
+</footer>
+</body>
+</html>

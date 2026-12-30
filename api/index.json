@@ -1,7 +1,7 @@
 {
  "title": "Dutch Tender Vocabulary",
  "description": "What the words in the open data about Dutch public tenders mean: tender procedures, lots, bids, awards and the amounts in them.",
- "version": "0.1.0",
+ "version": "0.2.0",
  "license": {
   "title": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -27,7 +27,7 @@
    "title": "Tendering",
    "page": "m/tendering.html",
    "json": "api/m/tendering.json",
-   "terms": 31,
+   "terms": 35,
    "classes": 13,
    "properties": 14,
    "individuals": 0,
@@ -38,7 +38,7 @@
    "title": "Awards and contracts",
    "page": "m/contracts.html",
    "json": "api/m/contracts.json",
-   "terms": 12,
+   "terms": 13,
    "classes": 5,
    "properties": 8,
    "individuals": 0,

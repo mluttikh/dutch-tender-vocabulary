@@ -63,25 +63,25 @@
  ],
  "minimum": null,
  "score": 0.855,
- "passed": 602,
- "applicable": 704,
+ "passed": 636,
+ "applicable": 744,
  "ready": 0,
- "total": 99,
+ "total": 104,
  "modules": {
   "tendering": {
    "score": 0.857,
-   "passed": 355,
-   "applicable": 414,
+   "passed": 382,
+   "applicable": 446,
    "ready": 0,
-   "total": 58,
+   "total": 62,
    "complete": false,
    "gaps": {
     "definition": 0,
-    "names": 0,
+    "names": 1,
     "synonyms": 0,
     "datatype": 0,
     "owner": 0,
-    "approved": 58,
+    "approved": 62,
     "ai-checked": 0,
     "disambiguated": 0,
     "clean-text": 0,
@@ -89,7 +89,9 @@
    },
    "items": {
     "definition": [],
-    "names": [],
+    "names": [
+     "IIB services procedure (tender:iib-services-procedure)"
+    ],
     "synonyms": [],
     "datatype": [],
     "owner": [],
@@ -97,8 +99,8 @@
      "Award criterion (tender:award-criterion)",
      "Award notice (tender:award-notice)",
      "Bid (tender:bid)",
-     "Competitive dialogue (tender:competitive-dialogue)",
-     "Competitive procedure with negotiation (tender:competitive-procedure-with-negotiation)"
+     "Call for competition (tender:call-for-competition)",
+     "Competitive dialogue (tender:competitive-dialogue)"
     ],
     "ai-checked": [],
     "disambiguated": [],
@@ -109,11 +111,11 @@
    }
   },
   "contracts": {
-   "score": 0.855,
-   "passed": 153,
-   "applicable": 179,
+   "score": 0.856,
+   "passed": 160,
+   "applicable": 187,
    "ready": 0,
-   "total": 25,
+   "total": 26,
    "complete": false,
    "gaps": {
     "definition": 0,
@@ -121,7 +123,7 @@
     "synonyms": 0,
     "datatype": 0,
     "owner": 0,
-    "approved": 25,
+    "approved": 26,
     "ai-checked": 0,
     "disambiguated": 0,
     "clean-text": 0,
@@ -215,6 +217,9 @@
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer": [
    "approved"
   ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition": [
+   "approved"
+  ],
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue": [
    "approved"
   ],
@@ -242,6 +247,9 @@
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice": [
    "approved"
   ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-under-dynamic-purchasing-system": [
+   "approved"
+  ],
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/correction-notice": [
    "approved"
   ],
@@ -261,6 +269,13 @@
    "approved"
   ],
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/highest-bid": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/hiring-website": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure": [
+   "names",
    "approved"
   ],
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership": [
@@ -487,12 +502,16 @@
   ],
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-bid": [
    "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract": [
+   "approved"
   ]
  },
  "branches": {
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice": 7,
-  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type": 11,
-  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract": 3,
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type": 12,
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract": 4,
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract": 1,
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder": 2,
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization": 1
  }

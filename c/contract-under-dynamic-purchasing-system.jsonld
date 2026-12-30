@@ -1,0 +1,60 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:contract-under-dynamic-purchasing-system",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Contract under a dynamic purchasing system",
+     "@language": "en"
+    },
+    {
+     "@value": "Opdracht binnen een dynamisch aankoopsysteem",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A public contract for which only the suppliers in a dynamic purchasing system can bid.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een overheidsopdracht waarop alleen de leveranciers in een dynamisch aankoopsysteem kunnen inschrijven.",
+     "@language": "nl"
+    }
+   ],
+   "skos:scopeNote": [
+    {
+     "@value": "It isn't the system itself: that is a dynamic purchasing system.",
+     "@language": "en"
+    },
+    {
+     "@value": "Het is niet het systeem zelf: dat is een dynamisch aankoopsysteem.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:public-contract"
+   },
+   "skos:related": {
+    "@id": "tender:dynamic-purchasing-system"
+   },
+   "skos:inScheme": {
+    "@id": "tender:contracts"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:historyNote": {
+    "@value": "TenderNed used it as a kind of contract mostly in 2016 and 2017, and hardly after that. The last is from December 2023.",
+    "@language": "en"
+   }
+  }
+ ]
+}

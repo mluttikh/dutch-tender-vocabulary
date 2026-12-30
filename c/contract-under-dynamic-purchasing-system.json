@@ -1,0 +1,86 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-under-dynamic-purchasing-system",
+ "page": "c/contract-under-dynamic-purchasing-system.html",
+ "name": "Contract under a dynamic purchasing system",
+ "kind": "term",
+ "id": "contract-under-dynamic-purchasing-system",
+ "path": "vocab/contracts/contract-under-dynamic-purchasing-system.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Contract under a dynamic purchasing system",
+  "nl": "Opdracht binnen een dynamisch aankoopsysteem"
+ },
+ "definitions": {
+  "en": "A public contract for which only the suppliers in a dynamic purchasing system can bid.",
+  "nl": "Een overheidsopdracht waarop alleen de leveranciers in een dynamisch aankoopsysteem kunnen inschrijven."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "It isn't the system itself: that is a dynamic purchasing system.",
+  "nl": "Het is niet het systeem zelf: dat is een dynamisch aankoopsysteem."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {
+  "en": [
+   "TenderNed used it as a kind of contract mostly in 2016 and 2017, and hardly after that. The last is from December 2023."
+  ]
+ },
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts",
+  "Contract",
+  "Public contract"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Contract under a dynamic purchasing system is a kind of Public contract."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Dynamic purchasing system."
+  }
+ ]
+}

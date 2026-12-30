@@ -1,1 +1,1 @@
-TermloomShard("n/ag",[[16,"Contract","Overeenkomst","agreement"],[37,"Award notice","Aankondiging van een gegunde opdracht","aankondiging gegunde opdracht","AGO"],[70,"Framework agreement","Raamovereenkomst","framework contract","raamcontract"]]);
+TermloomShard("n/ag",[[16,"Contract","Overeenkomst","agreement"],[37,"Award notice","Aankondiging van een gegunde opdracht","aankondiging gegunde opdracht","AGO"],[72,"Framework agreement","Raamovereenkomst","framework contract","raamcontract"]]);

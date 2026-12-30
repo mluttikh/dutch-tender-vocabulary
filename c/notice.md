@@ -6,7 +6,7 @@ An official publication about a tender procedure, such as its start, a correctio
 
 - Notice is a top term of Tendering.
 - It has 7 narrower terms: Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice, Market consultation notice and 1 more.
-- It is related to Tender procedure.
+- It is related to Hiring website and Tender procedure.
 - In the ontology it is the class Notice.
 - Also called: publication.
 - Usage: Count notices for how much was published, not for how many tenders there were, because one tender procedure can have several.

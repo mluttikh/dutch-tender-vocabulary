@@ -1,1 +1,1 @@
-TermloomShard("n/su",[[18,"Supplier","Leverancier","contractor","winner","opdrachtnemer"],[45,"Subcontractor","Onderaannemer"],[71,"Submission deadline","Sluitingsdatum","closing date","uiterste inschrijfdatum"],[108,"mart.fct_award.supplier_key","supplier_key","awarded to"]]);
+TermloomShard("n/su",[[18,"Supplier","Leverancier","contractor","winner","opdrachtnemer"],[45,"Subcontractor","Onderaannemer"],[73,"Submission deadline","Sluitingsdatum","closing date","uiterste inschrijfdatum"],[112,"mart.fct_award.supplier_key","supplier_key","awarded to"]]);

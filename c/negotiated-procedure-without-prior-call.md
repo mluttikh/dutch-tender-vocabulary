@@ -10,3 +10,4 @@ A procedure type in which the buyer negotiates with one or more companies of its
 - Codes: Onderhandeling zonder bekendmaking (Procedure names); Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging (Procedure names).
 - Usage: Show these apart in a question about competition, because the buyer didn't have to ask for more bids.
 - Scope: The law allows it only in special cases, such as extreme urgency, or when only one company can deliver.
+- History: TenderNed called it 'Onderhandeling zonder bekendmaking' until the end of 2020.

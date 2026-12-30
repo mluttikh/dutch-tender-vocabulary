@@ -70,6 +70,11 @@
  "notConfusedWith": [],
  "mentionedIn": [
   {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
+   "name": "Call for competition",
+   "field": "usage"
+  },
+  {
    "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
    "name": "Negotiated procedure without prior call for competition",
    "field": "usage"

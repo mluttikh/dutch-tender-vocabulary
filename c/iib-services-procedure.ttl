@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:iib-services-procedure
+    a skos:Concept ;
+    skos:prefLabel "IIB services procedure"@en,
+        "IIB-dienstenprocedure"@nl ;
+    skos:hiddenLabel "2B services"@en,
+        "2B-diensten"@nl ;
+    skos:definition "A procedure type for services that the European rules of 2004 freed from most of their requirements, such as health care, education and legal advice."@en,
+        "Een soort procedure voor diensten waarvoor de meeste eisen van de Europese regels uit 2004 niet golden, zoals zorg, onderwijs en juridisch advies."@nl ;
+    skos:scopeNote "Only for notices from the time of the old rules. The open data has almost only award notices, because such a tender procedure didn't have to be announced beforehand."@en,
+        "Alleen voor aankondigingen uit de tijd van de oude regels. In de open data staan bijna alleen gegunde opdrachten, omdat zo'n aanbesteding niet vooraf hoefde te worden aangekondigd."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Procedure IIB diensten"^^tender:procedure-names ;
+    skos:historyNote "In use until 2016: the Dutch law with the new European rules began on 1 July 2016. TenderNed has almost none after that year; the last is from May 2018."@en .

@@ -76,6 +76,18 @@
    "md": "c/contract-date.md"
   },
   {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-under-dynamic-purchasing-system",
+   "id": "contract-under-dynamic-purchasing-system",
+   "name": "Contract under a dynamic purchasing system",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/contract-under-dynamic-purchasing-system.html",
+   "json": "c/contract-under-dynamic-purchasing-system.json",
+   "ttl": "c/contract-under-dynamic-purchasing-system.ttl",
+   "jsonld": "c/contract-under-dynamic-purchasing-system.jsonld",
+   "md": "c/contract-under-dynamic-purchasing-system.md"
+  },
+  {
    "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/estimated-value",
    "id": "estimated-value",
    "name": "Estimated value",

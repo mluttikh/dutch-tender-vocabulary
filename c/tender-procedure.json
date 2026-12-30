@@ -88,6 +88,16 @@
    "field": "scope"
   },
   {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
+   "name": "Call for competition",
+   "field": "usage"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure",
+   "name": "IIB services procedure",
+   "field": "scope"
+  },
+  {
    "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot",
    "name": "Lot",
    "field": "scope"
@@ -95,6 +105,11 @@
   {
    "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice",
    "name": "Notice",
+   "field": "usage"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract",
+   "name": "Time to contract",
    "field": "usage"
   }
  ],

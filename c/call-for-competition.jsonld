@@ -1,0 +1,70 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:call-for-competition",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Call for competition",
+     "@language": "en"
+    },
+    {
+     "@value": "Oproep tot mededinging",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": {
+    "@value": "call for bids",
+    "@language": "en"
+   },
+   "skos:definition": [
+    {
+     "@value": "A public request to companies to bid for a contract, or to ask to take part.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een openbare vraag aan bedrijven om in te schrijven op een opdracht, of om zich aan te melden.",
+     "@language": "nl"
+    }
+   ],
+   "skos:scopeNote": [
+    {
+     "@value": "Not in a negotiated procedure without prior call, nor in a private procedure. An IIB services procedure didn't have to be announced beforehand, so there it isn't known. Every other procedure type has one.",
+     "@language": "en"
+    },
+    {
+     "@value": "Niet bij een onderhandelingsprocedure zonder voorafgaande oproep en bij een onderhandse procedure. Een IIB-dienstenprocedure hoefde niet vooraf te worden aangekondigd, dus daar is het niet bekend. Bij elke andere soort procedure hoort er een.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": {
+    "@value": "In a question about competition, count only tender procedures with a call, because without one the buyer didn't have to ask for more bids. But if the question names a procedure type, count that one.",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "tender:contract-notice"
+    },
+    {
+     "@id": "tender:procedure-type"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "tender:tendering"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

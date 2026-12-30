@@ -25,11 +25,11 @@
    "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue",
    "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation",
    "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-tendering",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure",
    "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership",
    "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
    "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure",
-   "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-procedure",
-   "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-one-stage-procedure"
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-procedure"
   ]
  },
  "scope": {},
@@ -69,7 +69,7 @@
  "valuesUnder": [
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
  ],
- "values": 11,
+ "values": 12,
  "divisions": [],
  "keys": [],
  "properties": [],
@@ -78,6 +78,7 @@
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-tendering",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure",
@@ -109,7 +110,7 @@
   },
   {
    "aspect": "has",
-   "text": "Its values are the terms under Procedure type: 11 now."
+   "text": "Its values are the terms under Procedure type: 12 now."
   },
   {
    "aspect": "not",

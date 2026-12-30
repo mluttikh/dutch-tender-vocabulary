@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:hiring-website
+    a skos:Concept ;
+    skos:prefLabel "Hiring website"@en,
+        "Inhuurplatform"@nl ;
+    skos:definition "A website where buyers ask for temporary staff, and that publishes each assignment as a tender procedure of its own."@en,
+        "Een website waar aanbestedende diensten tijdelijk personeel vragen, en die elke opdracht als een eigen aanbesteding publiceert."@nl ;
+    cmns-av:usageNote "Leave these notices out of a question about competition, unless it asks about hiring websites, because in some years nearly every assignment has one bid, whatever the real number was."@en ;
+    skos:example "WerkenInZuidoostBrabant.nl"@en ;
+    skos:related tender:dynamic-purchasing-system,
+        tender:notice ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .

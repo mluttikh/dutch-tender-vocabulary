@@ -10,8 +10,8 @@ Every term, group of terms, class, property and individual has a page (HTML) and
 
 ## Modules
 
-- [Tendering](https://mluttikh.github.io/dutch-tender-vocabulary/m/tendering.html): 31 terms, 13 classes. How a tender procedure runs: its lots, its notices, its type, and the bids.
-- [Awards and contracts](https://mluttikh.github.io/dutch-tender-vocabulary/m/contracts.html): 12 terms, 5 classes. Who wins what, in what kind of contract, and for which amount.
+- [Tendering](https://mluttikh.github.io/dutch-tender-vocabulary/m/tendering.html): 35 terms, 13 classes. How a tender procedure runs: its lots, its notices, its type, and the bids.
+- [Awards and contracts](https://mluttikh.github.io/dutch-tender-vocabulary/m/contracts.html): 13 terms, 5 classes. Who wins what, in what kind of contract, and for which amount.
 - [Parties](https://mluttikh.github.io/dutch-tender-vocabulary/m/parties.html): 7 terms, 5 classes. The organizations in a tender procedure, and the role each one has.
 
 ## Data

@@ -1,0 +1,75 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract",
+ "page": "c/time-to-contract.html",
+ "name": "Time to contract",
+ "kind": "term",
+ "id": "time-to-contract",
+ "path": "vocab/tendering/time-to-contract.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Time to contract",
+  "nl": "Doorlooptijd"
+ },
+ "definitions": {
+  "en": "The time between the contract notice of a tender procedure and the day on which the contract is signed.",
+  "nl": "De tijd tussen de aankondiging van een opdracht en de dag waarop de overeenkomst wordt ondertekend."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Only compare tender procedures with a contract notice. Say how many you leave out, because many award notices can't be linked to one."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Time to contract is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Contract date and Contract notice."
+  }
+ ]
+}

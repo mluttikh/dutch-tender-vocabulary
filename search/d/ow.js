@@ -1,1 +1,1 @@
-TermloomShard("d/ow",{"own":[2,60,67,121]});
+TermloomShard("d/ow",{"own":[2,47,61,69,125]});

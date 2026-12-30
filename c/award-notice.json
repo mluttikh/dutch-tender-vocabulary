@@ -72,7 +72,18 @@
  ],
  "valueOf": [],
  "notConfusedWith": [],
- "mentionedIn": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure",
+   "name": "IIB services procedure",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract",
+   "name": "Time to contract",
+   "field": "usage"
+  }
+ ],
  "memberOf": [],
  "more": [],
  "usedBy": [],

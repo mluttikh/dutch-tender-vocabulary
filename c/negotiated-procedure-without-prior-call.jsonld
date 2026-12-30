@@ -80,7 +80,11 @@
      "@value": "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging",
      "@type": "tender:procedure-names"
     }
-   ]
+   ],
+   "skos:historyNote": {
+    "@value": "TenderNed called it 'Onderhandeling zonder bekendmaking' until the end of 2020.",
+    "@language": "en"
+   }
   }
  ]
 }

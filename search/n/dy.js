@@ -1,1 +1,1 @@
-TermloomShard("n/dy",[[91,"Dynamic purchasing system","Dynamisch aankoopsysteem","DPS","DAS"]]);
+TermloomShard("n/dy",[[95,"Dynamic purchasing system","Dynamisch aankoopsysteem","DPS","DAS"],[174,"Contract under a dynamic purchasing system","Opdracht binnen een dynamisch aankoopsysteem"]]);

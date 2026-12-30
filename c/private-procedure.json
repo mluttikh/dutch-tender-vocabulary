@@ -60,7 +60,13 @@
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType"
  ],
  "notConfusedWith": [],
- "mentionedIn": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
+   "name": "Call for competition",
+   "field": "scope"
+  }
+ ],
  "memberOf": [],
  "more": [],
  "usedBy": [],

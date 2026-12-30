@@ -1,1 +1,1 @@
-TermloomShard("n/sm",[[113,"mart.dim_organization.is_sme","is_sme","Small or medium-sized enterprise","SME","mkb"],[139,"Small or medium-sized enterprise","Midden- en kleinbedrijf","SME","mkb"]]);
+TermloomShard("n/sm",[[117,"mart.dim_organization.is_sme","is_sme","Small or medium-sized enterprise","SME","mkb"],[143,"Small or medium-sized enterprise","Midden- en kleinbedrijf","SME","mkb"]]);

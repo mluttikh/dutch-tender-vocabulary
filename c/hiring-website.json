@@ -1,0 +1,79 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/hiring-website",
+ "page": "c/hiring-website.html",
+ "name": "Hiring website",
+ "kind": "term",
+ "id": "hiring-website",
+ "path": "vocab/tendering/hiring-website.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Hiring website",
+  "nl": "Inhuurplatform"
+ },
+ "definitions": {
+  "en": "A website where buyers ask for temporary staff, and that publishes each assignment as a tender procedure of its own.",
+  "nl": "Een website waar aanbestedende diensten tijdelijk personeel vragen, en die elke opdracht als een eigen aanbesteding publiceert."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {
+   "en": [
+    "WerkenInZuidoostBrabant.nl"
+   ]
+  },
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Leave these notices out of a question about competition, unless it asks about hiring websites, because in some years nearly every assignment has one bid, whatever the real number was."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Hiring website is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Dynamic purchasing system and Notice."
+  }
+ ]
+}

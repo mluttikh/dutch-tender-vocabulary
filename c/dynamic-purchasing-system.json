@@ -49,7 +49,9 @@
  "broader": [],
  "narrower": [],
  "related": [
-  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement"
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-under-dynamic-purchasing-system",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/hiring-website"
  ],
  "codes": [],
  "mappings": [
@@ -76,6 +78,11 @@
  ],
  "mentionedIn": [
   {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-under-dynamic-purchasing-system",
+   "name": "Contract under a dynamic purchasing system",
+   "field": "scope"
+  },
+  {
    "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement",
    "name": "Framework agreement",
    "field": "scope"
@@ -98,7 +105,7 @@
   },
   {
    "aspect": "is",
-   "text": "It is related to Framework agreement."
+   "text": "It is related to Contract under a dynamic purchasing system, Framework agreement and Hiring website."
   }
  ]
 }

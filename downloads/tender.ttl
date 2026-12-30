@@ -20,8 +20,8 @@ tender:ontology
         <https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen> ;
     dcterms:description "What the words in the open data about Dutch public tenders mean: tender procedures, lots, bids, awards and the amounts in them."@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI tendero:0.1.0 ;
-    owl:versionInfo "0.1.0" .
+    owl:versionIRI tendero:0.2.0 ;
+    owl:versionInfo "0.2.0" .
 
 tender:contracts
     a skos:ConceptScheme ;
@@ -40,7 +40,7 @@ tender:contracts
         tender:number-of-winners,
         tender:placeholder-amount ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.1.0" .
+    owl:versionInfo "0.2.0" .
 
 tender:parties
     a skos:ConceptScheme ;
@@ -54,7 +54,7 @@ tender:parties
         tender:organization,
         tender:subcontractor ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.1.0" .
+    owl:versionInfo "0.2.0" .
 
 tender:tendering
     a skos:ConceptScheme ;
@@ -65,8 +65,10 @@ tender:tendering
         <https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen> ;
     skos:hasTopConcept tender:award-criterion,
         tender:bid,
+        tender:call-for-competition,
         tender:dynamic-purchasing-system,
         tender:highest-bid,
+        tender:hiring-website,
         tender:lot,
         tender:lowest-bid,
         tender:notice,
@@ -75,9 +77,10 @@ tender:tendering
         tender:product-code,
         tender:submission-deadline,
         tender:tender-procedure,
-        tender:time-to-bid ;
+        tender:time-to-bid,
+        tender:time-to-contract ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.1.0" .
+    owl:versionInfo "0.2.0" .
 
 tender:award
     a skos:Concept ;
@@ -201,6 +204,22 @@ tender:buyer
     skos:closeMatch epo:Buyer ;
     adms:status admsstatus:UnderDevelopment .
 
+tender:call-for-competition
+    a skos:Concept ;
+    skos:prefLabel "Call for competition"@en,
+        "Oproep tot mededinging"@nl ;
+    skos:altLabel "call for bids"@en ;
+    skos:definition "A public request to companies to bid for a contract, or to ask to take part."@en,
+        "Een openbare vraag aan bedrijven om in te schrijven op een opdracht, of om zich aan te melden."@nl ;
+    skos:scopeNote "Not in a negotiated procedure without prior call, nor in a private procedure. An IIB services procedure didn't have to be announced beforehand, so there it isn't known. Every other procedure type has one."@en,
+        "Niet bij een onderhandelingsprocedure zonder voorafgaande oproep en bij een onderhandse procedure. Een IIB-dienstenprocedure hoefde niet vooraf te worden aangekondigd, dus daar is het niet bekend. Bij elke andere soort procedure hoort er een."@nl ;
+    cmns-av:usageNote "In a question about competition, count only tender procedures with a call, because without one the buyer didn't have to ask for more bids. But if the question names a procedure type, count that one."@en ;
+    skos:related tender:contract-notice,
+        tender:procedure-type ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .
+
 tender:competitive-dialogue
     a skos:Concept,
         tendero:ProcedureType ;
@@ -322,6 +341,20 @@ tender:contract-notice
     adms:status admsstatus:UnderDevelopment ;
     skos:notation "AAO"^^tender:notice-codes .
 
+tender:contract-under-dynamic-purchasing-system
+    a skos:Concept ;
+    skos:prefLabel "Contract under a dynamic purchasing system"@en,
+        "Opdracht binnen een dynamisch aankoopsysteem"@nl ;
+    skos:definition "A public contract for which only the suppliers in a dynamic purchasing system can bid."@en,
+        "Een overheidsopdracht waarop alleen de leveranciers in een dynamisch aankoopsysteem kunnen inschrijven."@nl ;
+    skos:scopeNote "It isn't the system itself: that is a dynamic purchasing system."@en,
+        "Het is niet het systeem zelf: dat is een dynamisch aankoopsysteem."@nl ;
+    skos:broader tender:public-contract ;
+    skos:related tender:dynamic-purchasing-system ;
+    skos:inScheme tender:contracts ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:historyNote "TenderNed used it as a kind of contract mostly in 2016 and 2017, and hardly after that. The last is from December 2023."@en .
+
 tender:correction-notice
     a skos:Concept ;
     skos:prefLabel "Correction notice"@en,
@@ -420,6 +453,37 @@ tender:highest-bid
     skos:inScheme tender:tendering ;
     adms:status admsstatus:UnderDevelopment .
 
+tender:hiring-website
+    a skos:Concept ;
+    skos:prefLabel "Hiring website"@en,
+        "Inhuurplatform"@nl ;
+    skos:definition "A website where buyers ask for temporary staff, and that publishes each assignment as a tender procedure of its own."@en,
+        "Een website waar aanbestedende diensten tijdelijk personeel vragen, en die elke opdracht als een eigen aanbesteding publiceert."@nl ;
+    cmns-av:usageNote "Leave these notices out of a question about competition, unless it asks about hiring websites, because in some years nearly every assignment has one bid, whatever the real number was."@en ;
+    skos:example "WerkenInZuidoostBrabant.nl"@en ;
+    skos:related tender:dynamic-purchasing-system,
+        tender:notice ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:iib-services-procedure
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "IIB services procedure"@en,
+        "IIB-dienstenprocedure"@nl ;
+    skos:hiddenLabel "2B services"@en,
+        "2B-diensten"@nl ;
+    skos:definition "A procedure type for services that the European rules of 2004 freed from most of their requirements, such as health care, education and legal advice."@en,
+        "Een soort procedure voor diensten waarvoor de meeste eisen van de Europese regels uit 2004 niet golden, zoals zorg, onderwijs en juridisch advies."@nl ;
+    skos:scopeNote "Only for notices from the time of the old rules. The open data has almost only award notices, because such a tender procedure didn't have to be announced beforehand."@en,
+        "Alleen voor aankondigingen uit de tijd van de oude regels. In de open data staan bijna alleen gegunde opdrachten, omdat zo'n aanbesteding niet vooraf hoefde te worden aangekondigd."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Procedure IIB diensten"^^tender:procedure-names ;
+    skos:historyNote "In use until 2016: the Dutch law with the new European rules began on 1 July 2016. TenderNed has almost none after that year; the last is from May 2018."@en .
+
 tender:innovation-partnership
     a skos:Concept,
         tendero:ProcedureType ;
@@ -494,7 +558,8 @@ tender:negotiated-procedure-without-prior-call
     skos:exactMatch procedure-type:neg-wo-call ;
     adms:status admsstatus:UnderDevelopment ;
     skos:notation "Onderhandeling zonder bekendmaking"^^tender:procedure-names,
-        "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging"^^tender:procedure-names .
+        "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging"^^tender:procedure-names ;
+    skos:historyNote "TenderNed called it 'Onderhandeling zonder bekendmaking' until the end of 2020."@en .
 
 tender:notice
     a skos:Concept ;
@@ -1315,6 +1380,7 @@ tender:procedure-type
     skos:narrower tender:competitive-dialogue,
         tender:competitive-procedure-with-negotiation,
         tender:competitive-tendering,
+        tender:iib-services-procedure,
         tender:innovation-partnership,
         tender:negotiated-procedure-without-prior-call,
         tender:open-house-procedure,
@@ -1350,6 +1416,7 @@ tender:public-contract
     skos:definition "A contract in which a buyer pays a supplier for works, goods or services."@en,
         "Een overeenkomst waarin een aanbestedende dienst een leverancier betaalt voor werken, leveringen of diensten."@nl ;
     skos:broader tender:contract ;
+    skos:narrower tender:contract-under-dynamic-purchasing-system ;
     skos:inScheme tender:contracts ;
     adms:status admsstatus:UnderDevelopment .
 
@@ -1451,6 +1518,19 @@ tender:time-to-bid
         "De tijd tussen de aankondiging van de opdracht en de laatste dag waarop een bedrijf kan inschrijven."@nl ;
     skos:related tender:contract-notice,
         tender:submission-deadline ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:time-to-contract
+    a skos:Concept ;
+    skos:prefLabel "Time to contract"@en,
+        "Doorlooptijd"@nl ;
+    skos:definition "The time between the contract notice of a tender procedure and the day on which the contract is signed."@en,
+        "De tijd tussen de aankondiging van een opdracht en de dag waarop de overeenkomst wordt ondertekend."@nl ;
+    cmns-av:usageNote "Only compare tender procedures with a contract notice. Say how many you leave out, because many award notices can't be linked to one."@en ;
+    skos:related tender:contract-date,
+        tender:contract-notice ;
     skos:topConceptOf tender:tendering ;
     skos:inScheme tender:tendering ;
     adms:status admsstatus:UnderDevelopment .

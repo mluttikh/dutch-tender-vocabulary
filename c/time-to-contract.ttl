@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:time-to-contract
+    a skos:Concept ;
+    skos:prefLabel "Time to contract"@en,
+        "Doorlooptijd"@nl ;
+    skos:definition "The time between the contract notice of a tender procedure and the day on which the contract is signed."@en,
+        "De tijd tussen de aankondiging van een opdracht en de dag waarop de overeenkomst wordt ondertekend."@nl ;
+    cmns-av:usageNote "Only compare tender procedures with a contract notice. Say how many you leave out, because many award notices can't be linked to one."@en ;
+    skos:related tender:contract-date,
+        tender:contract-notice ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .

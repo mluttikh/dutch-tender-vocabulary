@@ -1,0 +1,71 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:iib-services-procedure",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "IIB services procedure",
+     "@language": "en"
+    },
+    {
+     "@value": "IIB-dienstenprocedure",
+     "@language": "nl"
+    }
+   ],
+   "skos:hiddenLabel": [
+    {
+     "@value": "2B services",
+     "@language": "en"
+    },
+    {
+     "@value": "2B-diensten",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type for services that the European rules of 2004 freed from most of their requirements, such as health care, education and legal advice.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure voor diensten waarvoor de meeste eisen van de Europese regels uit 2004 niet golden, zoals zorg, onderwijs en juridisch advies.",
+     "@language": "nl"
+    }
+   ],
+   "skos:scopeNote": [
+    {
+     "@value": "Only for notices from the time of the old rules. The open data has almost only award notices, because such a tender procedure didn't have to be announced beforehand.",
+     "@language": "en"
+    },
+    {
+     "@value": "Alleen voor aankondigingen uit de tijd van de oude regels. In de open data staan bijna alleen gegunde opdrachten, omdat zo'n aanbesteding niet vooraf hoefde te worden aangekondigd.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Procedure IIB diensten",
+    "@type": "tender:procedure-names"
+   },
+   "skos:historyNote": {
+    "@value": "In use until 2016: the Dutch law with the new European rules began on 1 July 2016. TenderNed has almost none after that year; the last is from May 2018.",
+    "@language": "en"
+   }
+  }
+ ]
+}

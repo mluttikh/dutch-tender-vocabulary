@@ -48,7 +48,8 @@
  "narrower": [],
  "related": [
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-date",
-  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract"
  ],
  "codes": [],
  "mappings": [
@@ -97,7 +98,7 @@
   },
   {
    "aspect": "is",
-   "text": "It is related to Award date and Contract."
+   "text": "It is related to Award date, Contract and Time to contract."
   }
  ]
 }

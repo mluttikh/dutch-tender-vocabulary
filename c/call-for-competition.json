@@ -1,0 +1,82 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
+ "page": "c/call-for-competition.html",
+ "name": "Call for competition",
+ "kind": "term",
+ "id": "call-for-competition",
+ "path": "vocab/tendering/call-for-competition.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Call for competition",
+  "nl": "Oproep tot mededinging"
+ },
+ "definitions": {
+  "en": "A public request to companies to bid for a contract, or to ask to take part.",
+  "nl": "Een openbare vraag aan bedrijven om in te schrijven op een opdracht, of om zich aan te melden."
+ },
+ "synonyms": {
+  "en": [
+   "call for bids"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "Not in a negotiated procedure without prior call, nor in a private procedure. An IIB services procedure didn't have to be announced beforehand, so there it isn't known. Every other procedure type has one.",
+  "nl": "Niet bij een onderhandelingsprocedure zonder voorafgaande oproep en bij een onderhandse procedure. Een IIB-dienstenprocedure hoefde niet vooraf te worden aangekondigd, dus daar is het niet bekend. Bij elke andere soort procedure hoort er een."
+ },
+ "usage": {
+  "en": [
+   "In a question about competition, count only tender procedures with a call, because without one the buyer didn't have to ask for more bids. But if the question names a procedure type, count that one."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Call for competition is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Contract notice and Procedure type."
+  }
+ ]
+}

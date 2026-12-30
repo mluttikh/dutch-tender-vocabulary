@@ -40,6 +40,18 @@
    "md": "c/bid.md"
   },
   {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
+   "id": "call-for-competition",
+   "name": "Call for competition",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/call-for-competition.html",
+   "json": "c/call-for-competition.json",
+   "ttl": "c/call-for-competition.ttl",
+   "jsonld": "c/call-for-competition.jsonld",
+   "md": "c/call-for-competition.md"
+  },
+  {
    "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue",
    "id": "competitive-dialogue",
    "name": "Competitive dialogue",
@@ -146,6 +158,30 @@
    "ttl": "c/highest-bid.ttl",
    "jsonld": "c/highest-bid.jsonld",
    "md": "c/highest-bid.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/hiring-website",
+   "id": "hiring-website",
+   "name": "Hiring website",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/hiring-website.html",
+   "json": "c/hiring-website.json",
+   "ttl": "c/hiring-website.ttl",
+   "jsonld": "c/hiring-website.jsonld",
+   "md": "c/hiring-website.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure",
+   "id": "iib-services-procedure",
+   "name": "IIB services procedure",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/iib-services-procedure.html",
+   "json": "c/iib-services-procedure.json",
+   "ttl": "c/iib-services-procedure.ttl",
+   "jsonld": "c/iib-services-procedure.jsonld",
+   "md": "c/iib-services-procedure.md"
   },
   {
    "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership",
@@ -374,6 +410,18 @@
    "ttl": "c/time-to-bid.ttl",
    "jsonld": "c/time-to-bid.jsonld",
    "md": "c/time-to-bid.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-contract",
+   "id": "time-to-contract",
+   "name": "Time to contract",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/time-to-contract.html",
+   "json": "c/time-to-contract.json",
+   "ttl": "c/time-to-contract.ttl",
+   "jsonld": "c/time-to-contract.jsonld",
+   "md": "c/time-to-contract.md"
   }
  ],
  "classes": [

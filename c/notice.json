@@ -58,6 +58,7 @@
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/planning-notice"
  ],
  "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/hiring-website",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure"
  ],
  "codes": [],
@@ -91,6 +92,16 @@
    "field": "usage"
   },
   {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/hiring-website",
+   "name": "Hiring website",
+   "field": "usage"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure",
+   "name": "IIB services procedure",
+   "field": "scope"
+  },
+  {
    "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure",
    "name": "Tender procedure",
    "field": "usage"
@@ -117,7 +128,7 @@
   },
   {
    "aspect": "is",
-   "text": "It is related to Tender procedure."
+   "text": "It is related to Hiring website and Tender procedure."
   },
   {
    "aspect": "is",

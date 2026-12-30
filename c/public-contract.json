@@ -43,7 +43,9 @@
  "broader": [
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
  ],
- "narrower": [],
+ "narrower": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-under-dynamic-purchasing-system"
+ ],
  "related": [],
  "codes": [],
  "mappings": [],
@@ -68,6 +70,10 @@
   {
    "aspect": "is",
    "text": "Public contract is a kind of Contract."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 1 narrower term: Contract under a dynamic purchasing system."
   },
   {
    "aspect": "is",

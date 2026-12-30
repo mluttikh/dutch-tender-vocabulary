@@ -1,1 +1,1 @@
-TermloomShard("n/ov",[[16,"Contract","Overeenkomst","agreement"],[51,"about procedure","over aanbesteding"],[57,"Public contract","Overheidsopdracht"]]);
+TermloomShard("n/ov",[[16,"Contract","Overeenkomst","agreement"],[52,"about procedure","over aanbesteding"],[58,"Public contract","Overheidsopdracht"]]);

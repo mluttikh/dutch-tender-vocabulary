@@ -41,6 +41,7 @@
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-tendering",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/iib-services-procedure",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure",
@@ -51,6 +52,7 @@
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/restricted-procedure"
  ],
  "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
   "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure"
  ],
  "codes": [],
@@ -69,7 +71,18 @@
  ],
  "valueOf": [],
  "notConfusedWith": [],
- "mentionedIn": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
+   "name": "Call for competition",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/call-for-competition",
+   "name": "Call for competition",
+   "field": "usage"
+  }
+ ],
  "memberOf": [],
  "more": [],
  "usedBy": [
@@ -94,11 +107,11 @@
   },
   {
    "aspect": "has",
-   "text": "It has 11 narrower terms: Competitive dialogue, Competitive procedure with negotiation, Competitive tendering for public transport, Innovation partnership, Negotiated procedure without prior call for competition, Open house procedure and 5 more."
+   "text": "It has 12 narrower terms: Competitive dialogue, Competitive procedure with negotiation, Competitive tendering for public transport, IIB services procedure, Innovation partnership, Negotiated procedure without prior call for competition and 6 more."
   },
   {
    "aspect": "is",
-   "text": "It is related to Tender procedure."
+   "text": "It is related to Call for competition and Tender procedure."
   },
   {
    "aspect": "is",

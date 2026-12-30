@@ -1,1 +1,1 @@
-TermloomShard("n/sy",[[69,"Placeholder amount","Symbolisch bedrag","dummy amount"],[91,"Dynamic purchasing system","Dynamisch aankoopsysteem","DPS","DAS"]]);
+TermloomShard("n/sy",[[71,"Placeholder amount","Symbolisch bedrag","dummy amount"],[95,"Dynamic purchasing system","Dynamisch aankoopsysteem","DPS","DAS"],[174,"Contract under a dynamic purchasing system","Opdracht binnen een dynamisch aankoopsysteem"]]);
