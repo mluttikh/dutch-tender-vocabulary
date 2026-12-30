@@ -22,4 +22,5 @@ tender:negotiated-procedure-without-prior-call
     skos:exactMatch procedure-type:neg-wo-call ;
     adms:status admsstatus:UnderDevelopment ;
     skos:notation "Onderhandeling zonder bekendmaking"^^tender:procedure-names,
-        "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging"^^tender:procedure-names .
+        "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging"^^tender:procedure-names ;
+    skos:historyNote "TenderNed called it 'Onderhandeling zonder bekendmaking' until the end of 2020."@en .

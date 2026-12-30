@@ -47,6 +47,16 @@ name different products, so the product of a notice isn't surely that of the ten
 What went well: the tables asked for four terms, and `data requests` had them with their description. Answering them, taking them over in the tables and
 seeing them used took a few commands.
 
+## Step 4: all years, the words
+
+Four new terms for the notices of 2016 to 2026: *IIB services procedure*, *Contract under a dynamic purchasing system*, *Time to contract* and *Hiring website*.
+
+| | What happened | What we did here | What termloom could do |
+|---|---|---|---|
+| D21 | *IIB services procedure* is right for a notice of 2016, and wrong for one of today. Nothing can say so. *Deprecated* is something else: it tells people to stop using the term, also for old data | A history note says until when, in words | A term, or each of its codes, could say *in use from* and *until*. varda could then check a code against the date of a row |
+| D22 | One term has two codes, for one procedure that got another name in 2021. The vocabulary can't say which code is the old one | A history note | The same as D21 |
+| D23 | `termloom set` has no option for a code, so a new code meant writing in the file by hand | Wrote the line, and `check --fix` put it right | `--add code` |
+
 ## What the ontology says
 
 - **Buyer, bidder and supplier are roles.** An organization is a buyer because it buys in a tender procedure, and a supplier because it won an

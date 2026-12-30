@@ -9,8 +9,8 @@ checked them yet.
 
 | Module | What is in it |
 |---|---|
-| Tendering | 31 terms: tender procedure, lot, bid, 11 procedure types and 7 kinds of notice |
-| Awards and contracts | 12 terms: award, contract, award value, framework maximum |
+| Tendering | 34 terms: tender procedure, lot, bid, 12 procedure types and 7 kinds of notice |
+| Awards and contracts | 13 terms: award, contract, award value, framework maximum |
 | Parties | 7 terms: organization, and the roles it can have |
 
 On top of the terms there is an ontology: 23 classes and 26 properties. In it, buyer and supplier are roles, so one organization can be both,
