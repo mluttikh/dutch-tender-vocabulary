@@ -13,7 +13,7 @@ tender:call-for-competition
         "Een openbare vraag aan bedrijven om in te schrijven op een opdracht, of om zich aan te melden."@nl ;
     skos:scopeNote "Not in a negotiated procedure without prior call, nor in a private procedure. An IIB services procedure didn't have to be announced beforehand, so there it isn't known. Every other procedure type has one."@en,
         "Niet bij een onderhandelingsprocedure zonder voorafgaande oproep en bij een onderhandse procedure. Een IIB-dienstenprocedure hoefde niet vooraf te worden aangekondigd, dus daar is het niet bekend. Bij elke andere soort procedure hoort er een."@nl ;
-    cmns-av:usageNote "In a question about competition, such as how often there is only one bid, count only tender procedures with a call for competition. Without one, the buyer didn't have to ask for more bids. Say so in the answer. The European Commission leaves out framework agreements too."@en ;
+    cmns-av:usageNote "In a question about competition, such as how often there is only one bid, count only tender procedures with a call for competition, unless the question itself names a procedure type. Without a call, the buyer didn't have to ask for more bids. Say in the answer what you left out. The European Commission leaves out framework agreements too."@en ;
     skos:related tender:contract-notice,
         tender:procedure-type ;
     skos:topConceptOf tender:tendering ;
