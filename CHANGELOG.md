@@ -5,7 +5,7 @@ The releases of this vocabulary, newest first (written by `termloom release prep
 ## 0.2.0 (2026-12-31)
 
 Five words that the notices of 2016 to 2026 needed: 0.1.0 was made with those of 2025 only. *Call for competition* also says which tender procedures to count in a
-question about competition. TenderNed's old names for buyers and procedures are codes of the terms now.
+question about competition.
 
 Everything is still a draft. An AI helped to write the definitions, and nobody who works with tenders has checked them yet.
 
