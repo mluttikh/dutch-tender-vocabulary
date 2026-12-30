@@ -9,7 +9,7 @@ checked them yet.
 
 | Module | What is in it |
 |---|---|
-| Tendering | 34 terms: tender procedure, lot, bid, 12 procedure types and 7 kinds of notice |
+| Tendering | 35 terms: tender procedure, lot, bid, 12 procedure types and 7 kinds of notice |
 | Awards and contracts | 13 terms: award, contract, award value, framework maximum |
 | Parties | 7 terms: organization, and the roles it can have |
 

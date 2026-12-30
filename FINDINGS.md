@@ -57,6 +57,11 @@ Four new terms for the notices of 2016 to 2026: *IIB services procedure*, *Contr
 | D22 | One term has two codes, for one procedure that got another name in 2021. The vocabulary can't say which code is the old one | A history note | The same as D21 |
 | D23 | `termloom set` has no option for a code, so a new code meant writing in the file by hand | Wrote the line, and `check --fix` put it right | `--add code` |
 
+**Repaired in termloom:** D23, `--add code`, in the next release. D21 and D22 wait until a second vocabulary needs them.
+
+A fifth term came later, when the mart had to say which tenders to count: *Call for competition*. It says which procedure types have none, and for which one
+nobody knows.
+
 ## What the ontology says
 
 - **Buyer, bidder and supplier are roles.** An organization is a buyer because it buys in a tender procedure, and a supplier because it won an
