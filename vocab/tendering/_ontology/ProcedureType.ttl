@@ -15,4 +15,9 @@ tendero:ProcedureType
         "De regels die bepalen wie op een aanbesteding kan inschrijven en of de aanbestedende dienst mag onderhandelen."@nl ;
     adms:status admsstatus:UnderDevelopment ;
     dcterms:subject tender:procedure-type ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:hasValue tender:procedure-type ;
+        owl:onProperty skos:broaderTransitive
+    ] ;
     rdfs:isDefinedBy tender:tendering .
