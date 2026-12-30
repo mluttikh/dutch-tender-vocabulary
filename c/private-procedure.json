@@ -1,0 +1,85 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/private-procedure",
+ "page": "c/private-procedure.html",
+ "name": "Private procedure",
+ "kind": "term",
+ "id": "private-procedure",
+ "path": "vocab/tendering/private-procedure.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Private procedure",
+  "nl": "Onderhandse procedure"
+ },
+ "definitions": {
+  "en": "A procedure type in which the buyer asks one or a few companies of its own choice for a bid, without a public call.",
+  "nl": "Een soort procedure waarin de aanbestedende dienst een of enkele zelfgekozen bedrijven om een inschrijving vraagt, zonder openbare oproep."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "Most of these are never published, so counts of them say little.",
+  "nl": "De meeste worden nooit gepubliceerd, dus aantallen ervan zeggen weinig."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [
+  {
+   "code": "Onderhandse procedure",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-names"
+  }
+ ],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Procedure type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Private procedure is a kind of Procedure type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Procedure type."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:dynamic-purchasing-system",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Dynamic purchasing system",
+     "@language": "en"
+    },
+    {
+     "@value": "Dynamisch aankoopsysteem",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": [
+    {
+     "@value": "DPS",
+     "@language": "en"
+    },
+    {
+     "@value": "DAS",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "An electronic system for buying common things, which new suppliers can join for as long as it runs.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een elektronisch systeem voor de inkoop van gangbare zaken, waar nieuwe leveranciers zich bij kunnen aansluiten zolang het loopt.",
+     "@language": "nl"
+    }
+   ],
+   "skos:scopeNote": [
+    {
+     "@value": "Unlike a framework agreement, it stays open to new suppliers.",
+     "@language": "en"
+    },
+    {
+     "@value": "Anders dan een raamovereenkomst blijft het open voor nieuwe leveranciers.",
+     "@language": "nl"
+    }
+   ],
+   "skos:related": {
+    "@id": "tender:framework-agreement"
+   },
+   "skos:topConceptOf": {
+    "@id": "tender:tendering"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:closeMatch": {
+    "@id": "epo:DynamicPurchaseSystemTechnique"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:hasMainProductCode
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has main product code"@en,
+        "heeft hoofdproductcode"@nl ;
+    skos:definition "The product code that fits the whole tender procedure best."@en,
+        "De productcode die het best past bij de hele aanbesteding."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:TenderProcedure ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:ProductCode .

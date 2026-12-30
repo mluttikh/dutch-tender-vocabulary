@@ -1,0 +1,71 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:concernsProduct",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": [
+    {
+     "@value": "concerns product",
+     "@language": "en"
+    },
+    {
+     "@value": "betreft product",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A product code that covers what is bought in the lot: its own, or one above it.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een productcode waar onder valt wat in het perceel wordt ingekocht: de eigen code, of een die erboven staat.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "owl:propertyChainAxiom": {
+    "@id": "_:b0"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:Lot"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   },
+   "rdfs:range": {
+    "@id": "tendero:ProductCode"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "rdf:first": {
+    "@id": "tendero:concernsProduct"
+   },
+   "rdf:rest": {
+    "@id": "_:b1"
+   }
+  },
+  {
+   "@id": "_:b1",
+   "rdf:first": {
+    "@id": "tendero:hasBroaderCode"
+   },
+   "rdf:rest": {
+    "@id": "rdf:nil"
+   }
+  }
+ ]
+}

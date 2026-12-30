@@ -1,0 +1,77 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract",
+ "page": "c/public-contract.html",
+ "name": "Public contract",
+ "kind": "term",
+ "id": "public-contract",
+ "path": "vocab/contracts/public-contract.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Public contract",
+  "nl": "Overheidsopdracht"
+ },
+ "definitions": {
+  "en": "A contract in which a buyer pays a supplier for works, goods or services.",
+  "nl": "Een overeenkomst waarin een aanbestedende dienst een leverancier betaalt voor werken, leveringen of diensten."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PublicContract"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts",
+  "Contract"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Public contract is a kind of Contract."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Public contract."
+  }
+ ]
+}

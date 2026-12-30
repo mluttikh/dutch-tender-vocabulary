@@ -1,0 +1,50 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:PlanningNotice",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Planning notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Vooraankondiging",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A notice in which a buyer says what it plans to buy.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een aankondiging waarin een aanbestedende dienst laat weten wat die van plan is in te kopen.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": {
+    "@id": "tendero:Notice"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:planning-notice"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   }
+  }
+ ]
+}

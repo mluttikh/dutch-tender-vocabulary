@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:award-notice
+    a skos:Concept ;
+    skos:prefLabel "Award notice"@en,
+        "Aankondiging van een gegunde opdracht"@nl ;
+    skos:altLabel "aankondiging gegunde opdracht"@nl ;
+    skos:definition "A notice that says who won a tender procedure, for each of its lots."@en,
+        "Een aankondiging waarin per perceel staat wie een aanbesteding heeft gewonnen."@nl ;
+    skos:broader tender:notice ;
+    skos:related tender:award ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:ResultNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "AGO"^^tender:notice-codes .

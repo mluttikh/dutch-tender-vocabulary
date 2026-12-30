@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:award-date
+    a skos:Concept ;
+    skos:prefLabel "Award date"@en,
+        "Gunningsdatum"@nl ;
+    skos:definition "The day on which the buyer chose the supplier."@en,
+        "De dag waarop de aanbestedende dienst de leverancier koos."@nl ;
+    cmns-av:usageNote "Use the award date, not the contract date, for when a decision was made, because signing can take weeks more."@en ;
+    skos:related tender:award ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:hasAwardDecisionDate ;
+    adms:status admsstatus:UnderDevelopment .

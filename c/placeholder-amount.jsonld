@@ -1,0 +1,60 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:placeholder-amount",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Placeholder amount",
+     "@language": "en"
+    },
+    {
+     "@value": "Symbolisch bedrag",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": {
+    "@value": "dummy amount",
+    "@language": "en"
+   },
+   "skos:definition": [
+    {
+     "@value": "An amount, such as 1 euro, that was only entered because the form asked for one.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een bedrag, zoals 1 euro, dat alleen is ingevuld omdat het formulier erom vroeg.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": {
+    "@value": "Treat a placeholder amount as unknown, not as zero, because the real amount was only left out.",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "tender:award-value"
+    },
+    {
+     "@id": "tender:estimated-value"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "tender:contracts"
+   },
+   "skos:inScheme": {
+    "@id": "tender:contracts"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

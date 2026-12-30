@@ -1,0 +1,119 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType",
+ "page": "o/ProcedureType.html",
+ "name": "Procedure type",
+ "kind": "class",
+ "id": "ProcedureType",
+ "path": "vocab/tendering/_ontology/ProcedureType.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Procedure type",
+  "nl": "Soort procedure"
+ },
+ "definitions": {
+  "en": "The rules that decide who can bid in a tender procedure and whether the buyer can negotiate.",
+  "nl": "De regels die bepalen wie op een aanbesteding kan inschrijven en of de aanbestedende dienst mag onderhandelen."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-tendering",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-procedure",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-one-stage-procedure"
+  ]
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+ ],
+ "superclasses": [],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+ ],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+ ],
+ "values": 11,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [],
+ "members": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-tendering",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-procedure",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-one-stage-procedure",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-multi-stage-procedure",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/private-procedure",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/restricted-procedure"
+ ],
+ "usedBy": [
+  {
+   "how": "The value of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProcedureType"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Procedure type is a top class: it is not a kind of another class."
+  },
+  {
+   "aspect": "has",
+   "text": "Its values are the terms under Procedure type: 11 now."
+  },
+  {
+   "aspect": "not",
+   "text": "A Procedure type is never also an Award, Bid, Contract, Lot, Notice, Organization and 2 more."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/small-or-medium-enterprise",
+ "page": "c/small-or-medium-enterprise.html",
+ "name": "Small or medium-sized enterprise",
+ "kind": "term",
+ "id": "small-or-medium-enterprise",
+ "path": "vocab/parties/small-or-medium-enterprise.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "Small or medium-sized enterprise",
+  "nl": "Midden- en kleinbedrijf"
+ },
+ "definitions": {
+  "en": "A company with fewer than 250 people, and with a yearly turnover or balance sheet below the limits of the European Union.",
+  "nl": "Een bedrijf met minder dan 250 medewerkers en met een jaaromzet of balanstotaal onder de grenzen van de Europese Unie."
+ },
+ "synonyms": {
+  "en": [
+   "SME"
+  ],
+  "nl": [
+   "mkb"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties",
+  "Organization"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Small or medium-sized enterprise is a kind of Organization."
+  }
+ ]
+}

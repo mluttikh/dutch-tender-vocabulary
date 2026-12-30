@@ -1,0 +1,82 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/numberOfBids",
+ "page": "o/numberOfBids.html",
+ "name": "number of bids",
+ "kind": "datatype",
+ "id": "numberOfBids",
+ "path": "vocab/tendering/_ontology/numberOfBids.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "number of bids",
+  "nl": "aantal inschrijvingen"
+ },
+ "definitions": {
+  "en": "How many bids the buyer received for the lot.",
+  "nl": "Hoeveel inschrijvingen de aanbestedende dienst voor het perceel kreeg."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": null,
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "number of bids gives Lot a value: whole number."
+  },
+  {
+   "aspect": "has",
+   "text": "It is functional: a thing has it once, or not at all."
+  }
+ ]
+}

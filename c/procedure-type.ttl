@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:procedure-type
+    a skos:Concept ;
+    skos:prefLabel "Procedure type"@en,
+        "Soort procedure"@nl ;
+    skos:definition "The rules that decide who can bid in a tender procedure and whether the buyer can negotiate."@en,
+        "De regels die bepalen wie op een aanbesteding kan inschrijven en of de aanbestedende dienst mag onderhandelen."@nl ;
+    skos:related tender:tender-procedure ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:hasProcedureType ;
+    adms:status admsstatus:UnderDevelopment .

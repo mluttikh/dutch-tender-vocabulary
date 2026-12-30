@@ -1,0 +1,86 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "procedure-type": "http://publications.europa.eu/resource/authority/procurement-procedure-type/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:negotiated-procedure-without-prior-call",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Negotiated procedure without prior call for competition",
+     "@language": "en"
+    },
+    {
+     "@value": "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": [
+    {
+     "@value": "negotiated procedure without prior publication",
+     "@language": "en"
+    },
+    {
+     "@value": "onderhandeling zonder bekendmaking",
+     "@language": "nl"
+    },
+    {
+     "@value": "onderhandelingsprocedure zonder voorafgaande aankondiging",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type in which the buyer negotiates with one or more companies of its choice, without first announcing the contract.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure waarbij de aanbestedende dienst onderhandelt met een of meer bedrijven naar keuze, zonder de opdracht eerst aan te kondigen.",
+     "@language": "nl"
+    }
+   ],
+   "skos:scopeNote": [
+    {
+     "@value": "The law allows it only in special cases, such as extreme urgency, or when only one company can deliver.",
+     "@language": "en"
+    },
+    {
+     "@value": "De wet staat dit alleen toe in bijzondere gevallen, zoals bij dwingende spoed, of als maar één bedrijf kan leveren.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": {
+    "@value": "Show these apart in a question about competition, because the buyer didn't have to ask for more bids.",
+    "@language": "en"
+   },
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:exactMatch": {
+    "@id": "procedure-type:neg-wo-call"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": [
+    {
+     "@value": "Onderhandeling zonder bekendmaking",
+     "@type": "tender:procedure-names"
+    },
+    {
+     "@value": "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging",
+     "@type": "tender:procedure-names"
+    }
+   ]
+  }
+ ]
+}

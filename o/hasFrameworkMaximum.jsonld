@@ -1,0 +1,53 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:hasFrameworkMaximum",
+   "@type": [
+    "owl:DatatypeProperty",
+    "owl:FunctionalProperty"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "has framework maximum",
+     "@language": "en"
+    },
+    {
+     "@value": "heeft maximum van raamovereenkomst",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The most that can be ordered under the framework agreements for the lot, by all suppliers together.",
+     "@language": "en"
+    },
+    {
+     "@value": "Het meeste dat onder de raamovereenkomsten voor het perceel kan worden besteld, bij alle leveranciers samen.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:Lot"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:contracts"
+   },
+   "rdfs:range": {
+    "@id": "xsd:decimal"
+   }
+  }
+ ]
+}

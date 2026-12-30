@@ -1,0 +1,55 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:hasBuyer",
+   "@type": [
+    "owl:FunctionalProperty",
+    "owl:ObjectProperty"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "has buyer",
+     "@language": "en"
+    },
+    {
+     "@value": "heeft aanbestedende dienst",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The organization that buys in the tender procedure.",
+     "@language": "en"
+    },
+    {
+     "@value": "De organisatie die in de aanbesteding inkoopt.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "owl:inverseOf": {
+    "@id": "tendero:buysIn"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:TenderProcedure"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   },
+   "rdfs:range": {
+    "@id": "tendero:Organization"
+   }
+  }
+ ]
+}

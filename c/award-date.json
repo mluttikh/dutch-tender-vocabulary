@@ -1,0 +1,99 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-date",
+ "page": "c/award-date.html",
+ "name": "Award date",
+ "kind": "term",
+ "id": "award-date",
+ "path": "vocab/contracts/award-date.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Award date",
+  "nl": "Gunningsdatum"
+ },
+ "definitions": {
+  "en": "The day on which the buyer chose the supplier.",
+  "nl": "De dag waarop de aanbestedende dienst de leverancier koos."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Use the award date, not the contract date, for when a decision was made, because signing can take weeks more."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#hasAwardDecisionDate",
+   "name": "has Award Decision Date",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date",
+   "name": "Contract date",
+   "from": [
+    "a usage rule of Award date",
+    "a usage rule of Contract date"
+   ]
+  }
+ ],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date",
+   "name": "Contract date",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Award date is a top term of Awards and contracts."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award and Contract date."
+  }
+ ]
+}

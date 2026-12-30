@@ -1,0 +1,114 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward",
+ "page": "o/wonAward.html",
+ "name": "won award",
+ "kind": "object",
+ "id": "wonAward",
+ "path": "vocab/parties/_ontology/wonAward.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "won award",
+  "nl": "won gunning"
+ },
+ "definitions": {
+  "en": "An award by which the organization won a lot.",
+  "nl": "Een gunning waarmee de organisatie een perceel won."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedTo"
+ ],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 1,
+   "max": 1
+  },
+  "shape": "one-to-many",
+  "text": "Each Organization links to any number of Awards; each Award is linked from exactly one Organization.",
+  "short": "any number of Awards per Organization; exactly one Organization per Award",
+  "toWords": "any number of Awards"
+ },
+ "usedBy": [
+  {
+   "how": "Mentioned by",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBid"
+   ]
+  },
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Supplier"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "won award links Organization to Award."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Organization links to any number of Awards; each Award is linked from exactly one Organization (one-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "The other direction is awarded to."
+  }
+ ]
+}

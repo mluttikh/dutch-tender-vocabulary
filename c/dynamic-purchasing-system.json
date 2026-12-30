@@ -1,0 +1,104 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system",
+ "page": "c/dynamic-purchasing-system.html",
+ "name": "Dynamic purchasing system",
+ "kind": "term",
+ "id": "dynamic-purchasing-system",
+ "path": "vocab/tendering/dynamic-purchasing-system.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Dynamic purchasing system",
+  "nl": "Dynamisch aankoopsysteem"
+ },
+ "definitions": {
+  "en": "An electronic system for buying common things, which new suppliers can join for as long as it runs.",
+  "nl": "Een elektronisch systeem voor de inkoop van gangbare zaken, waar nieuwe leveranciers zich bij kunnen aansluiten zolang het loopt."
+ },
+ "synonyms": {
+  "en": [
+   "DPS"
+  ],
+  "nl": [
+   "DAS"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "Unlike a framework agreement, it stays open to new suppliers.",
+  "nl": "Anders dan een raamovereenkomst blijft het open voor nieuwe leveranciers."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#DynamicPurchaseSystemTechnique",
+   "name": "Dynamic Purchase System Technique",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement",
+   "name": "Framework agreement",
+   "from": [
+    "the scope note of Dynamic purchasing system",
+    "the scope note of Framework agreement"
+   ]
+  }
+ ],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement",
+   "name": "Framework agreement",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Dynamic purchasing system is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Framework agreement."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tendero:hasAwardValue
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "has award value"@en,
+        "heeft gegunde waarde"@nl ;
+    skos:definition "The amount for which the supplier won the lot, in the currency of the award."@en,
+        "Het bedrag waarvoor de leverancier het perceel won, in de valuta van de gunning."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Award ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range xsd:decimal .

@@ -1,0 +1,49 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:resultOfAward",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": [
+    {
+     "@value": "result of award",
+     "@language": "en"
+    },
+    {
+     "@value": "volgt uit gunning",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The award that the contract carries out.",
+     "@language": "en"
+    },
+    {
+     "@value": "De gunning die het contract uitvoert.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:Contract"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:contracts"
+   },
+   "rdfs:range": {
+    "@id": "tendero:Award"
+   }
+  }
+ ]
+}

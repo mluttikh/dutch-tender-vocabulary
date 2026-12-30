@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:TenderProcedure
+    a owl:Class ;
+    rdfs:label "Tender procedure"@en,
+        "Aanbesteding"@nl ;
+    skos:definition "The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract."@en,
+        "De stappen waarmee een aanbestedende dienst bekendmaakt wat die nodig heeft, inschrijvingen ontvangt en kiest wie de opdracht krijgt."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:tender-procedure ;
+    rdfs:isDefinedBy tender:tendering .

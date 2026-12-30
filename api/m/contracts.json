@@ -1,0 +1,339 @@
+{
+ "id": "contracts",
+ "title": "Awards and contracts",
+ "page": "m/contracts.html",
+ "terms": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+   "id": "award",
+   "name": "Award",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/award.html",
+   "json": "c/award.json",
+   "ttl": "c/award.ttl",
+   "jsonld": "c/award.jsonld",
+   "md": "c/award.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-date",
+   "id": "award-date",
+   "name": "Award date",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/award-date.html",
+   "json": "c/award-date.json",
+   "ttl": "c/award-date.ttl",
+   "jsonld": "c/award-date.jsonld",
+   "md": "c/award-date.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value",
+   "id": "award-value",
+   "name": "Award value",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/award-value.html",
+   "json": "c/award-value.json",
+   "ttl": "c/award-value.ttl",
+   "jsonld": "c/award-value.jsonld",
+   "md": "c/award-value.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/concession",
+   "id": "concession",
+   "name": "Concession",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/concession.html",
+   "json": "c/concession.json",
+   "ttl": "c/concession.ttl",
+   "jsonld": "c/concession.jsonld",
+   "md": "c/concession.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract",
+   "id": "contract",
+   "name": "Contract",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/contract.html",
+   "json": "c/contract.json",
+   "ttl": "c/contract.ttl",
+   "jsonld": "c/contract.jsonld",
+   "md": "c/contract.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date",
+   "id": "contract-date",
+   "name": "Contract date",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/contract-date.html",
+   "json": "c/contract-date.json",
+   "ttl": "c/contract-date.ttl",
+   "jsonld": "c/contract-date.jsonld",
+   "md": "c/contract-date.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/estimated-value",
+   "id": "estimated-value",
+   "name": "Estimated value",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/estimated-value.html",
+   "json": "c/estimated-value.json",
+   "ttl": "c/estimated-value.ttl",
+   "jsonld": "c/estimated-value.jsonld",
+   "md": "c/estimated-value.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement",
+   "id": "framework-agreement",
+   "name": "Framework agreement",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/framework-agreement.html",
+   "json": "c/framework-agreement.json",
+   "ttl": "c/framework-agreement.ttl",
+   "jsonld": "c/framework-agreement.jsonld",
+   "md": "c/framework-agreement.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-maximum",
+   "id": "framework-maximum",
+   "name": "Framework maximum",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/framework-maximum.html",
+   "json": "c/framework-maximum.json",
+   "ttl": "c/framework-maximum.ttl",
+   "jsonld": "c/framework-maximum.jsonld",
+   "md": "c/framework-maximum.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-winners",
+   "id": "number-of-winners",
+   "name": "Number of winners",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/number-of-winners.html",
+   "json": "c/number-of-winners.json",
+   "ttl": "c/number-of-winners.ttl",
+   "jsonld": "c/number-of-winners.jsonld",
+   "md": "c/number-of-winners.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/placeholder-amount",
+   "id": "placeholder-amount",
+   "name": "Placeholder amount",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/placeholder-amount.html",
+   "json": "c/placeholder-amount.json",
+   "ttl": "c/placeholder-amount.ttl",
+   "jsonld": "c/placeholder-amount.jsonld",
+   "md": "c/placeholder-amount.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract",
+   "id": "public-contract",
+   "name": "Public contract",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/public-contract.html",
+   "json": "c/public-contract.json",
+   "ttl": "c/public-contract.ttl",
+   "jsonld": "c/public-contract.jsonld",
+   "md": "c/public-contract.md"
+  }
+ ],
+ "classes": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+   "id": "Award",
+   "name": "Award",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Award.html",
+   "json": "o/Award.json",
+   "ttl": "o/Award.ttl",
+   "jsonld": "o/Award.jsonld",
+   "md": "o/Award.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Concession",
+   "id": "Concession",
+   "name": "Concession",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Concession.html",
+   "json": "o/Concession.json",
+   "ttl": "o/Concession.ttl",
+   "jsonld": "o/Concession.jsonld",
+   "md": "o/Concession.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+   "id": "Contract",
+   "name": "Contract",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Contract.html",
+   "json": "o/Contract.json",
+   "ttl": "o/Contract.ttl",
+   "jsonld": "o/Contract.jsonld",
+   "md": "o/Contract.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/FrameworkAgreement",
+   "id": "FrameworkAgreement",
+   "name": "Framework agreement",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/FrameworkAgreement.html",
+   "json": "o/FrameworkAgreement.json",
+   "ttl": "o/FrameworkAgreement.ttl",
+   "jsonld": "o/FrameworkAgreement.jsonld",
+   "md": "o/FrameworkAgreement.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PublicContract",
+   "id": "PublicContract",
+   "name": "Public contract",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/PublicContract.html",
+   "json": "o/PublicContract.json",
+   "ttl": "o/PublicContract.ttl",
+   "jsonld": "o/PublicContract.jsonld",
+   "md": "o/PublicContract.md"
+  }
+ ],
+ "properties": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/acceptsBid",
+   "id": "acceptsBid",
+   "name": "accepts bid",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/acceptsBid.html",
+   "json": "o/acceptsBid.json",
+   "ttl": "o/acceptsBid.ttl",
+   "jsonld": "o/acceptsBid.jsonld",
+   "md": "o/acceptsBid.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedOn",
+   "id": "awardedOn",
+   "name": "awarded on",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/awardedOn.html",
+   "json": "o/awardedOn.json",
+   "ttl": "o/awardedOn.ttl",
+   "jsonld": "o/awardedOn.jsonld",
+   "md": "o/awardedOn.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedTo",
+   "id": "awardedTo",
+   "name": "awarded to",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/awardedTo.html",
+   "json": "o/awardedTo.json",
+   "ttl": "o/awardedTo.ttl",
+   "jsonld": "o/awardedTo.jsonld",
+   "md": "o/awardedTo.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/forLot",
+   "id": "forLot",
+   "name": "for lot",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/forLot.html",
+   "json": "o/forLot.json",
+   "ttl": "o/forLot.ttl",
+   "jsonld": "o/forLot.jsonld",
+   "md": "o/forLot.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasAwardValue",
+   "id": "hasAwardValue",
+   "name": "has award value",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/hasAwardValue.html",
+   "json": "o/hasAwardValue.json",
+   "ttl": "o/hasAwardValue.ttl",
+   "jsonld": "o/hasAwardValue.jsonld",
+   "md": "o/hasAwardValue.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasFrameworkMaximum",
+   "id": "hasFrameworkMaximum",
+   "name": "has framework maximum",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/hasFrameworkMaximum.html",
+   "json": "o/hasFrameworkMaximum.json",
+   "ttl": "o/hasFrameworkMaximum.ttl",
+   "jsonld": "o/hasFrameworkMaximum.jsonld",
+   "md": "o/hasFrameworkMaximum.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/resultOfAward",
+   "id": "resultOfAward",
+   "name": "result of award",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/resultOfAward.html",
+   "json": "o/resultOfAward.json",
+   "ttl": "o/resultOfAward.ttl",
+   "jsonld": "o/resultOfAward.jsonld",
+   "md": "o/resultOfAward.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/signedOn",
+   "id": "signedOn",
+   "name": "signed on",
+   "kind": "datatype",
+   "status": "draft",
+   "page": "o/signedOn.html",
+   "json": "o/signedOn.json",
+   "ttl": "o/signedOn.ttl",
+   "jsonld": "o/signedOn.jsonld",
+   "md": "o/signedOn.md"
+  }
+ ],
+ "individuals": [],
+ "groups": [],
+ "questions": [
+  {
+   "question": "How much was awarded, without counting a framework maximum more than once?",
+   "phrasings": [
+    "What did the government buy for in total?",
+    "Voor hoeveel geld is er gegund?"
+   ],
+   "onboarding": true,
+   "answered": false
+  },
+  {
+   "question": "How much was awarded for construction, including every product code below it?",
+   "phrasings": [
+    "What was awarded for building work?",
+    "Voor hoeveel is er gegund in de bouw?"
+   ],
+   "onboarding": false,
+   "answered": false
+  },
+  {
+   "question": "Which kinds of contract are there?",
+   "phrasings": [],
+   "onboarding": false,
+   "answered": true
+  }
+ ]
+}

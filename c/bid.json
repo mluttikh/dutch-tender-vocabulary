@@ -1,0 +1,99 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/bid",
+ "page": "c/bid.html",
+ "name": "Bid",
+ "kind": "term",
+ "id": "bid",
+ "path": "vocab/tendering/bid.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Bid",
+  "nl": "Inschrijving"
+ },
+ "definitions": {
+  "en": "The offer that a company makes in a tender procedure, to deliver what the buyer asks for.",
+  "nl": "Het aanbod dat een bedrijf in een aanbesteding doet om te leveren wat de aanbestedende dienst vraagt."
+ },
+ "synonyms": {
+  "nl": [
+   "offerte"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Say bid for the offer of a company, and never tender, because the source uses the word tender for the whole procedure."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-criterion",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/highest-bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lowest-bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-bids",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/submission-deadline"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#Tender",
+   "name": "Tender",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Bid is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award criterion, Bidder, Highest bid, Lot, Lowest bid, Number of bids and 1 more."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Bid."
+  }
+ ]
+}

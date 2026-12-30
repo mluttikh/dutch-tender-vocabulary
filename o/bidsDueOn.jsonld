@@ -1,0 +1,53 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:bidsDueOn",
+   "@type": [
+    "owl:DatatypeProperty",
+    "owl:FunctionalProperty"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "bids due on",
+     "@language": "en"
+    },
+    {
+     "@value": "inschrijven tot",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The last day on which a company can send in its bid.",
+     "@language": "en"
+    },
+    {
+     "@value": "De laatste dag waarop een bedrijf kan inschrijven.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:TenderProcedure"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   },
+   "rdfs:range": {
+    "@id": "xsd:date"
+   }
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder",
+ "page": "c/bidder.html",
+ "name": "Bidder",
+ "kind": "term",
+ "id": "bidder",
+ "path": "vocab/parties/bidder.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "Bidder",
+  "nl": "Inschrijver"
+ },
+ "definitions": {
+  "en": "An organization in the role of one that made a bid.",
+  "nl": "Een organisatie in de rol van degene die een inschrijving heeft gedaan."
+ },
+ "synonyms": {
+  "en": [
+   "tenderer"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/consortium",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier"
+ ],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#Tenderer",
+   "name": "Tenderer",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bidder"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier",
+   "name": "Supplier",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Bidder is a top term of Parties."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 2 narrower terms: Consortium and Supplier."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Bid and Organization."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Bidder."
+  }
+ ]
+}

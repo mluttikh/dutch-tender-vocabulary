@@ -1,0 +1,1 @@
+TermloomShard("n/ra",[[54,"Estimated value","Geraamde waarde","raming"],[65,"Framework maximum","Maximumwaarde van een raamovereenkomst","framework ceiling","maximumwaarde"],[70,"Framework agreement","Raamovereenkomst","framework contract","raamcontract"],[76,"has framework maximum","heeft maximum van raamovereenkomst"]]);

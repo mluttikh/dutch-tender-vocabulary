@@ -1,0 +1,1025 @@
+# Dutch Tender Vocabulary
+
+> Every term, class, property and individual, in words.
+
+## Award
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/award.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/award>
+
+The buyer's choice of one supplier for one lot.
+
+- Award is a top term of Awards and contracts.
+- It is related to Award criterion, Award date, Award notice, Award value, Contract, Early termination notice and 3 more.
+- In the ontology it is the class Award.
+- Scope: A lot that is awarded to three suppliers has three awards.
+
+## Award criterion
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/award-criterion.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/award-criterion>
+
+What a buyer compares bids on to choose the best one, such as the price or the quality.
+
+- Award criterion is a top term of Tendering.
+- It is related to Award and Bid.
+
+## Award date
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/award-date.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/award-date>
+
+The day on which the buyer chose the supplier.
+
+- Award date is a top term of Awards and contracts.
+- It is related to Award and Contract date.
+- Usage: Use the award date, not the contract date, for when a decision was made, because signing can take weeks more.
+- Not to be confused with: Contract date.
+
+## Award notice
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/award-notice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/award-notice>
+
+A notice that says who won a tender procedure, for each of its lots.
+
+- Award notice is a kind of Notice.
+- It is related to Award.
+- In the ontology it is the class Award notice.
+- Code: AGO (Notice codes).
+
+## Award value
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/award-value.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value>
+
+The amount for which a supplier won a lot.
+
+- Award value is a top term of Awards and contracts.
+- It is related to Award, Estimated value, Framework maximum and Placeholder amount.
+- Usage: Add up award values only for the same currency, because euros and dollars together are no amount.
+- Usage: Leave out placeholder amounts and say how many awards have no value, because a total is lower than what was really awarded.
+- Scope: It is what was agreed, and not what was paid in the end.
+
+## Bid
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/bid.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/bid>
+
+The offer that a company makes in a tender procedure, to deliver what the buyer asks for.
+
+- Bid is a top term of Tendering.
+- It is related to Award criterion, Bidder, Highest bid, Lot, Lowest bid, Number of bids and 1 more.
+- In the ontology it is the class Bid.
+- Usage: Say bid for the offer of a company, and never tender, because the source uses the word tender for the whole procedure.
+
+## Bidder
+
+Term in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/bidder.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder>
+
+An organization in the role of one that made a bid.
+
+- Bidder is a top term of Parties.
+- It has 2 narrower terms: Consortium and Supplier.
+- It is related to Bid and Organization.
+- In the ontology it is the class Bidder.
+- Also called: tenderer.
+
+## Buyer
+
+Term in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/buyer.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer>
+
+An organization in the role of the one that buys in a tender procedure.
+
+- Buyer is a top term of Parties.
+- It is related to Organization and Tender procedure.
+- In the ontology it is the class Buyer.
+- Also called: contracting authority.
+- Scope: The same organization can be a supplier in another tender procedure.
+
+## Competitive dialogue
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/competitive-dialogue.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue>
+
+A procedure type in which the buyer discusses possible solutions with selected companies before they make their final bid.
+
+- Competitive dialogue is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Concurrentiegerichte dialoog (Procedure names).
+
+## Competitive procedure with negotiation
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/competitive-procedure-with-negotiation.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation>
+
+A procedure type in which the buyer selects companies and can negotiate with them about their first bids.
+
+- Competitive procedure with negotiation is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Mededingingsprocedure met onderhandeling (Procedure names).
+
+## Competitive tendering for public transport
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/competitive-tendering.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-tendering>
+
+A procedure type for running public transport, under the European rules for passenger transport by rail and road.
+
+- Competitive tendering for public transport is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Concurrentiegerichte aanbesteding (Procedure names).
+
+## Concession
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/concession.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/concession>
+
+A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that.
+
+- Concession is a kind of Contract.
+- In the ontology it is the class Concession.
+
+## Consortium
+
+Term in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/consortium.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/consortium>
+
+A group of organizations that makes one bid together.
+
+- Consortium is a kind of Bidder.
+- In the ontology it is the class Consortium.
+
+## Contract
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/contract.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/contract>
+
+An agreement between a buyer and a supplier with binding promises on both sides.
+
+- Contract is a top term of Awards and contracts.
+- It has 3 narrower terms: Concession, Framework agreement and Public contract.
+- It is related to Award, Contract change notice, Contract date and Supplier.
+- In the ontology it is the class Contract.
+- Also called: agreement.
+
+## Contract change notice
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/contract-change-notice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-change-notice>
+
+A notice that a contract was changed after it was signed.
+
+- Contract change notice is a kind of Notice.
+- It is related to Contract.
+- In the ontology it is the class Contract change notice.
+- Also called: contract modification notice.
+- Code: AAW (Notice codes).
+
+## Contract date
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/contract-date.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date>
+
+The day on which a contract was signed.
+
+- Contract date is a top term of Awards and contracts.
+- It is related to Award date and Contract.
+- Also called: date of signature.
+- Usage: Use the contract date, not the award date, for when the work was agreed, because an award can still be challenged before the contract is signed.
+- Not to be confused with: Award date.
+
+## Contract notice
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/contract-notice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice>
+
+A notice that starts a tender procedure and says how companies can bid or ask to take part.
+
+- Contract notice is a kind of Notice.
+- It is related to Time to bid.
+- In the ontology it is the class Contract notice.
+- Code: AAO (Notice codes).
+
+## Correction notice
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/correction-notice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/correction-notice>
+
+A notice that changes or adds to an earlier notice of the same tender procedure.
+
+- Correction notice is a kind of Notice.
+- In the ontology it is the class Correction notice.
+- Code: REC (Notice codes).
+
+## Dynamic purchasing system
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/dynamic-purchasing-system.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system>
+
+An electronic system for buying common things, which new suppliers can join for as long as it runs.
+
+- Dynamic purchasing system is a top term of Tendering.
+- It is related to Framework agreement.
+- Also called: DPS.
+- Scope: Unlike a framework agreement, it stays open to new suppliers.
+- Not to be confused with: Framework agreement.
+
+## Early termination notice
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/early-termination-notice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/early-termination-notice>
+
+A notice that a tender procedure, or a part of it, stopped without an award.
+
+- Early termination notice is a kind of Notice.
+- It is related to Award.
+- In the ontology it is the class Early termination notice.
+- Code: VBE (Notice codes).
+
+## Estimated value
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/estimated-value.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/estimated-value>
+
+What the buyer expects the contract to cost, before there are any bids.
+
+- Estimated value is a top term of Awards and contracts.
+- It is related to Award value, Placeholder amount and Tender procedure.
+
+## Framework agreement
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/framework-agreement.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement>
+
+A contract that sets the terms for orders that a buyer can place later, in a fixed period, without saying how many there will be.
+
+- Framework agreement is a kind of Contract.
+- It is related to Dynamic purchasing system and Framework maximum.
+- In the ontology it is the class Framework agreement.
+- Also called: framework contract.
+- Scope: Unlike a dynamic purchasing system, it is closed to new suppliers once it is signed.
+- Not to be confused with: Dynamic purchasing system.
+
+## Framework maximum
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/framework-maximum.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-maximum>
+
+The most that can be ordered under a framework agreement, by all suppliers in it together.
+
+- Framework maximum is a top term of Awards and contracts.
+- It is related to Award value and Framework agreement.
+- Also called: framework ceiling.
+- Usage: Count a framework maximum once for each lot, not for each supplier, because the notices repeat it for every winner.
+- Usage: Use the award value, not the framework maximum, for what a supplier won, because a maximum may never be reached.
+
+## Highest bid
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/highest-bid.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/highest-bid>
+
+The highest amount for which a company offered to deliver a lot.
+
+- Highest bid is a top term of Tendering.
+- It is related to Bid and Lowest bid.
+
+## Innovation partnership
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/innovation-partnership.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership>
+
+A procedure type in which the buyer has something developed that isn't on the market yet, and buys the result from the same company.
+
+- Innovation partnership is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Innovatiepartnerschap (Procedure names).
+
+## Lot
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/lot.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/lot>
+
+A part of what is bought in a tender procedure, for which companies can bid separately.
+
+- Lot is a top term of Tendering.
+- It is related to Award, Bid, Number of bids, Product code and Tender procedure.
+- In the ontology it is the class Lot.
+- Scope: A tender procedure that isn't divided counts as one with a single lot.
+
+## Lowest bid
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/lowest-bid.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/lowest-bid>
+
+The lowest amount for which a company offered to deliver a lot.
+
+- Lowest bid is a top term of Tendering.
+- It is related to Bid and Highest bid.
+
+## Market consultation notice
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/market-consultation-notice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/market-consultation-notice>
+
+A notice in which a buyer asks companies for information or advice, before a tender procedure starts.
+
+- Market consultation notice is a kind of Notice.
+- In the ontology it is the class Market consultation notice.
+- Code: MAC (Notice codes).
+- Scope: No company can win anything in it.
+
+## Negotiated procedure without prior call for competition
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/negotiated-procedure-without-prior-call.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call>
+
+A procedure type in which the buyer negotiates with one or more companies of its choice, without first announcing the contract.
+
+- Negotiated procedure without prior call for competition is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Also called: negotiated procedure without prior publication.
+- Codes: Onderhandeling zonder bekendmaking (Procedure names); Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging (Procedure names).
+- Usage: Show these apart in a question about competition, because the buyer didn't have to ask for more bids.
+- Scope: The law allows it only in special cases, such as extreme urgency, or when only one company can deliver.
+
+## Notice
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/notice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/notice>
+
+An official publication about a tender procedure, such as its start, a correction or its result.
+
+- Notice is a top term of Tendering.
+- It has 7 narrower terms: Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice, Market consultation notice and 1 more.
+- It is related to Tender procedure.
+- In the ontology it is the class Notice.
+- Also called: publication.
+- Usage: Count notices for how much was published, not for how many tenders there were, because one tender procedure can have several.
+- Not to be confused with: Tender procedure.
+
+## Number of bids
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/number-of-bids.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-bids>
+
+How many bids a buyer received for a lot.
+
+- Number of bids is a top term of Tendering.
+- It is related to Bid and Lot.
+- Scope: TenderNed calls this field "requests", but it counts bids. Open procedures have it too, and nobody asks to take part in those.
+
+## Number of winners
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/number-of-winners.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-winners>
+
+How many suppliers won a lot.
+
+- Number of winners is a top term of Awards and contracts.
+- It is related to Award and Supplier.
+
+## Open house procedure
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/open-house-procedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure>
+
+A procedure type in which every company that meets the conditions gets a contract, without a choice between them.
+
+- Open house procedure is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Open House (Procedure names).
+
+## Open procedure
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/open-procedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/open-procedure>
+
+A procedure type in which any interested company can bid at once.
+
+- Open procedure is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Openbaar (Procedure names).
+
+## Organization
+
+Term in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/organization.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/organization>
+
+A company, a public body or an association that can act as one party.
+
+- Organization is a top term of Parties.
+- It has 1 narrower term: Small or medium-sized enterprise.
+- It is related to Bidder, Buyer and Subcontractor.
+- In the ontology it is the class Organization.
+- Also called: organisation.
+- Usage: Don't recognize an organization by its number in the source, because it has another number as a buyer than as a supplier.
+
+## Other procedure in several stages
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/other-multi-stage-procedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/other-multi-stage-procedure>
+
+A procedure type with rules that the buyer sets itself, in which only companies that got through an earlier stage can send a bid.
+
+- Other procedure in several stages is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Andere procedure in meerdere fasen (Procedure names).
+
+## Other procedure in one stage
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/other-one-stage-procedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/other-one-stage-procedure>
+
+A procedure type with rules that the buyer sets itself, in which every company can send a bid at once.
+
+- Other procedure in one stage is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Andere procedure in één fase (Procedure names).
+
+## Placeholder amount
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/placeholder-amount.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/placeholder-amount>
+
+An amount, such as 1 euro, that was only entered because the form asked for one.
+
+- Placeholder amount is a top term of Awards and contracts.
+- It is related to Award value and Estimated value.
+- Also called: dummy amount.
+- Usage: Treat a placeholder amount as unknown, not as zero, because the real amount was only left out.
+
+## Planning notice
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/planning-notice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/planning-notice>
+
+A notice in which a buyer says what it plans to buy.
+
+- Planning notice is a kind of Notice.
+- In the ontology it is the class Planning notice.
+- Also called: prior information notice.
+- Code: VAK (Notice codes).
+
+## Private procedure
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/private-procedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/private-procedure>
+
+A procedure type in which the buyer asks one or a few companies of its own choice for a bid, without a public call.
+
+- Private procedure is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Onderhandse procedure (Procedure names).
+- Scope: Most of these are never published, so counts of them say little.
+
+## Procedure type
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/procedure-type.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type>
+
+The rules that decide who can bid in a tender procedure and whether the buyer can negotiate.
+
+- Procedure type is a top term of Tendering.
+- It has 11 narrower terms: Competitive dialogue, Competitive procedure with negotiation, Competitive tendering for public transport, Innovation partnership, Negotiated procedure without prior call for competition, Open house procedure and 5 more.
+- It is related to Tender procedure.
+- In the ontology it is the class Procedure type.
+
+## Product code
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/product-code.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/product-code>
+
+A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought.
+
+- Product code is a top term of Tendering.
+- It is related to Lot.
+- In the ontology it is the class Product code.
+- Also called: CPV code.
+- Usage: Include every code below a product code when a question is about a whole field, such as construction, because buyers use the most precise code they can.
+
+## Public contract
+
+Term in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/public-contract.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract>
+
+A contract in which a buyer pays a supplier for works, goods or services.
+
+- Public contract is a kind of Contract.
+- In the ontology it is the class Public contract.
+
+## Restricted procedure
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/restricted-procedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/restricted-procedure>
+
+A procedure type in which any company can ask to take part, but only the companies that the buyer selects can bid.
+
+- Restricted procedure is a kind of Procedure type.
+- It is a value of the class Procedure type.
+- Code: Niet-openbaar (Procedure names).
+
+## Small or medium-sized enterprise
+
+Term in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/small-or-medium-enterprise.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/small-or-medium-enterprise>
+
+A company with fewer than 250 people, and with a yearly turnover or balance sheet below the limits of the European Union.
+
+- Small or medium-sized enterprise is a kind of Organization.
+- Also called: SME.
+
+## Subcontractor
+
+Term in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/subcontractor.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/subcontractor>
+
+An organization that does a part of the work for the supplier, and has no contract with the buyer.
+
+- Subcontractor is a top term of Parties.
+- It is related to Organization and Supplier.
+
+## Submission deadline
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/submission-deadline.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/submission-deadline>
+
+The last moment at which a company can send in its bid or its request to take part.
+
+- Submission deadline is a top term of Tendering.
+- It is related to Bid, Tender procedure and Time to bid.
+- Also called: closing date.
+
+## Supplier
+
+Term in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/supplier.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier>
+
+A bidder that won a lot.
+
+- Supplier is a kind of Bidder.
+- It is related to Award, Contract, Number of winners and Subcontractor.
+- In the ontology it is the class Supplier.
+- Also called: contractor, winner.
+- Scope: The source only names the bidders that won.
+
+## Tender procedure
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/tender-procedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure>
+
+The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract.
+
+- Tender procedure is a top term of Tendering.
+- It is related to Buyer, Estimated value, Lot, Notice, Procedure type and Submission deadline.
+- In the ontology it is the class Tender procedure.
+- Also called: procurement procedure.
+- Usage: Count tender procedures, not notices, for how many tenders there were, because one procedure can have several notices.
+- Not to be confused with: Notice.
+
+## Time to bid
+
+Term in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/c/time-to-bid.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-bid>
+
+The time between the contract notice and the last day on which a company can send in its bid.
+
+- Time to bid is a top term of Tendering.
+- It is related to Contract notice and Submission deadline.
+
+## Award
+
+Class in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Award.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award>
+
+The buyer's choice of one supplier for one lot.
+
+- Award is a top class: it is not a kind of another class.
+- Every Award accepts bid: exactly 1 Bid.
+- Every Award awarded to: exactly 1 Supplier.
+- Every Award for lot: exactly 1 Lot.
+- An Award is never also a Bid, Contract, Lot, Notice, Organization, Procedure type and 2 more.
+
+## Award notice
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/AwardNotice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/AwardNotice>
+
+A notice that says who won a tender procedure, for each of its lots.
+
+- Every Award notice is a Notice.
+- Every Award notice about procedure: exactly 1 Tender procedure (as every Notice).
+- An Award notice is never also a Contract change notice, Contract notice, Correction notice, Early termination notice, Market consultation notice or Planning notice.
+- Not to be confused with: Contract change notice, Contract notice, Correction notice, Early termination notice, Market consultation notice, Planning notice.
+
+## Bid
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Bid.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid>
+
+The offer that a company makes in a tender procedure, to deliver what the buyer asks for.
+
+- Bid is a top class: it is not a kind of another class.
+- Every Bid bid for lot: at least one Lot.
+- Every Bid made by: at least one Organization.
+- A Bid is never also an Award, Contract, Lot, Notice, Organization, Procedure type and 2 more.
+
+## Bidder
+
+Class in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Bidder.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bidder>
+
+An organization in the role of one that made a bid.
+
+- Every Bidder is an Organization.
+- Anything that is Organization and (made bid: at least one Bid) is a Bidder, and the other way round.
+- It has 1 narrower class: Consortium.
+
+## Buyer
+
+Class in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Buyer.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Buyer>
+
+An organization in the role of the one that buys in a tender procedure.
+
+- Every Buyer is an Organization.
+- Anything that is Organization and (buys in: at least one Tender procedure) is a Buyer, and the other way round.
+
+## Concession
+
+Class in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Concession.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Concession>
+
+A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that.
+
+- Every Concession is a Contract.
+- Every Concession result of award: at least one Award (as every Contract).
+- A Concession is never also a Public contract.
+- Not to be confused with: Public contract.
+
+## Consortium
+
+Class in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Consortium.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Consortium>
+
+A group of organizations that makes one bid together.
+
+- Every Consortium is a Bidder.
+- Every Consortium has member: at least 2 Organization.
+
+## Contract
+
+Class in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Contract.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract>
+
+An agreement between a buyer and a supplier with binding promises on both sides.
+
+- Contract is a top class: it is not a kind of another class.
+- Every Contract result of award: at least one Award.
+- A Contract is never also an Award, Bid, Lot, Notice, Organization, Procedure type and 2 more.
+- It has 3 narrower classes: Concession, Framework agreement and Public contract.
+
+## Contract change notice
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/ContractChangeNotice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractChangeNotice>
+
+A notice that a contract was changed after it was signed.
+
+- Every Contract change notice is a Notice.
+- Every Contract change notice about procedure: exactly 1 Tender procedure (as every Notice).
+- A Contract change notice is never also an Award notice, Contract notice, Correction notice, Early termination notice, Market consultation notice or Planning notice.
+- Not to be confused with: Award notice, Contract notice, Correction notice, Early termination notice, Market consultation notice, Planning notice.
+
+## Contract notice
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/ContractNotice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractNotice>
+
+A notice that starts a tender procedure and says how companies can bid or ask to take part.
+
+- Every Contract notice is a Notice.
+- Every Contract notice about procedure: exactly 1 Tender procedure (as every Notice).
+- A Contract notice is never also an Award notice, Contract change notice, Correction notice, Early termination notice, Market consultation notice or Planning notice.
+- Not to be confused with: Award notice, Contract change notice, Correction notice, Early termination notice, Market consultation notice, Planning notice.
+
+## Correction notice
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/CorrectionNotice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/CorrectionNotice>
+
+A notice that changes or adds to an earlier notice of the same tender procedure.
+
+- Every Correction notice is a Notice.
+- Every Correction notice about procedure: exactly 1 Tender procedure (as every Notice).
+- A Correction notice is never also an Award notice, Contract change notice, Contract notice, Early termination notice, Market consultation notice or Planning notice.
+- Not to be confused with: Award notice, Contract change notice, Contract notice, Early termination notice, Market consultation notice, Planning notice.
+
+## Early termination notice
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/EarlyTerminationNotice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/EarlyTerminationNotice>
+
+A notice that a tender procedure, or a part of it, stopped without an award.
+
+- Every Early termination notice is a Notice.
+- Every Early termination notice about procedure: exactly 1 Tender procedure (as every Notice).
+- An Early termination notice is never also an Award notice, Contract change notice, Contract notice, Correction notice, Market consultation notice or Planning notice.
+- Not to be confused with: Award notice, Contract change notice, Contract notice, Correction notice, Market consultation notice, Planning notice.
+
+## Framework agreement
+
+Class in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/FrameworkAgreement.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/FrameworkAgreement>
+
+A contract that sets the terms for orders that a buyer can place later, in a fixed period, without saying how many there will be.
+
+- Every Framework agreement is a Contract.
+- Every Framework agreement result of award: at least one Award (as every Contract).
+
+## Lot
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Lot.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot>
+
+A part of what is bought in a tender procedure, for which companies can bid separately.
+
+- Lot is a top class: it is not a kind of another class.
+- Every Lot is lot of: exactly 1 Tender procedure.
+- A Lot is never also an Award, Bid, Contract, Notice, Organization, Procedure type and 2 more.
+
+## Market consultation notice
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/MarketConsultationNotice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/MarketConsultationNotice>
+
+A notice in which a buyer asks companies for information or advice, before a tender procedure starts.
+
+- Every Market consultation notice is a Notice.
+- Every Market consultation notice about procedure: exactly 1 Tender procedure (as every Notice).
+- A Market consultation notice is never also an Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice or Planning notice.
+- Not to be confused with: Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice, Planning notice.
+
+## Notice
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Notice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice>
+
+An official publication about a tender procedure, such as its start, a correction or its result.
+
+- Notice is a top class: it is not a kind of another class.
+- Every Notice about procedure: exactly 1 Tender procedure.
+- A Notice is never also an Award, Bid, Contract, Lot, Organization, Procedure type and 2 more.
+- It has 7 narrower classes: Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice, Market consultation notice and 1 more.
+
+## Organization
+
+Class in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Organization.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization>
+
+A company, a public body or an association that can act as one party.
+
+- Organization is a top class: it is not a kind of another class.
+- An Organization is never also an Award, Bid, Contract, Lot, Notice, Procedure type and 2 more.
+- It has 3 narrower classes: Bidder, Buyer and Supplier.
+
+## Planning notice
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/PlanningNotice.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PlanningNotice>
+
+A notice in which a buyer says what it plans to buy.
+
+- Every Planning notice is a Notice.
+- Every Planning notice about procedure: exactly 1 Tender procedure (as every Notice).
+- A Planning notice is never also an Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice or Market consultation notice.
+- Not to be confused with: Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice, Market consultation notice.
+
+## Procedure type
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/ProcedureType.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType>
+
+The rules that decide who can bid in a tender procedure and whether the buyer can negotiate.
+
+- Procedure type is a top class: it is not a kind of another class.
+- Its values are the terms under Procedure type: 11 now.
+- A Procedure type is never also an Award, Bid, Contract, Lot, Notice, Organization and 2 more.
+
+## Product code
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/ProductCode.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode>
+
+A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought.
+
+- Product code is a top class: it is not a kind of another class.
+- A Product code is never also an Award, Bid, Contract, Lot, Notice, Organization and 2 more.
+
+## Public contract
+
+Class in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/PublicContract.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PublicContract>
+
+A contract in which a buyer pays a supplier for works, goods or services.
+
+- Every Public contract is a Contract.
+- Every Public contract result of award: at least one Award (as every Contract).
+- A Public contract is never also a Concession.
+- Not to be confused with: Concession.
+
+## Supplier
+
+Class in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/Supplier.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Supplier>
+
+A bidder that won a lot.
+
+- Every Supplier is an Organization.
+- It follows from the rules that every Supplier is a Bidder.
+- Anything that is Organization and (won award: at least one Award) is a Supplier, and the other way round.
+
+## Tender procedure
+
+Class in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/TenderProcedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure>
+
+The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract.
+
+- Tender procedure is a top class: it is not a kind of another class.
+- A Tender procedure is never also an Award, Bid, Contract, Lot, Notice, Organization and 2 more.
+
+## about procedure
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/aboutProcedure.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/aboutProcedure>
+
+The tender procedure that the notice is about.
+
+- about procedure links Notice to Tender procedure.
+- Each Notice links to exactly one Tender procedure; each Tender procedure is linked from any number of Notices (many-to-one).
+
+## accepts bid
+
+Relationship (object property) in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/acceptsBid.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/acceptsBid>
+
+The bid that the buyer chose.
+
+- accepts bid links Award to Bid.
+- Each Award links to exactly one Bid; each Bid is linked from any number of Awards (many-to-one).
+
+## awarded on
+
+Value (datatype property) in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/awardedOn.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedOn>
+
+The day on which the buyer chose the supplier.
+
+- awarded on gives Award a value: date.
+- It is functional: a thing has it once, or not at all.
+
+## awarded to
+
+Relationship (object property) in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/awardedTo.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedTo>
+
+The organization that won the lot.
+
+- awarded to links Award to Organization.
+- Each Award links to exactly one Organization; each Organization is linked from any number of Awards (many-to-one).
+- The other direction is won award.
+
+## bid for lot
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/bidForLot.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/bidForLot>
+
+A lot that the bid offers to deliver.
+
+- bid for lot links Bid to Lot.
+- Each Bid links to at least one Lot; each Lot is linked from any number of Bids (many-to-many).
+
+## bids due on
+
+Value (datatype property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/bidsDueOn.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/bidsDueOn>
+
+The last day on which a company can send in its bid.
+
+- bids due on gives Tender procedure a value: date.
+- It is functional: a thing has it once, or not at all.
+
+## buys in
+
+Relationship (object property) in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/buysIn.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/buysIn>
+
+A tender procedure in which the organization buys.
+
+- buys in links Organization to Tender procedure.
+- Each Organization links to any number of Tender procedures; each Tender procedure is linked from at most one Organization (one-to-many).
+- The other direction is has buyer.
+
+## concerns product
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/concernsProduct.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/concernsProduct>
+
+A product code that covers what is bought in the lot: its own, or one above it.
+
+- concerns product links Lot to Product code.
+- Each Lot links to any number of Product codes; each Product code is linked from any number of Lots (many-to-many).
+- It follows from concerns product, then has broader code.
+
+## for lot
+
+Relationship (object property) in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/forLot.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/forLot>
+
+The lot that is awarded.
+
+- for lot links Award to Lot.
+- Each Award links to exactly one Lot; each Lot is linked from any number of Awards (many-to-one).
+
+## has award value
+
+Value (datatype property) in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/hasAwardValue.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasAwardValue>
+
+The amount for which the supplier won the lot, in the currency of the award.
+
+- has award value gives Award a value: number.
+- It is functional: a thing has it once, or not at all.
+
+## has broader code
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/hasBroaderCode.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBroaderCode>
+
+The product code one level up, which covers more.
+
+- has broader code links Product code to Product code.
+- Each Product code links to at most one Product code; each Product code is linked from any number of Product codes (many-to-one).
+
+## has buyer
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/hasBuyer.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer>
+
+The organization that buys in the tender procedure.
+
+- has buyer links Tender procedure to Organization.
+- Each Tender procedure links to at most one Organization; each Organization is linked from any number of Tender procedures (many-to-one).
+- The other direction is buys in.
+
+## has framework maximum
+
+Value (datatype property) in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/hasFrameworkMaximum.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasFrameworkMaximum>
+
+The most that can be ordered under the framework agreements for the lot, by all suppliers together.
+
+- has framework maximum gives Lot a value: number.
+- It is functional: a thing has it once, or not at all.
+
+## has lot
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/hasLot.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasLot>
+
+A part of the tender procedure that companies can bid for separately.
+
+- has lot links Tender procedure to Lot.
+- Each Tender procedure links to any number of Lots; each Lot is linked from exactly one Tender procedure (one-to-many).
+- The other direction is is lot of.
+
+## has main product code
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/hasMainProductCode.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMainProductCode>
+
+The product code that fits the whole tender procedure best.
+
+- has main product code links Tender procedure to Product code.
+- Each Tender procedure links to at most one Product code; each Product code is linked from any number of Tender procedures (many-to-one).
+
+## has member
+
+Relationship (object property) in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/hasMember.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMember>
+
+An organization in the consortium.
+
+- has member links Consortium to Organization.
+- Each Consortium links to at least 2 Organizations; each Organization is linked from any number of Consortiums (many-to-many).
+
+## has procedure type
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/hasProcedureType.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProcedureType>
+
+The rules that the tender procedure follows.
+
+- has procedure type links Tender procedure to Procedure type.
+- Each Tender procedure links to at most one Procedure type; each Procedure type is linked from any number of Tender procedures (many-to-one).
+
+## has product code
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/hasProductCode.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProductCode>
+
+The product code that the buyer gave the lot.
+
+- has product code links Lot to Product code.
+- It is a more specific kind of concerns product.
+- Each Lot links to at most one Product code; each Product code is linked from any number of Lots (many-to-one).
+
+## is lot of
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/isLotOf.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/isLotOf>
+
+The tender procedure that the lot is a part of.
+
+- is lot of links Lot to Tender procedure.
+- Each Lot links to exactly one Tender procedure; each Tender procedure is linked from any number of Lots (many-to-one).
+- The other direction is has lot.
+
+## made bid
+
+Relationship (object property) in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/madeBid.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBid>
+
+A bid that the organization made, alone or for a group.
+
+- made bid links Organization to Bid.
+- Each Organization links to any number of Bids; each Bid is linked from at least one Organization (many-to-many).
+- The other direction is made by.
+- It follows from won award, then accepts bid.
+
+## made by
+
+Relationship (object property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/madeBy.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBy>
+
+The organization that made the bid.
+
+- made by links Bid to Organization.
+- Each Bid links to at least one Organization; each Organization is linked from any number of Bids (many-to-many).
+- The other direction is made bid.
+
+## number of bids
+
+Value (datatype property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/numberOfBids.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/numberOfBids>
+
+How many bids the buyer received for the lot.
+
+- number of bids gives Lot a value: whole number.
+- It is functional: a thing has it once, or not at all.
+
+## published on
+
+Value (datatype property) in Tendering, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/publishedOn.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/publishedOn>
+
+The day on which the notice was published.
+
+- published on gives Notice a value: date.
+- It is functional: a thing has it once, or not at all.
+
+## result of award
+
+Relationship (object property) in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/resultOfAward.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/resultOfAward>
+
+The award that the contract carries out.
+
+- result of award links Contract to Award.
+- Each Contract links to at least one Award; each Award is linked from any number of Contracts (many-to-many).
+
+## signed on
+
+Value (datatype property) in Awards and contracts, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/signedOn.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/signedOn>
+
+The day on which the contract was signed.
+
+- signed on gives Contract a value: date.
+- It is functional: a thing has it once, or not at all.
+
+## won award
+
+Relationship (object property) in Parties, draft. Page: https://mluttikh.github.io/dutch-tender-vocabulary/o/wonAward.html. IRI: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward>
+
+An award by which the organization won a lot.
+
+- won award links Organization to Award.
+- Each Organization links to any number of Awards; each Award is linked from exactly one Organization (one-to-many).
+- The other direction is awarded to.
+

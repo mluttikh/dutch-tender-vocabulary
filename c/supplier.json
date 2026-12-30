@@ -1,0 +1,137 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier",
+ "page": "c/supplier.html",
+ "name": "Supplier",
+ "kind": "term",
+ "id": "supplier",
+ "path": "vocab/parties/supplier.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "Supplier",
+  "nl": "Leverancier"
+ },
+ "definitions": {
+  "en": "A bidder that won a lot.",
+  "nl": "Een inschrijver die een perceel heeft gewonnen."
+ },
+ "synonyms": {
+  "en": [
+   "contractor",
+   "winner"
+  ],
+  "nl": [
+   "opdrachtnemer"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "The source only names the bidders that won.",
+  "nl": "De bron noemt alleen de inschrijvers die hebben gewonnen."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-winners",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/subcontractor"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#Winner",
+   "name": "Winner",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Supplier"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+   "name": "Award",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer",
+   "name": "Buyer",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system",
+   "name": "Dynamic purchasing system",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement",
+   "name": "Framework agreement",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-maximum",
+   "name": "Framework maximum",
+   "field": "usage"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization",
+   "name": "Organization",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties",
+  "Bidder"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Supplier is a kind of Bidder."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award, Contract, Number of winners and Subcontractor."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Supplier."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:Consortium",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Consortium",
+     "@language": "en"
+    },
+    {
+     "@value": "Combinatie",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A group of organizations that makes one bid together.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een groep organisaties die samen één inschrijving doet.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": [
+    {
+     "@id": "tendero:Bidder"
+    },
+    {
+     "@id": "_:b0"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:consortium"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:parties"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Restriction",
+   "owl:minQualifiedCardinality": {
+    "@value": "2",
+    "@type": "xsd:nonNegativeInteger"
+   },
+   "owl:onClass": {
+    "@id": "tendero:Organization"
+   },
+   "owl:onProperty": {
+    "@id": "tendero:hasMember"
+   }
+  }
+ ]
+}

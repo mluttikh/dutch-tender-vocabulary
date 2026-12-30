@@ -1,0 +1,52 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:madeBy",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": [
+    {
+     "@value": "made by",
+     "@language": "en"
+    },
+    {
+     "@value": "gedaan door",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The organization that made the bid.",
+     "@language": "en"
+    },
+    {
+     "@value": "De organisatie die de inschrijving deed.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "owl:inverseOf": {
+    "@id": "tendero:madeBid"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:Bid"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   },
+   "rdfs:range": {
+    "@id": "tendero:Organization"
+   }
+  }
+ ]
+}

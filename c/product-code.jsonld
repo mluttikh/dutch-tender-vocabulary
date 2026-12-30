@@ -1,0 +1,61 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:product-code",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Product code",
+     "@language": "en"
+    },
+    {
+     "@value": "Productcode",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": [
+    {
+     "@value": "CPV code",
+     "@language": "en"
+    },
+    {
+     "@value": "CPV-code",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een code uit de Gemeenschappelijke woordenlijst overheidsopdrachten (CPV) van de Europese Unie voor het soort leveringen, diensten of werken dat wordt ingekocht.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": {
+    "@value": "Include every code below a product code when a question is about a whole field, such as construction, because buyers use the most precise code they can.",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "tender:lot"
+   },
+   "skos:topConceptOf": {
+    "@id": "tender:tendering"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

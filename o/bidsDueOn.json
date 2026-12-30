@@ -1,0 +1,82 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/bidsDueOn",
+ "page": "o/bidsDueOn.html",
+ "name": "bids due on",
+ "kind": "datatype",
+ "id": "bidsDueOn",
+ "path": "vocab/tendering/_ontology/bidsDueOn.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "bids due on",
+  "nl": "inschrijven tot"
+ },
+ "definitions": {
+  "en": "The last day on which a company can send in its bid.",
+  "nl": "De laatste dag waarop een bedrijf kan inschrijven."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "http://www.w3.org/2001/XMLSchema#date"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": null,
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "bids due on gives Tender procedure a value: date."
+  },
+  {
+   "aspect": "has",
+   "text": "It is functional: a thing has it once, or not at all."
+  }
+ ]
+}

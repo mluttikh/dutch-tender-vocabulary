@@ -1,0 +1,1 @@
+TermloomShard("n/se",[[86,"mart.fct_notice.sent_by","sent_by"],[122,"mart.fct_award.award_sequence","award_sequence"],[142,"Other procedure in several stages","Andere procedure in meerdere fasen","Andere procedure in meerdere fasen"]]);

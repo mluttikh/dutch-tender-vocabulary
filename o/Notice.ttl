@@ -1,0 +1,25 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tendero:Notice
+    a owl:Class ;
+    rdfs:label "Notice"@en,
+        "Aankondiging"@nl ;
+    skos:definition "An official publication about a tender procedure, such as its start, a correction or its result."@en,
+        "Een officiële publicatie over een aanbesteding, zoals de start, een rectificatie of het resultaat."@nl ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass tendero:TenderProcedure ;
+        owl:onProperty tendero:aboutProcedure ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:notice ;
+    rdfs:isDefinedBy tender:tendering .

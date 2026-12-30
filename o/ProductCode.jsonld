@@ -1,0 +1,47 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:ProductCode",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Product code",
+     "@language": "en"
+    },
+    {
+     "@value": "Productcode",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een code uit de Gemeenschappelijke woordenlijst overheidsopdrachten (CPV) van de Europese Unie voor het soort leveringen, diensten of werken dat wordt ingekocht.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:product-code"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   }
+  }
+ ]
+}

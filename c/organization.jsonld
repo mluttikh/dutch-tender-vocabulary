@@ -1,0 +1,56 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "org": "http://www.w3.org/ns/org#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:organization",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Organization",
+     "@language": "en"
+    },
+    {
+     "@value": "Organisatie",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": {
+    "@value": "organisation",
+    "@language": "en"
+   },
+   "skos:definition": [
+    {
+     "@value": "A company, a public body or an association that can act as one party.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een bedrijf, overheidsinstelling of vereniging die als één partij kan optreden.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": {
+    "@value": "Don't recognize an organization by its number in the source, because it has another number as a buyer than as a supplier.",
+    "@language": "en"
+   },
+   "skos:topConceptOf": {
+    "@id": "tender:parties"
+   },
+   "skos:inScheme": {
+    "@id": "tender:parties"
+   },
+   "skos:closeMatch": {
+    "@id": "org:Organization"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

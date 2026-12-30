@@ -1,0 +1,55 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:hasProductCode",
+   "@type": [
+    "owl:FunctionalProperty",
+    "owl:ObjectProperty"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "has product code",
+     "@language": "en"
+    },
+    {
+     "@value": "heeft productcode",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The product code that the buyer gave the lot.",
+     "@language": "en"
+    },
+    {
+     "@value": "De productcode die de aanbestedende dienst aan het perceel gaf.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:Lot"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   },
+   "rdfs:range": {
+    "@id": "tendero:ProductCode"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "tendero:concernsProduct"
+   }
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Consortium",
+ "page": "o/Consortium.html",
+ "name": "Consortium",
+ "kind": "class",
+ "id": "Consortium",
+ "path": "vocab/parties/_ontology/Consortium.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "Consortium",
+  "nl": "Combinatie"
+ },
+ "definitions": {
+  "en": "A group of organizations that makes one bid together.",
+  "nl": "Een groep organisaties die samen één inschrijving doet."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bidder"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/consortium"
+ ],
+ "superclasses": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bidder"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [],
+ "inheritedDisjoint": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+   "disjoint": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   ]
+  }
+ ],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMember"
+   },
+   ": at least 2 ",
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMember",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/buysIn",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBid",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties",
+  "Organization",
+  "Bidder"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Consortium is a Bidder."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Consortium has member: at least 2 Organization."
+  }
+ ]
+}

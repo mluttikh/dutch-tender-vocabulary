@@ -1,0 +1,21 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:dynamic-purchasing-system
+    a skos:Concept ;
+    skos:prefLabel "Dynamic purchasing system"@en,
+        "Dynamisch aankoopsysteem"@nl ;
+    skos:altLabel "DPS"@en,
+        "DAS"@nl ;
+    skos:definition "An electronic system for buying common things, which new suppliers can join for as long as it runs."@en,
+        "Een elektronisch systeem voor de inkoop van gangbare zaken, waar nieuwe leveranciers zich bij kunnen aansluiten zolang het loopt."@nl ;
+    skos:scopeNote "Unlike a framework agreement, it stays open to new suppliers."@en,
+        "Anders dan een raamovereenkomst blijft het open voor nieuwe leveranciers."@nl ;
+    skos:related tender:framework-agreement ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:DynamicPurchaseSystemTechnique ;
+    adms:status admsstatus:UnderDevelopment .

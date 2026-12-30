@@ -1,0 +1,57 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:private-procedure",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Private procedure",
+     "@language": "en"
+    },
+    {
+     "@value": "Onderhandse procedure",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type in which the buyer asks one or a few companies of its own choice for a bid, without a public call.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure waarin de aanbestedende dienst een of enkele zelfgekozen bedrijven om een inschrijving vraagt, zonder openbare oproep.",
+     "@language": "nl"
+    }
+   ],
+   "skos:scopeNote": [
+    {
+     "@value": "Most of these are never published, so counts of them say little.",
+     "@language": "en"
+    },
+    {
+     "@value": "De meeste worden nooit gepubliceerd, dus aantallen ervan zeggen weinig.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Onderhandse procedure",
+    "@type": "tender:procedure-names"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:award-value
+    a skos:Concept ;
+    skos:prefLabel "Award value"@en,
+        "Gegunde waarde"@nl ;
+    skos:definition "The amount for which a supplier won a lot."@en,
+        "Het bedrag waarvoor een leverancier een perceel heeft gewonnen."@nl ;
+    skos:scopeNote "It is what was agreed, and not what was paid in the end."@en,
+        "Het is wat is afgesproken, en niet wat uiteindelijk is betaald."@nl ;
+    cmns-av:usageNote "Add up award values only for the same currency, because euros and dollars together are no amount."@en,
+        "Leave out placeholder amounts and say how many awards have no value, because a total is lower than what was really awarded."@en ;
+    skos:related tender:award,
+        tender:framework-maximum,
+        tender:placeholder-amount ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:broadMatch epo:hasAwardedValue ;
+    adms:status admsstatus:UnderDevelopment .

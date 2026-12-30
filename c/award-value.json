@@ -1,0 +1,96 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value",
+ "page": "c/award-value.html",
+ "name": "Award value",
+ "kind": "term",
+ "id": "award-value",
+ "path": "vocab/contracts/award-value.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Award value",
+  "nl": "Gegunde waarde"
+ },
+ "definitions": {
+  "en": "The amount for which a supplier won a lot.",
+  "nl": "Het bedrag waarvoor een leverancier een perceel heeft gewonnen."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "It is what was agreed, and not what was paid in the end.",
+  "nl": "Het is wat is afgesproken, en niet wat uiteindelijk is betaald."
+ },
+ "usage": {
+  "en": [
+   "Add up award values only for the same currency, because euros and dollars together are no amount.",
+   "Leave out placeholder amounts and say how many awards have no value, because a total is lower than what was really awarded."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/estimated-value",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-maximum",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/placeholder-amount"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Broader match",
+   "url": "http://data.europa.eu/a4g/ontology#hasAwardedValue",
+   "name": "has Awarded Value",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-maximum",
+   "name": "Framework maximum",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Award value is a top term of Awards and contracts."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award, Estimated value, Framework maximum and Placeholder amount."
+  }
+ ]
+}

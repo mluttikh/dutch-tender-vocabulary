@@ -1,0 +1,65 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:notice",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Aankondiging",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": [
+    {
+     "@value": "publication",
+     "@language": "en"
+    },
+    {
+     "@value": "publicatie",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "An official publication about a tender procedure, such as its start, a correction or its result.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een officiële publicatie over een aanbesteding, zoals de start, een rectificatie of het resultaat.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": {
+    "@value": "Count notices for how much was published, not for how many tenders there were, because one tender procedure can have several.",
+    "@language": "en"
+   },
+   "skos:related": {
+    "@id": "tender:tender-procedure"
+   },
+   "skos:topConceptOf": {
+    "@id": "tender:tendering"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:closeMatch": {
+    "@id": "epo:Notice"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

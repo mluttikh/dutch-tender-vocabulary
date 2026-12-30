@@ -1,0 +1,76 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:framework-maximum",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Framework maximum",
+     "@language": "en"
+    },
+    {
+     "@value": "Maximumwaarde van een raamovereenkomst",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": [
+    {
+     "@value": "framework ceiling",
+     "@language": "en"
+    },
+    {
+     "@value": "maximumwaarde",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The most that can be ordered under a framework agreement, by all suppliers in it together.",
+     "@language": "en"
+    },
+    {
+     "@value": "Het hoogste bedrag dat binnen een raamovereenkomst besteld kan worden, bij alle leveranciers samen.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": [
+    {
+     "@value": "Count a framework maximum once for each lot, not for each supplier, because the notices repeat it for every winner.",
+     "@language": "en"
+    },
+    {
+     "@value": "Use the award value, not the framework maximum, for what a supplier won, because a maximum may never be reached.",
+     "@language": "en"
+    }
+   ],
+   "skos:related": [
+    {
+     "@id": "tender:award-value"
+    },
+    {
+     "@id": "tender:framework-agreement"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "tender:contracts"
+   },
+   "skos:inScheme": {
+    "@id": "tender:contracts"
+   },
+   "skos:closeMatch": {
+    "@id": "epo:hasFrameworkAgreementMaximumValue"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

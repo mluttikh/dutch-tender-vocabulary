@@ -1,0 +1,102 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMember",
+ "page": "o/hasMember.html",
+ "name": "has member",
+ "kind": "object",
+ "id": "hasMember",
+ "path": "vocab/parties/_ontology/hasMember.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "has member",
+  "nl": "heeft lid"
+ },
+ "definitions": {
+  "en": "An organization in the consortium.",
+  "nl": "Een organisatie in de combinatie."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Consortium"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Consortium",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "forward": {
+   "min": 2,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Consortium links to at least 2 Organizations; each Organization is linked from any number of Consortiums.",
+  "short": "at least 2 Organizations per Consortium; any number of Consortiums per Organization",
+  "toWords": "at least 2 Organizations"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Consortium"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "has member links Consortium to Organization."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Consortium links to at least 2 Organizations; each Organization is linked from any number of Consortiums (many-to-many)."
+  }
+ ]
+}

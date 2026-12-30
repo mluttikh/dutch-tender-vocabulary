@@ -1,0 +1,90 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/concession",
+ "page": "c/concession.html",
+ "name": "Concession",
+ "kind": "term",
+ "id": "concession",
+ "path": "vocab/contracts/concession.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Concession",
+  "nl": "Concessieovereenkomst"
+ },
+ "definitions": {
+  "en": "A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that.",
+  "nl": "Een overeenkomst waarin de leverancier een werk of dienst mag exploiteren, aan het gebruik verdient en daarvan ook het risico draagt."
+ },
+ "synonyms": {
+  "nl": [
+   "concessie"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#ConcessionContract",
+   "name": "Concession Contract",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Concession"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts",
+  "Contract"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Concession is a kind of Contract."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Concession."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/resultOfAward",
+ "page": "o/resultOfAward.html",
+ "name": "result of award",
+ "kind": "object",
+ "id": "resultOfAward",
+ "path": "vocab/contracts/_ontology/resultOfAward.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "result of award",
+  "nl": "volgt uit gunning"
+ },
+ "definitions": {
+  "en": "The award that the contract carries out.",
+  "nl": "De gunning die het contract uitvoert."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+  "forward": {
+   "min": 1,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Contract links to at least one Award; each Award is linked from any number of Contracts.",
+  "short": "at least one Award per Contract; any number of Contracts per Award",
+  "toWords": "at least one Award"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "result of award links Contract to Award."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Contract links to at least one Award; each Award is linked from any number of Contracts (many-to-many)."
+  }
+ ]
+}

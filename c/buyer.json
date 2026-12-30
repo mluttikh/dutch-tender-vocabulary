@@ -1,0 +1,112 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer",
+ "page": "c/buyer.html",
+ "name": "Buyer",
+ "kind": "term",
+ "id": "buyer",
+ "path": "vocab/parties/buyer.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "Buyer",
+  "nl": "Aanbestedende dienst"
+ },
+ "definitions": {
+  "en": "An organization in the role of the one that buys in a tender procedure.",
+  "nl": "Een organisatie in de rol van degene die in een aanbesteding inkoopt."
+ },
+ "synonyms": {
+  "en": [
+   "contracting authority"
+  ],
+  "nl": [
+   "opdrachtgever"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "The same organization can be a supplier in another tender procedure.",
+  "nl": "Dezelfde organisatie kan in een andere aanbesteding leverancier zijn."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#Buyer",
+   "name": "Buyer",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Buyer"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
+   "name": "Negotiated procedure without prior call for competition",
+   "field": "usage"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization",
+   "name": "Organization",
+   "field": "usage"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/product-code",
+   "name": "Product code",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Buyer is a top term of Parties."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Organization and Tender procedure."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Buyer."
+  }
+ ]
+}

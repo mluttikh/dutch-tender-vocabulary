@@ -1,0 +1,110 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedTo",
+ "page": "o/awardedTo.html",
+ "name": "awarded to",
+ "kind": "object",
+ "id": "awardedTo",
+ "path": "vocab/contracts/_ontology/awardedTo.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "awarded to",
+  "nl": "gegund aan"
+ },
+ "definitions": {
+  "en": "The organization that won the lot.",
+  "nl": "De organisatie die het perceel won."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward"
+ ],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "forward": {
+   "min": 1,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Award links to exactly one Organization; each Organization is linked from any number of Awards.",
+  "short": "exactly one Organization per Award; any number of Awards per Organization",
+  "toWords": "exactly one Organization"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "awarded to links Award to Organization."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Award links to exactly one Organization; each Organization is linked from any number of Awards (many-to-one)."
+  },
+  {
+   "aspect": "is",
+   "text": "The other direction is won award."
+  }
+ ]
+}

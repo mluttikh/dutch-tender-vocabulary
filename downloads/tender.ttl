@@ -1,0 +1,1470 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix procedure-type: <http://publications.europa.eu/resource/authority/procurement-procedure-type/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+tender:ontology
+    a owl:Ontology ;
+    dcterms:title "Dutch Tender Vocabulary ontology"@en ;
+    dcterms:source <http://publications.europa.eu/resource/authority/procurement-procedure-type>,
+        <https://github.com/OP-TED/ePO>,
+        <https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen> ;
+    dcterms:description "What the words in the open data about Dutch public tenders mean: tender procedures, lots, bids, awards and the amounts in them."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI tendero:0.1.0 ;
+    owl:versionInfo "0.1.0" .
+
+tender:contracts
+    a skos:ConceptScheme ;
+    skos:prefLabel "Awards and contracts"@en ;
+    skos:definition "Who wins what, in what kind of contract, and for which amount."@en ;
+    dcterms:source <http://publications.europa.eu/resource/authority/procurement-procedure-type>,
+        <https://github.com/OP-TED/ePO>,
+        <https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen> ;
+    skos:hasTopConcept tender:award,
+        tender:award-date,
+        tender:award-value,
+        tender:contract,
+        tender:contract-date,
+        tender:estimated-value,
+        tender:framework-maximum,
+        tender:number-of-winners,
+        tender:placeholder-amount ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" .
+
+tender:parties
+    a skos:ConceptScheme ;
+    skos:prefLabel "Parties"@en ;
+    skos:definition "The organizations in a tender procedure, and the role each one has."@en ;
+    dcterms:source <http://publications.europa.eu/resource/authority/procurement-procedure-type>,
+        <https://github.com/OP-TED/ePO>,
+        <https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen> ;
+    skos:hasTopConcept tender:bidder,
+        tender:buyer,
+        tender:organization,
+        tender:subcontractor ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" .
+
+tender:tendering
+    a skos:ConceptScheme ;
+    skos:prefLabel "Tendering"@en ;
+    skos:definition "How a tender procedure runs: its lots, its notices, its type, and the bids."@en ;
+    dcterms:source <http://publications.europa.eu/resource/authority/procurement-procedure-type>,
+        <https://github.com/OP-TED/ePO>,
+        <https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen> ;
+    skos:hasTopConcept tender:award-criterion,
+        tender:bid,
+        tender:dynamic-purchasing-system,
+        tender:highest-bid,
+        tender:lot,
+        tender:lowest-bid,
+        tender:notice,
+        tender:number-of-bids,
+        tender:procedure-type,
+        tender:product-code,
+        tender:submission-deadline,
+        tender:tender-procedure,
+        tender:time-to-bid ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" .
+
+tender:award
+    a skos:Concept ;
+    skos:prefLabel "Award"@en,
+        "Gunning"@nl ;
+    skos:definition "The buyer's choice of one supplier for one lot."@en,
+        "De keuze van een aanbestedende dienst voor één leverancier voor één perceel."@nl ;
+    skos:scopeNote "A lot that is awarded to three suppliers has three awards."@en,
+        "Een perceel dat aan drie leveranciers wordt gegund, heeft drie gunningen."@nl ;
+    skos:related tender:contract,
+        tender:lot,
+        tender:supplier ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:TenderAwardOutcome ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:award-criterion
+    a skos:Concept ;
+    skos:prefLabel "Award criterion"@en,
+        "Gunningscriterium"@nl ;
+    skos:definition "What a buyer compares bids on to choose the best one, such as the price or the quality."@en,
+        "Waarop een aanbestedende dienst inschrijvingen vergelijkt om de beste te kiezen, zoals de prijs of de kwaliteit."@nl ;
+    skos:related tender:award,
+        tender:bid ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:AwardCriterion ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:award-date
+    a skos:Concept ;
+    skos:prefLabel "Award date"@en,
+        "Gunningsdatum"@nl ;
+    skos:definition "The day on which the buyer chose the supplier."@en,
+        "De dag waarop de aanbestedende dienst de leverancier koos."@nl ;
+    cmns-av:usageNote "Use the award date, not the contract date, for when a decision was made, because signing can take weeks more."@en ;
+    skos:related tender:award ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:hasAwardDecisionDate ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:award-notice
+    a skos:Concept ;
+    skos:prefLabel "Award notice"@en,
+        "Aankondiging van een gegunde opdracht"@nl ;
+    skos:altLabel "aankondiging gegunde opdracht"@nl ;
+    skos:definition "A notice that says who won a tender procedure, for each of its lots."@en,
+        "Een aankondiging waarin per perceel staat wie een aanbesteding heeft gewonnen."@nl ;
+    skos:broader tender:notice ;
+    skos:related tender:award ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:ResultNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "AGO"^^tender:notice-codes .
+
+tender:award-value
+    a skos:Concept ;
+    skos:prefLabel "Award value"@en,
+        "Gegunde waarde"@nl ;
+    skos:definition "The amount for which a supplier won a lot."@en,
+        "Het bedrag waarvoor een leverancier een perceel heeft gewonnen."@nl ;
+    skos:scopeNote "It is what was agreed, and not what was paid in the end."@en,
+        "Het is wat is afgesproken, en niet wat uiteindelijk is betaald."@nl ;
+    cmns-av:usageNote "Add up award values only for the same currency, because euros and dollars together are no amount."@en,
+        "Leave out placeholder amounts and say how many awards have no value, because a total is lower than what was really awarded."@en ;
+    skos:related tender:award,
+        tender:framework-maximum,
+        tender:placeholder-amount ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:broadMatch epo:hasAwardedValue ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:bid
+    a skos:Concept ;
+    skos:prefLabel "Bid"@en,
+        "Inschrijving"@nl ;
+    skos:altLabel "offerte"@nl ;
+    skos:definition "The offer that a company makes in a tender procedure, to deliver what the buyer asks for."@en,
+        "Het aanbod dat een bedrijf in een aanbesteding doet om te leveren wat de aanbestedende dienst vraagt."@nl ;
+    cmns-av:usageNote "Say bid for the offer of a company, and never tender, because the source uses the word tender for the whole procedure."@en ;
+    skos:related tender:bidder,
+        tender:lot ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:Tender ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:bidder
+    a skos:Concept ;
+    skos:prefLabel "Bidder"@en,
+        "Inschrijver"@nl ;
+    skos:altLabel "tenderer"@en ;
+    skos:definition "An organization in the role of one that made a bid."@en,
+        "Een organisatie in de rol van degene die een inschrijving heeft gedaan."@nl ;
+    skos:narrower tender:consortium,
+        tender:supplier ;
+    skos:related tender:bid,
+        tender:organization ;
+    skos:topConceptOf tender:parties ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch epo:Tenderer ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:buyer
+    a skos:Concept ;
+    skos:prefLabel "Buyer"@en,
+        "Aanbestedende dienst"@nl ;
+    skos:altLabel "contracting authority"@en,
+        "opdrachtgever"@nl ;
+    skos:definition "An organization in the role of the one that buys in a tender procedure."@en,
+        "Een organisatie in de rol van degene die in een aanbesteding inkoopt."@nl ;
+    skos:scopeNote "The same organization can be a supplier in another tender procedure."@en,
+        "Dezelfde organisatie kan in een andere aanbesteding leverancier zijn."@nl ;
+    skos:related tender:organization,
+        tender:tender-procedure ;
+    skos:topConceptOf tender:parties ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch epo:Buyer ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:competitive-dialogue
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Competitive dialogue"@en,
+        "Concurrentiegerichte dialoog"@nl ;
+    skos:definition "A procedure type in which the buyer discusses possible solutions with selected companies before they make their final bid."@en,
+        "Een soort procedure waarbij de aanbestedende dienst mogelijke oplossingen bespreekt met geselecteerde bedrijven, voordat die hun definitieve inschrijving doen."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:exactMatch procedure-type:comp-dial ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Concurrentiegerichte dialoog"^^tender:procedure-names .
+
+tender:competitive-procedure-with-negotiation
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Competitive procedure with negotiation"@en,
+        "Mededingingsprocedure met onderhandeling"@nl ;
+    skos:definition "A procedure type in which the buyer selects companies and can negotiate with them about their first bids."@en,
+        "Een soort procedure waarbij de aanbestedende dienst bedrijven selecteert en met hen over hun eerste inschrijvingen kan onderhandelen."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:broadMatch procedure-type:neg-w-call ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Mededingingsprocedure met onderhandeling"^^tender:procedure-names .
+
+tender:competitive-tendering
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Competitive tendering for public transport"@en,
+        "Concurrentiegerichte aanbesteding"@nl ;
+    skos:definition "A procedure type for running public transport, under the European rules for passenger transport by rail and road."@en,
+        "Een soort procedure voor het uitvoeren van openbaar vervoer, volgens de Europese regels voor personenvervoer per spoor en over de weg."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch procedure-type:comp-tend ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Concurrentiegerichte aanbesteding"^^tender:procedure-names .
+
+tender:concession
+    a skos:Concept ;
+    skos:prefLabel "Concession"@en,
+        "Concessieovereenkomst"@nl ;
+    skos:altLabel "concessie"@nl ;
+    skos:definition "A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that."@en,
+        "Een overeenkomst waarin de leverancier een werk of dienst mag exploiteren, aan het gebruik verdient en daarvan ook het risico draagt."@nl ;
+    skos:broader tender:contract ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:ConcessionContract ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:consortium
+    a skos:Concept ;
+    skos:prefLabel "Consortium"@en,
+        "Combinatie"@nl ;
+    skos:altLabel "samenwerkingsverband"@nl ;
+    skos:definition "A group of organizations that makes one bid together."@en,
+        "Een groep organisaties die samen één inschrijving doet."@nl ;
+    skos:broader tender:bidder ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch epo:OrganisationGroup ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:contract
+    a skos:Concept ;
+    skos:prefLabel "Contract"@en,
+        "Overeenkomst"@nl ;
+    skos:altLabel "agreement"@en ;
+    skos:definition "An agreement between a buyer and a supplier with binding promises on both sides."@en,
+        "Een afspraak tussen een aanbestedende dienst en een leverancier waarin beide zich ergens toe verplichten."@nl ;
+    skos:narrower tender:concession,
+        tender:framework-agreement,
+        tender:public-contract ;
+    skos:related tender:award ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:Contract ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:contract-change-notice
+    a skos:Concept ;
+    skos:prefLabel "Contract change notice"@en,
+        "Aankondiging van een wijziging"@nl ;
+    skos:altLabel "contract modification notice"@en ;
+    skos:definition "A notice that a contract was changed after it was signed."@en,
+        "Een aankondiging dat een overeenkomst na de ondertekening is gewijzigd."@nl ;
+    skos:broader tender:notice ;
+    skos:related tender:contract ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:ContractModificationNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "AAW"^^tender:notice-codes .
+
+tender:contract-date
+    a skos:Concept ;
+    skos:prefLabel "Contract date"@en,
+        "Datum van ondertekening"@nl ;
+    skos:altLabel "date of signature"@en ;
+    skos:definition "The day on which a contract was signed."@en,
+        "De dag waarop een overeenkomst is ondertekend."@nl ;
+    cmns-av:usageNote "Use the contract date, not the award date, for when the work was agreed, because an award can still be challenged before the contract is signed."@en ;
+    skos:related tender:award-date,
+        tender:contract ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:hasContractConclusionDate ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:contract-notice
+    a skos:Concept ;
+    skos:prefLabel "Contract notice"@en,
+        "Aankondiging van een opdracht"@nl ;
+    skos:altLabel "aankondiging opdracht"@nl ;
+    skos:definition "A notice that starts a tender procedure and says how companies can bid or ask to take part."@en,
+        "Een aankondiging waarmee een aanbesteding begint en waarin staat hoe bedrijven kunnen inschrijven of zich kunnen aanmelden."@nl ;
+    skos:broader tender:notice ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:CompetitionNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "AAO"^^tender:notice-codes .
+
+tender:correction-notice
+    a skos:Concept ;
+    skos:prefLabel "Correction notice"@en,
+        "Rectificatie"@nl ;
+    skos:definition "A notice that changes or adds to an earlier notice of the same tender procedure."@en,
+        "Een aankondiging die een eerdere aankondiging van dezelfde aanbesteding wijzigt of aanvult."@nl ;
+    skos:broader tender:notice ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "REC"^^tender:notice-codes .
+
+tender:dynamic-purchasing-system
+    a skos:Concept ;
+    skos:prefLabel "Dynamic purchasing system"@en,
+        "Dynamisch aankoopsysteem"@nl ;
+    skos:altLabel "DPS"@en,
+        "DAS"@nl ;
+    skos:definition "An electronic system for buying common things, which new suppliers can join for as long as it runs."@en,
+        "Een elektronisch systeem voor de inkoop van gangbare zaken, waar nieuwe leveranciers zich bij kunnen aansluiten zolang het loopt."@nl ;
+    skos:scopeNote "Unlike a framework agreement, it stays open to new suppliers."@en,
+        "Anders dan een raamovereenkomst blijft het open voor nieuwe leveranciers."@nl ;
+    skos:related tender:framework-agreement ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:DynamicPurchaseSystemTechnique ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:early-termination-notice
+    a skos:Concept ;
+    skos:prefLabel "Early termination notice"@en,
+        "Vroegtijdige beëindiging"@nl ;
+    skos:definition "A notice that a tender procedure, or a part of it, stopped without an award."@en,
+        "Een aankondiging dat een aanbesteding, of een deel ervan, is gestopt zonder gunning."@nl ;
+    skos:broader tender:notice ;
+    skos:related tender:award ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "VBE"^^tender:notice-codes .
+
+tender:estimated-value
+    a skos:Concept ;
+    skos:prefLabel "Estimated value"@en,
+        "Geraamde waarde"@nl ;
+    skos:altLabel "raming"@nl ;
+    skos:definition "What the buyer expects the contract to cost, before there are any bids."@en,
+        "Wat de opdracht volgens de aanbestedende dienst gaat kosten, voordat er inschrijvingen zijn."@nl ;
+    skos:related tender:award-value,
+        tender:tender-procedure ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:hasEstimatedValue ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:framework-agreement
+    a skos:Concept ;
+    skos:prefLabel "Framework agreement"@en,
+        "Raamovereenkomst"@nl ;
+    skos:altLabel "framework contract"@en,
+        "raamcontract"@nl ;
+    skos:definition "A contract that sets the terms for orders that a buyer can place later, in a fixed period, without saying how many there will be."@en,
+        "Een overeenkomst met de voorwaarden voor opdrachten die een aanbestedende dienst later kan geven, binnen een vaste periode, zonder te zeggen hoeveel het er worden."@nl ;
+    skos:scopeNote "Unlike a dynamic purchasing system, it is closed to new suppliers once it is signed."@en,
+        "Anders dan een dynamisch aankoopsysteem is het na de ondertekening gesloten voor nieuwe leveranciers."@nl ;
+    skos:broader tender:contract ;
+    skos:related tender:framework-maximum ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:FrameworkAgreement ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:framework-maximum
+    a skos:Concept ;
+    skos:prefLabel "Framework maximum"@en,
+        "Maximumwaarde van een raamovereenkomst"@nl ;
+    skos:altLabel "framework ceiling"@en,
+        "maximumwaarde"@nl ;
+    skos:definition "The most that can be ordered under a framework agreement, by all suppliers in it together."@en,
+        "Het hoogste bedrag dat binnen een raamovereenkomst besteld kan worden, bij alle leveranciers samen."@nl ;
+    cmns-av:usageNote "Count a framework maximum once for each lot, not for each supplier, because the notices repeat it for every winner."@en,
+        "Use the award value, not the framework maximum, for what a supplier won, because a maximum may never be reached."@en ;
+    skos:related tender:award-value,
+        tender:framework-agreement ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:hasFrameworkAgreementMaximumValue ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:highest-bid
+    a skos:Concept ;
+    skos:prefLabel "Highest bid"@en,
+        "Hoogste inschrijving"@nl ;
+    skos:definition "The highest amount for which a company offered to deliver a lot."@en,
+        "Het hoogste bedrag waarvoor een bedrijf aanbood een perceel te leveren."@nl ;
+    skos:related tender:bid,
+        tender:lowest-bid ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:innovation-partnership
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Innovation partnership"@en,
+        "Innovatiepartnerschap"@nl ;
+    skos:definition "A procedure type in which the buyer has something developed that isn't on the market yet, and buys the result from the same company."@en,
+        "Een soort procedure waarin de aanbestedende dienst iets laat ontwikkelen dat nog niet op de markt is, en het resultaat koopt van hetzelfde bedrijf."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:exactMatch procedure-type:innovation ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Innovatiepartnerschap"^^tender:procedure-names .
+
+tender:lot
+    a skos:Concept ;
+    skos:prefLabel "Lot"@en,
+        "Perceel"@nl ;
+    skos:hiddenLabel "kavel"@en ;
+    skos:definition "A part of what is bought in a tender procedure, for which companies can bid separately."@en,
+        "Een deel van wat in een aanbesteding wordt ingekocht, waarop bedrijven apart kunnen inschrijven."@nl ;
+    skos:scopeNote "A tender procedure that isn't divided counts as one with a single lot."@en,
+        "Een aanbesteding die niet is verdeeld, telt als een aanbesteding met één perceel."@nl ;
+    skos:related tender:award,
+        tender:bid,
+        tender:tender-procedure ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:Lot ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:lowest-bid
+    a skos:Concept ;
+    skos:prefLabel "Lowest bid"@en,
+        "Laagste inschrijving"@nl ;
+    skos:definition "The lowest amount for which a company offered to deliver a lot."@en,
+        "Het laagste bedrag waarvoor een bedrijf aanbood een perceel te leveren."@nl ;
+    skos:related tender:bid,
+        tender:highest-bid ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:market-consultation-notice
+    a skos:Concept ;
+    skos:prefLabel "Market consultation notice"@en,
+        "Marktconsultatie"@nl ;
+    skos:definition "A notice in which a buyer asks companies for information or advice, before a tender procedure starts."@en,
+        "Een aankondiging waarin een aanbestedende dienst bedrijven om informatie of advies vraagt, voordat een aanbesteding begint."@nl ;
+    skos:scopeNote "No company can win anything in it."@en,
+        "Een bedrijf kan er niets mee winnen."@nl ;
+    skos:broader tender:notice ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:PreMarketConsultationNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "MAC"^^tender:notice-codes .
+
+tender:negotiated-procedure-without-prior-call
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Negotiated procedure without prior call for competition"@en,
+        "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging"@nl ;
+    skos:altLabel "negotiated procedure without prior publication"@en,
+        "onderhandeling zonder bekendmaking"@nl,
+        "onderhandelingsprocedure zonder voorafgaande aankondiging"@nl ;
+    skos:definition "A procedure type in which the buyer negotiates with one or more companies of its choice, without first announcing the contract."@en,
+        "Een soort procedure waarbij de aanbestedende dienst onderhandelt met een of meer bedrijven naar keuze, zonder de opdracht eerst aan te kondigen."@nl ;
+    skos:scopeNote "The law allows it only in special cases, such as extreme urgency, or when only one company can deliver."@en,
+        "De wet staat dit alleen toe in bijzondere gevallen, zoals bij dwingende spoed, of als maar één bedrijf kan leveren."@nl ;
+    cmns-av:usageNote "Show these apart in a question about competition, because the buyer didn't have to ask for more bids."@en ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:exactMatch procedure-type:neg-wo-call ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Onderhandeling zonder bekendmaking"^^tender:procedure-names,
+        "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging"^^tender:procedure-names .
+
+tender:notice
+    a skos:Concept ;
+    skos:prefLabel "Notice"@en,
+        "Aankondiging"@nl ;
+    skos:altLabel "publication"@en,
+        "publicatie"@nl ;
+    skos:definition "An official publication about a tender procedure, such as its start, a correction or its result."@en,
+        "Een officiële publicatie over een aanbesteding, zoals de start, een rectificatie of het resultaat."@nl ;
+    cmns-av:usageNote "Count notices for how much was published, not for how many tenders there were, because one tender procedure can have several."@en ;
+    skos:narrower tender:award-notice,
+        tender:contract-change-notice,
+        tender:contract-notice,
+        tender:correction-notice,
+        tender:early-termination-notice,
+        tender:market-consultation-notice,
+        tender:planning-notice ;
+    skos:related tender:tender-procedure ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:Notice ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:notice-codes
+    a rdfs:Datatype ;
+    rdfs:label "Notice codes"@en,
+        "Aankondigingscodes"@nl ;
+    skos:definition "The three letters that TenderNed gives to each kind of notice."@en ;
+    rdfs:isDefinedBy tender:tendering .
+
+tender:number-of-bids
+    a skos:Concept ;
+    skos:prefLabel "Number of bids"@en,
+        "Aantal inschrijvingen"@nl ;
+    skos:definition "How many bids a buyer received for a lot."@en,
+        "Hoeveel inschrijvingen een aanbestedende dienst voor een perceel heeft ontvangen."@nl ;
+    skos:scopeNote "TenderNed calls this field \"requests\", but it counts bids. Open procedures have it too, and nobody asks to take part in those."@en,
+        "TenderNed noemt dit veld \"requests\", maar het telt inschrijvingen. Openbare procedures hebben het ook, en daar vraagt niemand om deel te nemen."@nl ;
+    skos:related tender:bid,
+        tender:lot ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:hasReceivedTenders ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:number-of-winners
+    a skos:Concept ;
+    skos:prefLabel "Number of winners"@en,
+        "Aantal winnaars"@nl ;
+    skos:definition "How many suppliers won a lot."@en,
+        "Hoeveel leveranciers een perceel hebben gewonnen."@nl ;
+    skos:related tender:award,
+        tender:supplier ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    adms:status admsstatus:UnderDevelopment .
+
+tendero:Award
+    a owl:Class ;
+    rdfs:label "Award"@en,
+        "Gunning"@nl ;
+    skos:definition "The buyer's choice of one supplier for one lot."@en,
+        "De keuze van een aanbestedende dienst voor één leverancier voor één perceel."@nl ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass tendero:Bid ;
+        owl:onProperty tendero:acceptsBid ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ],
+        [
+            a owl:Restriction ;
+            owl:onClass tendero:Lot ;
+            owl:onProperty tendero:forLot ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+        ],
+        [
+            a owl:Restriction ;
+            owl:onClass tendero:Supplier ;
+            owl:onProperty tendero:awardedTo ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+        ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:award ;
+    rdfs:isDefinedBy tender:contracts .
+
+tendero:AwardNotice
+    a owl:Class ;
+    rdfs:label "Award notice"@en,
+        "Aankondiging van een gegunde opdracht"@nl ;
+    skos:definition "A notice that says who won a tender procedure, for each of its lots."@en,
+        "Een aankondiging waarin per perceel staat wie een aanbesteding heeft gewonnen."@nl ;
+    rdfs:subClassOf tendero:Notice ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:award-notice ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:Bid
+    a owl:Class ;
+    rdfs:label "Bid"@en,
+        "Inschrijving"@nl ;
+    skos:definition "The offer that a company makes in a tender procedure, to deliver what the buyer asks for."@en,
+        "Het aanbod dat een bedrijf in een aanbesteding doet om te leveren wat de aanbestedende dienst vraagt."@nl ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty tendero:bidForLot ;
+        owl:someValuesFrom tendero:Lot
+    ],
+        [
+            a owl:Restriction ;
+            owl:onProperty tendero:madeBy ;
+            owl:someValuesFrom tendero:Organization
+        ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:bid ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:Bidder
+    a owl:Class ;
+    rdfs:label "Bidder"@en,
+        "Inschrijver"@nl ;
+    skos:definition "An organization in the role of one that made a bid."@en,
+        "Een organisatie in de rol van degene die een inschrijving heeft gedaan."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:bidder ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            tendero:Organization
+            [
+                a owl:Restriction ;
+                owl:onProperty tendero:madeBid ;
+                owl:someValuesFrom tendero:Bid
+            ]
+        )
+    ] ;
+    rdfs:isDefinedBy tender:parties .
+
+tendero:Buyer
+    a owl:Class ;
+    rdfs:label "Buyer"@en,
+        "Aanbestedende dienst"@nl ;
+    skos:definition "An organization in the role of the one that buys in a tender procedure."@en,
+        "Een organisatie in de rol van degene die in een aanbesteding inkoopt."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:buyer ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            tendero:Organization
+            [
+                a owl:Restriction ;
+                owl:onProperty tendero:buysIn ;
+                owl:someValuesFrom tendero:TenderProcedure
+            ]
+        )
+    ] ;
+    rdfs:isDefinedBy tender:parties .
+
+tendero:Concession
+    a owl:Class ;
+    rdfs:label "Concession"@en,
+        "Concessieovereenkomst"@nl ;
+    skos:definition "A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that."@en,
+        "Een overeenkomst waarin de leverancier een werk of dienst mag exploiteren, aan het gebruik verdient en daarvan ook het risico draagt."@nl ;
+    rdfs:subClassOf tendero:Contract ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:concession ;
+    rdfs:isDefinedBy tender:contracts .
+
+tendero:Consortium
+    a owl:Class ;
+    rdfs:label "Consortium"@en,
+        "Combinatie"@nl ;
+    skos:definition "A group of organizations that makes one bid together."@en,
+        "Een groep organisaties die samen één inschrijving doet."@nl ;
+    rdfs:subClassOf tendero:Bidder,
+        [
+            a owl:Restriction ;
+            owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+            owl:onClass tendero:Organization ;
+            owl:onProperty tendero:hasMember
+        ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:consortium ;
+    rdfs:isDefinedBy tender:parties .
+
+tendero:Contract
+    a owl:Class ;
+    rdfs:label "Contract"@en,
+        "Overeenkomst"@nl ;
+    skos:definition "An agreement between a buyer and a supplier with binding promises on both sides."@en,
+        "Een afspraak tussen een aanbestedende dienst en een leverancier waarin beide zich ergens toe verplichten."@nl ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty tendero:resultOfAward ;
+        owl:someValuesFrom tendero:Award
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:contract ;
+    rdfs:isDefinedBy tender:contracts .
+
+tendero:ContractChangeNotice
+    a owl:Class ;
+    rdfs:label "Contract change notice"@en,
+        "Aankondiging van een wijziging"@nl ;
+    skos:definition "A notice that a contract was changed after it was signed."@en,
+        "Een aankondiging dat een overeenkomst na de ondertekening is gewijzigd."@nl ;
+    rdfs:subClassOf tendero:Notice ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:contract-change-notice ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:ContractNotice
+    a owl:Class ;
+    rdfs:label "Contract notice"@en,
+        "Aankondiging van een opdracht"@nl ;
+    skos:definition "A notice that starts a tender procedure and says how companies can bid or ask to take part."@en,
+        "Een aankondiging waarmee een aanbesteding begint en waarin staat hoe bedrijven kunnen inschrijven of zich kunnen aanmelden."@nl ;
+    rdfs:subClassOf tendero:Notice ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:contract-notice ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:CorrectionNotice
+    a owl:Class ;
+    rdfs:label "Correction notice"@en,
+        "Rectificatie"@nl ;
+    skos:definition "A notice that changes or adds to an earlier notice of the same tender procedure."@en,
+        "Een aankondiging die een eerdere aankondiging van dezelfde aanbesteding wijzigt of aanvult."@nl ;
+    rdfs:subClassOf tendero:Notice ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:correction-notice ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:EarlyTerminationNotice
+    a owl:Class ;
+    rdfs:label "Early termination notice"@en,
+        "Vroegtijdige beëindiging"@nl ;
+    skos:definition "A notice that a tender procedure, or a part of it, stopped without an award."@en,
+        "Een aankondiging dat een aanbesteding, of een deel ervan, is gestopt zonder gunning."@nl ;
+    rdfs:subClassOf tendero:Notice ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:early-termination-notice ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:FrameworkAgreement
+    a owl:Class ;
+    rdfs:label "Framework agreement"@en,
+        "Raamovereenkomst"@nl ;
+    skos:definition "A contract that sets the terms for orders that a buyer can place later, in a fixed period, without saying how many there will be."@en,
+        "Een overeenkomst met de voorwaarden voor opdrachten die een aanbestedende dienst later kan geven, binnen een vaste periode, zonder te zeggen hoeveel het er worden."@nl ;
+    rdfs:subClassOf tendero:Contract ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:framework-agreement ;
+    rdfs:isDefinedBy tender:contracts .
+
+tendero:Lot
+    a owl:Class ;
+    rdfs:label "Lot"@en,
+        "Perceel"@nl ;
+    skos:definition "A part of what is bought in a tender procedure, for which companies can bid separately."@en,
+        "Een deel van wat in een aanbesteding wordt ingekocht, waarop bedrijven apart kunnen inschrijven."@nl ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass tendero:TenderProcedure ;
+        owl:onProperty tendero:isLotOf ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:lot ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:MarketConsultationNotice
+    a owl:Class ;
+    rdfs:label "Market consultation notice"@en,
+        "Marktconsultatie"@nl ;
+    skos:definition "A notice in which a buyer asks companies for information or advice, before a tender procedure starts."@en,
+        "Een aankondiging waarin een aanbestedende dienst bedrijven om informatie of advies vraagt, voordat een aanbesteding begint."@nl ;
+    rdfs:subClassOf tendero:Notice ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:market-consultation-notice ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:Notice
+    a owl:Class ;
+    rdfs:label "Notice"@en,
+        "Aankondiging"@nl ;
+    skos:definition "An official publication about a tender procedure, such as its start, a correction or its result."@en,
+        "Een officiële publicatie over een aanbesteding, zoals de start, een rectificatie of het resultaat."@nl ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onClass tendero:TenderProcedure ;
+        owl:onProperty tendero:aboutProcedure ;
+        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
+    ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:notice ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:Organization
+    a owl:Class ;
+    rdfs:label "Organization"@en,
+        "Organisatie"@nl ;
+    skos:definition "A company, a public body or an association that can act as one party."@en,
+        "Een bedrijf, overheidsinstelling of vereniging die als één partij kan optreden."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:organization ;
+    rdfs:isDefinedBy tender:parties .
+
+tendero:PlanningNotice
+    a owl:Class ;
+    rdfs:label "Planning notice"@en,
+        "Vooraankondiging"@nl ;
+    skos:definition "A notice in which a buyer says what it plans to buy."@en,
+        "Een aankondiging waarin een aanbestedende dienst laat weten wat die van plan is in te kopen."@nl ;
+    rdfs:subClassOf tendero:Notice ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:planning-notice ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:ProcedureType
+    a owl:Class ;
+    rdfs:label "Procedure type"@en,
+        "Soort procedure"@nl ;
+    skos:definition "The rules that decide who can bid in a tender procedure and whether the buyer can negotiate."@en,
+        "De regels die bepalen wie op een aanbesteding kan inschrijven en of de aanbestedende dienst mag onderhandelen."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:procedure-type ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:hasValue tender:procedure-type ;
+        owl:onProperty skos:broaderTransitive
+    ] ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:ProductCode
+    a owl:Class ;
+    rdfs:label "Product code"@en,
+        "Productcode"@nl ;
+    skos:definition "A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought."@en,
+        "Een code uit de Gemeenschappelijke woordenlijst overheidsopdrachten (CPV) van de Europese Unie voor het soort leveringen, diensten of werken dat wordt ingekocht."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:product-code ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:PublicContract
+    a owl:Class ;
+    rdfs:label "Public contract"@en,
+        "Overheidsopdracht"@nl ;
+    skos:definition "A contract in which a buyer pays a supplier for works, goods or services."@en,
+        "Een overeenkomst waarin een aanbestedende dienst een leverancier betaalt voor werken, leveringen of diensten."@nl ;
+    rdfs:subClassOf tendero:Contract ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:public-contract ;
+    owl:disjointWith tendero:Concession ;
+    rdfs:isDefinedBy tender:contracts .
+
+tendero:Supplier
+    a owl:Class ;
+    rdfs:label "Supplier"@en,
+        "Leverancier"@nl ;
+    skos:definition "A bidder that won a lot."@en,
+        "Een inschrijver die een perceel heeft gewonnen."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:supplier ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            tendero:Organization
+            [
+                a owl:Restriction ;
+                owl:onProperty tendero:wonAward ;
+                owl:someValuesFrom tendero:Award
+            ]
+        )
+    ] ;
+    rdfs:isDefinedBy tender:parties .
+
+tendero:TenderProcedure
+    a owl:Class ;
+    rdfs:label "Tender procedure"@en,
+        "Aanbesteding"@nl ;
+    skos:definition "The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract."@en,
+        "De stappen waarmee een aanbestedende dienst bekendmaakt wat die nodig heeft, inschrijvingen ontvangt en kiest wie de opdracht krijgt."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:tender-procedure ;
+    rdfs:isDefinedBy tender:tendering .
+
+tendero:aboutProcedure
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "about procedure"@en,
+        "over aanbesteding"@nl ;
+    skos:definition "The tender procedure that the notice is about."@en,
+        "De aanbesteding waar de publicatie over gaat."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Notice ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:TenderProcedure .
+
+tendero:acceptsBid
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "accepts bid"@en,
+        "kiest inschrijving"@nl ;
+    skos:definition "The bid that the buyer chose."@en,
+        "De inschrijving die de aanbestedende dienst koos."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Award ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range tendero:Bid .
+
+tendero:awardedOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "awarded on"@en,
+        "gegund op"@nl ;
+    skos:definition "The day on which the buyer chose the supplier."@en,
+        "De dag waarop de aanbestedende dienst de leverancier koos."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Award ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range xsd:date .
+
+tendero:awardedTo
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "awarded to"@en,
+        "gegund aan"@nl ;
+    skos:definition "The organization that won the lot."@en,
+        "De organisatie die het perceel won."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf tendero:wonAward ;
+    rdfs:domain tendero:Award ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range tendero:Organization .
+
+tendero:bidForLot
+    a owl:ObjectProperty ;
+    rdfs:label "bid for lot"@en,
+        "inschrijving op perceel"@nl ;
+    skos:definition "A lot that the bid offers to deliver."@en,
+        "Een perceel dat de inschrijving aanbiedt te leveren."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Bid ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:Lot .
+
+tendero:bidsDueOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "bids due on"@en,
+        "inschrijven tot"@nl ;
+    skos:definition "The last day on which a company can send in its bid."@en,
+        "De laatste dag waarop een bedrijf kan inschrijven."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:TenderProcedure ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range xsd:date .
+
+tendero:buysIn
+    a owl:ObjectProperty ;
+    rdfs:label "buys in"@en,
+        "koopt in bij"@nl ;
+    skos:definition "A tender procedure in which the organization buys."@en,
+        "Een aanbesteding waarin de organisatie inkoopt."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Organization ;
+    rdfs:isDefinedBy tender:parties ;
+    rdfs:range tendero:TenderProcedure .
+
+tendero:concernsProduct
+    a owl:ObjectProperty ;
+    rdfs:label "concerns product"@en,
+        "betreft product"@nl ;
+    skos:definition "A product code that covers what is bought in the lot: its own, or one above it."@en,
+        "Een productcode waar onder valt wat in het perceel wordt ingekocht: de eigen code, of een die erboven staat."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:propertyChainAxiom ( tendero:concernsProduct tendero:hasBroaderCode ) ;
+    rdfs:domain tendero:Lot ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:ProductCode .
+
+tendero:forLot
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "for lot"@en,
+        "voor perceel"@nl ;
+    skos:definition "The lot that is awarded."@en,
+        "Het perceel dat wordt gegund."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Award ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range tendero:Lot .
+
+tendero:hasAwardValue
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "has award value"@en,
+        "heeft gegunde waarde"@nl ;
+    skos:definition "The amount for which the supplier won the lot, in the currency of the award."@en,
+        "Het bedrag waarvoor de leverancier het perceel won, in de valuta van de gunning."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Award ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range xsd:decimal .
+
+tendero:hasBroaderCode
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has broader code"@en,
+        "heeft bredere code"@nl ;
+    skos:definition "The product code one level up, which covers more."@en,
+        "De productcode een niveau hoger, die meer omvat."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:ProductCode ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:ProductCode .
+
+tendero:hasBuyer
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has buyer"@en,
+        "heeft aanbestedende dienst"@nl ;
+    skos:definition "The organization that buys in the tender procedure."@en,
+        "De organisatie die in de aanbesteding inkoopt."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf tendero:buysIn ;
+    rdfs:domain tendero:TenderProcedure ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:Organization .
+
+tendero:hasFrameworkMaximum
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "has framework maximum"@en,
+        "heeft maximum van raamovereenkomst"@nl ;
+    skos:definition "The most that can be ordered under the framework agreements for the lot, by all suppliers together."@en,
+        "Het meeste dat onder de raamovereenkomsten voor het perceel kan worden besteld, bij alle leveranciers samen."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Lot ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range xsd:decimal .
+
+tendero:hasLot
+    a owl:ObjectProperty ;
+    rdfs:label "has lot"@en,
+        "heeft perceel"@nl ;
+    skos:definition "A part of the tender procedure that companies can bid for separately."@en,
+        "Een deel van de aanbesteding waarop bedrijven apart kunnen inschrijven."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:TenderProcedure ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:Lot .
+
+tendero:hasMainProductCode
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has main product code"@en,
+        "heeft hoofdproductcode"@nl ;
+    skos:definition "The product code that fits the whole tender procedure best."@en,
+        "De productcode die het best past bij de hele aanbesteding."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:TenderProcedure ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:ProductCode .
+
+tendero:hasMember
+    a owl:ObjectProperty ;
+    rdfs:label "has member"@en,
+        "heeft lid"@nl ;
+    skos:definition "An organization in the consortium."@en,
+        "Een organisatie in de combinatie."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Consortium ;
+    rdfs:isDefinedBy tender:parties ;
+    rdfs:range tendero:Organization .
+
+tendero:hasProcedureType
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has procedure type"@en,
+        "heeft type procedure"@nl ;
+    skos:definition "The rules that the tender procedure follows."@en,
+        "De regels die de aanbesteding volgt."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:TenderProcedure ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:ProcedureType .
+
+tendero:hasProductCode
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has product code"@en,
+        "heeft productcode"@nl ;
+    skos:definition "The product code that the buyer gave the lot."@en,
+        "De productcode die de aanbestedende dienst aan het perceel gaf."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Lot ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:ProductCode ;
+    rdfs:subPropertyOf tendero:concernsProduct .
+
+tendero:isLotOf
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "is lot of"@en,
+        "is perceel van"@nl ;
+    skos:definition "The tender procedure that the lot is a part of."@en,
+        "De aanbesteding waarvan het perceel een deel is."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf tendero:hasLot ;
+    rdfs:domain tendero:Lot ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:TenderProcedure .
+
+tendero:madeBid
+    a owl:ObjectProperty ;
+    rdfs:label "made bid"@en,
+        "deed inschrijving"@nl ;
+    skos:definition "A bid that the organization made, alone or for a group."@en,
+        "Een inschrijving die de organisatie deed, alleen of namens een groep."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:propertyChainAxiom ( tendero:wonAward tendero:acceptsBid ) ;
+    rdfs:domain tendero:Organization ;
+    rdfs:isDefinedBy tender:parties ;
+    rdfs:range tendero:Bid .
+
+tendero:madeBy
+    a owl:ObjectProperty ;
+    rdfs:label "made by"@en,
+        "gedaan door"@nl ;
+    skos:definition "The organization that made the bid."@en,
+        "De organisatie die de inschrijving deed."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf tendero:madeBid ;
+    rdfs:domain tendero:Bid ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:Organization .
+
+tendero:numberOfBids
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "number of bids"@en,
+        "aantal inschrijvingen"@nl ;
+    skos:definition "How many bids the buyer received for the lot."@en,
+        "Hoeveel inschrijvingen de aanbestedende dienst voor het perceel kreeg."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Lot ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range xsd:nonNegativeInteger .
+
+tendero:publishedOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "published on"@en,
+        "gepubliceerd op"@nl ;
+    skos:definition "The day on which the notice was published."@en,
+        "De dag waarop de publicatie verscheen."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Notice ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range xsd:date .
+
+tendero:resultOfAward
+    a owl:ObjectProperty ;
+    rdfs:label "result of award"@en,
+        "volgt uit gunning"@nl ;
+    skos:definition "The award that the contract carries out."@en,
+        "De gunning die het contract uitvoert."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Contract ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range tendero:Award .
+
+tendero:signedOn
+    a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "signed on"@en,
+        "getekend op"@nl ;
+    skos:definition "The day on which the contract was signed."@en,
+        "De dag waarop het contract is getekend."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Contract ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range xsd:date .
+
+tendero:wonAward
+    a owl:ObjectProperty ;
+    rdfs:label "won award"@en,
+        "won gunning"@nl ;
+    skos:definition "An award by which the organization won a lot."@en,
+        "Een gunning waarmee de organisatie een perceel won."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Organization ;
+    rdfs:isDefinedBy tender:parties ;
+    rdfs:range tendero:Award .
+
+tender:open-house-procedure
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Open house procedure"@en,
+        "Open-houseprocedure"@nl ;
+    skos:definition "A procedure type in which every company that meets the conditions gets a contract, without a choice between them."@en,
+        "Een soort procedure waarin elk bedrijf dat aan de voorwaarden voldoet een overeenkomst krijgt, zonder dat er tussen hen wordt gekozen."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Open House"^^tender:procedure-names .
+
+tender:open-procedure
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Open procedure"@en,
+        "Openbare procedure"@nl ;
+    skos:definition "A procedure type in which any interested company can bid at once."@en,
+        "Een soort procedure waarbij elk geïnteresseerd bedrijf meteen kan inschrijven."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:exactMatch procedure-type:open ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Openbaar"^^tender:procedure-names .
+
+tender:organization
+    a skos:Concept ;
+    skos:prefLabel "Organization"@en,
+        "Organisatie"@nl ;
+    skos:altLabel "organisation"@en ;
+    skos:definition "A company, a public body or an association that can act as one party."@en,
+        "Een bedrijf, overheidsinstelling of vereniging die als één partij kan optreden."@nl ;
+    cmns-av:usageNote "Don't recognize an organization by its number in the source, because it has another number as a buyer than as a supplier."@en ;
+    skos:narrower tender:small-or-medium-enterprise ;
+    skos:topConceptOf tender:parties ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch org:Organization ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:other-multi-stage-procedure
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Other procedure in several stages"@en,
+        "Andere procedure in meerdere fasen"@nl ;
+    skos:definition "A procedure type with rules that the buyer sets itself, in which only companies that got through an earlier stage can send a bid."@en,
+        "Een soort procedure met regels die de aanbestedende dienst zelf bepaalt, waarin alleen bedrijven die een eerdere fase doorkwamen kunnen inschrijven."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch procedure-type:oth-mult ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Andere procedure in meerdere fasen"^^tender:procedure-names .
+
+tender:other-one-stage-procedure
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Other procedure in one stage"@en,
+        "Andere procedure in één fase"@nl ;
+    skos:definition "A procedure type with rules that the buyer sets itself, in which every company can send a bid at once."@en,
+        "Een soort procedure met regels die de aanbestedende dienst zelf bepaalt, waarin elk bedrijf meteen kan inschrijven."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch procedure-type:oth-single ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Andere procedure in één fase"^^tender:procedure-names .
+
+tender:placeholder-amount
+    a skos:Concept ;
+    skos:prefLabel "Placeholder amount"@en,
+        "Symbolisch bedrag"@nl ;
+    skos:altLabel "dummy amount"@en ;
+    skos:definition "An amount, such as 1 euro, that was only entered because the form asked for one."@en,
+        "Een bedrag, zoals 1 euro, dat alleen is ingevuld omdat het formulier erom vroeg."@nl ;
+    cmns-av:usageNote "Treat a placeholder amount as unknown, not as zero, because the real amount was only left out."@en ;
+    skos:related tender:award-value,
+        tender:estimated-value ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:planning-notice
+    a skos:Concept ;
+    skos:prefLabel "Planning notice"@en,
+        "Vooraankondiging"@nl ;
+    skos:altLabel "prior information notice"@en ;
+    skos:definition "A notice in which a buyer says what it plans to buy."@en,
+        "Een aankondiging waarin een aanbestedende dienst laat weten wat die van plan is in te kopen."@nl ;
+    skos:broader tender:notice ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:PlanningNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "VAK"^^tender:notice-codes .
+
+tender:private-procedure
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Private procedure"@en,
+        "Onderhandse procedure"@nl ;
+    skos:definition "A procedure type in which the buyer asks one or a few companies of its own choice for a bid, without a public call."@en,
+        "Een soort procedure waarin de aanbestedende dienst een of enkele zelfgekozen bedrijven om een inschrijving vraagt, zonder openbare oproep."@nl ;
+    skos:scopeNote "Most of these are never published, so counts of them say little."@en,
+        "De meeste worden nooit gepubliceerd, dus aantallen ervan zeggen weinig."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Onderhandse procedure"^^tender:procedure-names .
+
+tender:procedure-names
+    a rdfs:Datatype ;
+    rdfs:label "Procedure names"@en,
+        "Procedurenamen"@nl ;
+    skos:definition "The names that TenderNed's open data uses for a procedure type. Some changed over the years."@en ;
+    rdfs:isDefinedBy tender:tendering .
+
+tender:procedure-type
+    a skos:Concept ;
+    skos:prefLabel "Procedure type"@en,
+        "Soort procedure"@nl ;
+    skos:definition "The rules that decide who can bid in a tender procedure and whether the buyer can negotiate."@en,
+        "De regels die bepalen wie op een aanbesteding kan inschrijven en of de aanbestedende dienst mag onderhandelen."@nl ;
+    skos:narrower tender:competitive-dialogue,
+        tender:competitive-procedure-with-negotiation,
+        tender:competitive-tendering,
+        tender:innovation-partnership,
+        tender:negotiated-procedure-without-prior-call,
+        tender:open-house-procedure,
+        tender:open-procedure,
+        tender:other-multi-stage-procedure,
+        tender:other-one-stage-procedure,
+        tender:private-procedure,
+        tender:restricted-procedure ;
+    skos:related tender:tender-procedure ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:hasProcedureType ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:product-code
+    a skos:Concept ;
+    skos:prefLabel "Product code"@en,
+        "Productcode"@nl ;
+    skos:altLabel "CPV code"@en,
+        "CPV-code"@nl ;
+    skos:definition "A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought."@en,
+        "Een code uit de Gemeenschappelijke woordenlijst overheidsopdrachten (CPV) van de Europese Unie voor het soort leveringen, diensten of werken dat wordt ingekocht."@nl ;
+    cmns-av:usageNote "Include every code below a product code when a question is about a whole field, such as construction, because buyers use the most precise code they can."@en ;
+    skos:related tender:lot ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:public-contract
+    a skos:Concept ;
+    skos:prefLabel "Public contract"@en,
+        "Overheidsopdracht"@nl ;
+    skos:definition "A contract in which a buyer pays a supplier for works, goods or services."@en,
+        "Een overeenkomst waarin een aanbestedende dienst een leverancier betaalt voor werken, leveringen of diensten."@nl ;
+    skos:broader tender:contract ;
+    skos:inScheme tender:contracts ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:restricted-procedure
+    a skos:Concept,
+        tendero:ProcedureType ;
+    skos:prefLabel "Restricted procedure"@en,
+        "Niet-openbare procedure"@nl ;
+    skos:definition "A procedure type in which any company can ask to take part, but only the companies that the buyer selects can bid."@en,
+        "Een soort procedure waarbij elk bedrijf zich kan aanmelden, maar alleen de bedrijven die de aanbestedende dienst selecteert kunnen inschrijven."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    skos:exactMatch procedure-type:restricted ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Niet-openbaar"^^tender:procedure-names .
+
+tender:small-or-medium-enterprise
+    a skos:Concept ;
+    skos:prefLabel "Small or medium-sized enterprise"@en,
+        "Midden- en kleinbedrijf"@nl ;
+    skos:altLabel "SME"@en,
+        "mkb"@nl ;
+    skos:definition "A company with fewer than 250 people, and with a yearly turnover or balance sheet below the limits of the European Union."@en,
+        "Een bedrijf met minder dan 250 medewerkers en met een jaaromzet of balanstotaal onder de grenzen van de Europese Unie."@nl ;
+    skos:broader tender:organization ;
+    skos:inScheme tender:parties ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:subcontractor
+    a skos:Concept ;
+    skos:prefLabel "Subcontractor"@en,
+        "Onderaannemer"@nl ;
+    skos:definition "An organization that does a part of the work for the supplier, and has no contract with the buyer."@en,
+        "Een organisatie die een deel van het werk voor de leverancier doet en geen overeenkomst met de aanbestedende dienst heeft."@nl ;
+    skos:related tender:organization,
+        tender:supplier ;
+    skos:topConceptOf tender:parties ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch epo:Subcontractor ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:submission-deadline
+    a skos:Concept ;
+    skos:prefLabel "Submission deadline"@en,
+        "Sluitingsdatum"@nl ;
+    skos:altLabel "closing date"@en,
+        "uiterste inschrijfdatum"@nl ;
+    skos:definition "The last moment at which a company can send in its bid or its request to take part."@en,
+        "Het laatste moment waarop een bedrijf een inschrijving of een verzoek tot deelneming kan indienen."@nl ;
+    skos:related tender:bid,
+        tender:tender-procedure ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:hasReceiptTenderDeadline ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:supplier
+    a skos:Concept ;
+    skos:prefLabel "Supplier"@en,
+        "Leverancier"@nl ;
+    skos:altLabel "contractor"@en,
+        "winner"@en,
+        "opdrachtnemer"@nl ;
+    skos:definition "A bidder that won a lot."@en,
+        "Een inschrijver die een perceel heeft gewonnen."@nl ;
+    skos:scopeNote "The source only names the bidders that won."@en,
+        "De bron noemt alleen de inschrijvers die hebben gewonnen."@nl ;
+    skos:broader tender:bidder ;
+    skos:related tender:award,
+        tender:contract ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch epo:Winner ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:tender-procedure
+    a skos:Concept ;
+    skos:prefLabel "Tender procedure"@en,
+        "Aanbesteding"@nl ;
+    skos:altLabel "procurement procedure"@en,
+        "aanbestedingsprocedure"@nl ;
+    skos:hiddenLabel "tender"@en ;
+    skos:definition "The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract."@en,
+        "De stappen waarmee een aanbestedende dienst bekendmaakt wat die nodig heeft, inschrijvingen ontvangt en kiest wie de opdracht krijgt."@nl ;
+    cmns-av:usageNote "Count tender procedures, not notices, for how many tenders there were, because one procedure can have several notices."@en ;
+    skos:related tender:buyer,
+        tender:lot,
+        tender:notice,
+        tender:procedure-type ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:Procedure ;
+    adms:status admsstatus:UnderDevelopment .
+
+tender:time-to-bid
+    a skos:Concept ;
+    skos:prefLabel "Time to bid"@en,
+        "Inschrijftermijn"@nl ;
+    skos:definition "The time between the contract notice and the last day on which a company can send in its bid."@en,
+        "De tijd tussen de aankondiging van de opdracht en de laatste dag waarop een bedrijf kan inschrijven."@nl ;
+    skos:related tender:contract-notice,
+        tender:submission-deadline ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment .
+
+cmns-av:usageNote
+    a owl:AnnotationProperty ;
+    rdfs:label "usage note"@en ;
+    skos:definition "note that provides information about how a given resource is used or may be extended"@en ;
+    rdfs:subPropertyOf skos:note .
+
+_:b0
+    a owl:AllDisjointClasses ;
+    owl:members ( tendero:AwardNotice tendero:ContractNotice tendero:ContractChangeNotice tendero:CorrectionNotice tendero:EarlyTerminationNotice tendero:MarketConsultationNotice tendero:PlanningNotice ) .
+
+_:b1
+    a owl:AllDisjointClasses ;
+    owl:members ( tendero:TenderProcedure tendero:Lot tendero:Notice tendero:Bid tendero:ProcedureType tendero:ProductCode tendero:Award tendero:Contract tendero:Organization ) .

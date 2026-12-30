@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:Concession
+    a owl:Class ;
+    rdfs:label "Concession"@en,
+        "Concessieovereenkomst"@nl ;
+    skos:definition "A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that."@en,
+        "Een overeenkomst waarin de leverancier een werk of dienst mag exploiteren, aan het gebruik verdient en daarvan ook het risico draagt."@nl ;
+    rdfs:subClassOf tendero:Contract ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:concession ;
+    rdfs:isDefinedBy tender:contracts .

@@ -1,0 +1,128 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+ "page": "o/Contract.html",
+ "name": "Contract",
+ "kind": "class",
+ "id": "Contract",
+ "path": "vocab/contracts/_ontology/Contract.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Contract",
+  "nl": "Overeenkomst"
+ },
+ "definitions": {
+  "en": "An agreement between a buyer and a supplier with binding promises on both sides.",
+  "nl": "Een afspraak tussen een aanbestedende dienst en een leverancier waarin beide zich ergens toe verplichten."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+ ],
+ "superclasses": [],
+ "subclasses": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Concession",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/FrameworkAgreement",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PublicContract"
+ ],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+ ],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/resultOfAward"
+   },
+   ": at least one ",
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/resultOfAward",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/signedOn",
+   "range": [
+    [
+     {
+      "key": "http://www.w3.org/2001/XMLSchema#date"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Contract is a top class: it is not a kind of another class."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Contract result of award: at least one Award."
+  },
+  {
+   "aspect": "not",
+   "text": "A Contract is never also an Award, Bid, Lot, Notice, Organization, Procedure type and 2 more."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 3 narrower classes: Concession, Framework agreement and Public contract."
+  }
+ ]
+}

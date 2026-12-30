@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:number-of-winners",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Number of winners",
+     "@language": "en"
+    },
+    {
+     "@value": "Aantal winnaars",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "How many suppliers won a lot.",
+     "@language": "en"
+    },
+    {
+     "@value": "Hoeveel leveranciers een perceel hebben gewonnen.",
+     "@language": "nl"
+    }
+   ],
+   "skos:related": [
+    {
+     "@id": "tender:award"
+    },
+    {
+     "@id": "tender:supplier"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "tender:contracts"
+   },
+   "skos:inScheme": {
+    "@id": "tender:contracts"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

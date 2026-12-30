@@ -1,0 +1,28 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:Bid
+    a owl:Class ;
+    rdfs:label "Bid"@en,
+        "Inschrijving"@nl ;
+    skos:definition "The offer that a company makes in a tender procedure, to deliver what the buyer asks for."@en,
+        "Het aanbod dat een bedrijf in een aanbesteding doet om te leveren wat de aanbestedende dienst vraagt."@nl ;
+    rdfs:subClassOf [
+        a owl:Restriction ;
+        owl:onProperty tendero:bidForLot ;
+        owl:someValuesFrom tendero:Lot
+    ],
+        [
+            a owl:Restriction ;
+            owl:onProperty tendero:madeBy ;
+            owl:someValuesFrom tendero:Organization
+        ] ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:bid ;
+    rdfs:isDefinedBy tender:tendering .

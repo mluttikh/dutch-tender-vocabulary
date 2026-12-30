@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:hasBuyer
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "has buyer"@en,
+        "heeft aanbestedende dienst"@nl ;
+    skos:definition "The organization that buys in the tender procedure."@en,
+        "De organisatie die in de aanbesteding inkoopt."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf tendero:buysIn ;
+    rdfs:domain tendero:TenderProcedure ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:Organization .

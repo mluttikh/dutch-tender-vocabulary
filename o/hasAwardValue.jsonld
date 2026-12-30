@@ -1,0 +1,53 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:hasAwardValue",
+   "@type": [
+    "owl:DatatypeProperty",
+    "owl:FunctionalProperty"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "has award value",
+     "@language": "en"
+    },
+    {
+     "@value": "heeft gegunde waarde",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The amount for which the supplier won the lot, in the currency of the award.",
+     "@language": "en"
+    },
+    {
+     "@value": "Het bedrag waarvoor de leverancier het perceel won, in de valuta van de gunning.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:Award"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:contracts"
+   },
+   "rdfs:range": {
+    "@id": "xsd:decimal"
+   }
+  }
+ ]
+}

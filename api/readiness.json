@@ -1,0 +1,499 @@
+{
+ "checks": [
+  {
+   "key": "definition",
+   "text": "Has a definition",
+   "gap": "no definition"
+  },
+  {
+   "key": "names",
+   "text": "Its name spells words out (no abbreviations)",
+   "gap": "abbreviation in the name"
+  },
+  {
+   "key": "synonyms",
+   "text": "Its other names belong to it alone",
+   "gap": "other name used elsewhere"
+  },
+  {
+   "key": "datatype",
+   "text": "A value says what type it is (a datatype)",
+   "gap": "no datatype"
+  },
+  {
+   "key": "owner",
+   "text": "Has an owner (its module's steward)",
+   "gap": "no owner"
+  },
+  {
+   "key": "approved",
+   "text": "Is approved",
+   "gap": "not approved"
+  },
+  {
+   "key": "ai-checked",
+   "text": "AI-drafted text has been checked by a person",
+   "gap": "AI text not checked"
+  },
+  {
+   "key": "disambiguated",
+   "text": "Says when to use it rather than a term with the same or a similar name",
+   "gap": "not set apart"
+  },
+  {
+   "key": "clean-text",
+   "text": "Its texts are written about the business (no placeholders, capitals or text to an AI)",
+   "gap": "text to fix"
+  },
+  {
+   "key": "guidance",
+   "text": "The module has guidance, within its budget",
+   "gap": "no guidance",
+   "module": true
+  }
+ ],
+ "project": [
+  {
+   "key": "prefixes",
+   "text": "One prefix for each namespace",
+   "ok": true,
+   "items": [],
+   "count": 0
+  }
+ ],
+ "minimum": null,
+ "score": 0.855,
+ "passed": 602,
+ "applicable": 704,
+ "ready": 0,
+ "total": 99,
+ "modules": {
+  "tendering": {
+   "score": 0.857,
+   "passed": 355,
+   "applicable": 414,
+   "ready": 0,
+   "total": 58,
+   "complete": false,
+   "gaps": {
+    "definition": 0,
+    "names": 0,
+    "synonyms": 0,
+    "datatype": 0,
+    "owner": 0,
+    "approved": 58,
+    "ai-checked": 0,
+    "disambiguated": 0,
+    "clean-text": 0,
+    "guidance": 1
+   },
+   "items": {
+    "definition": [],
+    "names": [],
+    "synonyms": [],
+    "datatype": [],
+    "owner": [],
+    "approved": [
+     "Award criterion (tender:award-criterion)",
+     "Award notice (tender:award-notice)",
+     "Bid (tender:bid)",
+     "Competitive dialogue (tender:competitive-dialogue)",
+     "Competitive procedure with negotiation (tender:competitive-procedure-with-negotiation)"
+    ],
+    "ai-checked": [],
+    "disambiguated": [],
+    "clean-text": [],
+    "guidance": [
+     "no guidance yet"
+    ]
+   }
+  },
+  "contracts": {
+   "score": 0.855,
+   "passed": 153,
+   "applicable": 179,
+   "ready": 0,
+   "total": 25,
+   "complete": false,
+   "gaps": {
+    "definition": 0,
+    "names": 0,
+    "synonyms": 0,
+    "datatype": 0,
+    "owner": 0,
+    "approved": 25,
+    "ai-checked": 0,
+    "disambiguated": 0,
+    "clean-text": 0,
+    "guidance": 1
+   },
+   "items": {
+    "definition": [],
+    "names": [],
+    "synonyms": [],
+    "datatype": [],
+    "owner": [],
+    "approved": [
+     "Award (tender:award)",
+     "Award date (tender:award-date)",
+     "Award value (tender:award-value)",
+     "Concession (tender:concession)",
+     "Contract (tender:contract)"
+    ],
+    "ai-checked": [],
+    "disambiguated": [],
+    "clean-text": [],
+    "guidance": [
+     "no guidance yet"
+    ]
+   }
+  },
+  "parties": {
+   "score": 0.847,
+   "passed": 94,
+   "applicable": 111,
+   "ready": 0,
+   "total": 16,
+   "complete": false,
+   "gaps": {
+    "definition": 0,
+    "names": 0,
+    "synonyms": 0,
+    "datatype": 0,
+    "owner": 0,
+    "approved": 16,
+    "ai-checked": 0,
+    "disambiguated": 0,
+    "clean-text": 0,
+    "guidance": 1
+   },
+   "items": {
+    "definition": [],
+    "names": [],
+    "synonyms": [],
+    "datatype": [],
+    "owner": [],
+    "approved": [
+     "Bidder (tender:bidder)",
+     "Buyer (tender:buyer)",
+     "Consortium (tender:consortium)",
+     "Organization (tender:organization)",
+     "Small or medium-sized enterprise (tender:small-or-medium-enterprise)"
+    ],
+    "ai-checked": [],
+    "disambiguated": [],
+    "clean-text": [],
+    "guidance": [
+     "no guidance yet"
+    ]
+   }
+  }
+ },
+ "met": null,
+ "entities": {
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-criterion": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-date": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-notice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bid": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-tendering": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/concession": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/consortium": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-change-notice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/correction-notice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/early-termination-notice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/estimated-value": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-maximum": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/highest-bid": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lowest-bid": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/market-consultation-notice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-bids": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-winners": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/AwardNotice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bidder": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Buyer": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Concession": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Consortium": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractChangeNotice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractNotice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/CorrectionNotice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/EarlyTerminationNotice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/FrameworkAgreement": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/MarketConsultationNotice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PlanningNotice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PublicContract": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Supplier": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/aboutProcedure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/acceptsBid": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedOn": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedTo": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/bidForLot": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/bidsDueOn": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/buysIn": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/concernsProduct": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/forLot": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasAwardValue": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBroaderCode": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasFrameworkMaximum": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasLot": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMainProductCode": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMember": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProcedureType": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProductCode": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/isLotOf": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBid": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBy": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/numberOfBids": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/publishedOn": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/resultOfAward": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/signedOn": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-procedure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-multi-stage-procedure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-one-stage-procedure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/placeholder-amount": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/planning-notice": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/private-procedure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/product-code": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/restricted-procedure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/small-or-medium-enterprise": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/subcontractor": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/submission-deadline": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure": [
+   "approved"
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-bid": [
+   "approved"
+  ]
+ },
+ "branches": {
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice": 7,
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type": 11,
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract": 3,
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder": 2,
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization": 1
+ }
+}

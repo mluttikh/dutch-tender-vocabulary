@@ -1,0 +1,53 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:numberOfBids",
+   "@type": [
+    "owl:DatatypeProperty",
+    "owl:FunctionalProperty"
+   ],
+   "rdfs:label": [
+    {
+     "@value": "number of bids",
+     "@language": "en"
+    },
+    {
+     "@value": "aantal inschrijvingen",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "How many bids the buyer received for the lot.",
+     "@language": "en"
+    },
+    {
+     "@value": "Hoeveel inschrijvingen de aanbestedende dienst voor het perceel kreeg.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:Lot"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   },
+   "rdfs:range": {
+    "@id": "xsd:nonNegativeInteger"
+   }
+  }
+ ]
+}

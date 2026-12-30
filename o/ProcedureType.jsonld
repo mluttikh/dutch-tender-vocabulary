@@ -1,0 +1,60 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:ProcedureType",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Procedure type",
+     "@language": "en"
+    },
+    {
+     "@value": "Soort procedure",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The rules that decide who can bid in a tender procedure and whether the buyer can negotiate.",
+     "@language": "en"
+    },
+    {
+     "@value": "De regels die bepalen wie op een aanbesteding kan inschrijven en of de aanbestedende dienst mag onderhandelen.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:procedure-type"
+   },
+   "owl:equivalentClass": {
+    "@id": "_:b0"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Restriction",
+   "owl:hasValue": {
+    "@id": "tender:procedure-type"
+   },
+   "owl:onProperty": {
+    "@id": "skos:broaderTransitive"
+   }
+  }
+ ]
+}

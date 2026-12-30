@@ -1,0 +1,84 @@
+{
+ "title": "Dutch Tender Vocabulary",
+ "description": "What the words in the open data about Dutch public tenders mean: tender procedures, lots, bids, awards and the amounts in them.",
+ "version": "0.1.0",
+ "license": {
+  "title": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "sources": [
+  {
+   "title": "TenderNed",
+   "url": "https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen"
+  },
+  {
+   "title": "names from the eProcurement Ontology (ePO) 5.2.0, © European Union, EUPL 1.2",
+   "url": "https://github.com/OP-TED/ePO"
+  },
+  {
+   "title": "names of procedure types from the EU Vocabularies, © European Union",
+   "url": "http://publications.europa.eu/resource/authority/procurement-procedure-type"
+  }
+ ],
+ "site": "https://mluttikh.github.io/dutch-tender-vocabulary/",
+ "modules": [
+  {
+   "id": "tendering",
+   "title": "Tendering",
+   "page": "m/tendering.html",
+   "json": "api/m/tendering.json",
+   "terms": 31,
+   "classes": 13,
+   "properties": 14,
+   "individuals": 0,
+   "groups": 0
+  },
+  {
+   "id": "contracts",
+   "title": "Awards and contracts",
+   "page": "m/contracts.html",
+   "json": "api/m/contracts.json",
+   "terms": 12,
+   "classes": 5,
+   "properties": 8,
+   "individuals": 0,
+   "groups": 0
+  },
+  {
+   "id": "parties",
+   "title": "Parties",
+   "page": "m/parties.html",
+   "json": "api/m/parties.json",
+   "terms": 7,
+   "classes": 5,
+   "properties": 4,
+   "individuals": 0,
+   "groups": 0
+  }
+ ],
+ "groups": "api/groups.json",
+ "downloads": [
+  "downloads/tender.ttl",
+  "downloads/tender.jsonld",
+  "downloads/tender-shapes.ttl",
+  "downloads/tender.csv"
+ ],
+ "llms": "llms.txt",
+ "digest": "api/digest.json",
+ "readiness": "api/readiness.json",
+ "packs": [
+  "packs/tendering.json",
+  "packs/contracts.json",
+  "packs/parties.json"
+ ],
+ "picker": {
+  "script": "assets/picker.js",
+  "page": "picker.html",
+  "modules": {
+   "tendering": "api/picker/tendering.json",
+   "contracts": "api/picker/contracts.json",
+   "parties": "api/picker/parties.json"
+  }
+ },
+ "data": "api/data.json"
+}

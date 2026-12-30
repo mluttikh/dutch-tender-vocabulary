@@ -1,0 +1,645 @@
+{
+ "sources": [
+  {
+   "name": "dutch-tender-mart",
+   "title": "Dutch tender mart",
+   "version": "0.1.0",
+   "publish": "full",
+   "page": "data/dutch-tender-mart.html",
+   "site": "https://mluttikh.github.io/dutch-tender-mart/",
+   "tables": 12,
+   "columns": 86
+  }
+ ],
+ "entities": {
+  "http://purl.org/dc/terms/identifier": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_organization",
+    "column": "organization_id",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/organization.html#organization_id"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_product_code",
+    "column": "cpv_code",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/product-code.html#cpv_code"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "tender_number",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#tender_number"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_number",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_number"
+   }
+  ],
+  "http://purl.org/dc/terms/title": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_lot",
+    "column": "lot_title",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot.html#lot_title"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_organization",
+    "column": "organization_name",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/organization.html#organization_name"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_product_code",
+    "column": "product_name",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/product-code.html#product_name"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "tender_title",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#tender_title"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-notice": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_kind",
+    "how": "code",
+    "code": "AGO",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "column": "lot_value",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#lot_value"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Concurrentiegerichte dialoog",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Mededingingsprocedure met onderhandeling",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-tendering": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Concurrentiegerichte aanbesteding",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/concession": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "contract_kind",
+    "how": "code",
+    "code": "Concessieovereenkomst",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#contract_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-change-notice": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_kind",
+    "how": "code",
+    "code": "AAW",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_kind",
+    "how": "code",
+    "code": "AAO",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/correction-notice": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_kind",
+    "how": "code",
+    "code": "REC",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "contract_kind",
+    "how": "code",
+    "code": "Instellen van dynamisch aankoopsysteem",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#contract_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/early-termination-notice": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_kind",
+    "how": "code",
+    "code": "VBE",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "contract_kind",
+    "how": "code",
+    "code": "Raamovereenkomst",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#contract_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/highest-bid": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "column": "highest_bid",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#highest_bid"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Innovatiepartnerschap",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lowest-bid": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "column": "lowest_bid",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#lowest_bid"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/market-consultation-notice": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_kind",
+    "how": "code",
+    "code": "MAC",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Onderhandeling zonder bekendmaking",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_kind",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_kind",
+    "how": "codes",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-winners": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "column": "number_of_winners",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#number_of_winners"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_lot",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot.html"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_organization",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/organization.html"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_product_code",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/product-code.html"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_tender_progress",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender-progress.html"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/aboutProcedure": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "tender_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#tender_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedOn": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "column": "awarded_on_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#awarded_on_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedTo": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "column": "supplier_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#supplier_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/bidsDueOn": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_tender_progress",
+    "column": "bids_due_on_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender-progress.html#bids_due_on_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/forLot": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "column": "lot_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#lot_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasAwardValue": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "column": "award_value",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#award_value"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBroaderCode": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_product_code",
+    "column": "parent_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/product-code.html#parent_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "column": "buyer_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#buyer_key"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "column": "buyer_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#buyer_key"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "buyer_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#buyer_key"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_tender_progress",
+    "column": "buyer_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender-progress.html#buyer_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasFrameworkMaximum": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "column": "framework_maximum",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#framework_maximum"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMainProductCode": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "product_key",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#product_key"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_tender_progress",
+    "column": "product_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender-progress.html#product_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProcedureType": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProductCode": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "column": "product_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#product_key"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "column": "product_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#product_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/isLotOf": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_lot",
+    "column": "tender_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot.html#tender_key"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "column": "tender_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#tender_key"
+   },
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "column": "tender_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#tender_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/numberOfBids": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_lot_result",
+    "column": "number_of_bids",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html#number_of_bids"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/publishedOn": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "published_on_key",
+    "how": "is",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#published_on_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/signedOn": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "column": "signed_on_key",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#signed_on_key"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-house-procedure": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Open House",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/open-procedure": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Openbaar",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-multi-stage-procedure": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Andere procedure in meerdere fasen",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-one-stage-procedure": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Andere procedure in één fase",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/placeholder-amount": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_award",
+    "column": "has_placeholder",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/award.html#has_placeholder"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/planning-notice": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_notice",
+    "column": "notice_kind",
+    "how": "code",
+    "code": "VAK",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/notice.html#notice_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/private-procedure": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Onderhandse procedure",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "codes",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "contract_kind",
+    "how": "code",
+    "code": "Overheidsopdracht",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#contract_kind"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/restricted-procedure": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_tender",
+    "column": "procedure_type",
+    "how": "code",
+    "code": "Niet-openbaar",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender.html#procedure_type"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/small-or-medium-enterprise": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.dim_organization",
+    "column": "is_sme",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/organization.html#is_sme"
+   }
+  ],
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/time-to-bid": [
+   {
+    "source": "dutch-tender-mart",
+    "table": "mart.fct_tender_progress",
+    "column": "days_to_bid",
+    "how": "about",
+    "page": "https://mluttikh.github.io/dutch-tender-mart/tables/tender-progress.html#days_to_bid"
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:madeBid",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": [
+    {
+     "@value": "made bid",
+     "@language": "en"
+    },
+    {
+     "@value": "deed inschrijving",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A bid that the organization made, alone or for a group.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een inschrijving die de organisatie deed, alleen of namens een groep.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "owl:propertyChainAxiom": {
+    "@id": "_:b0"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:Organization"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:parties"
+   },
+   "rdfs:range": {
+    "@id": "tendero:Bid"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "rdf:first": {
+    "@id": "tendero:wonAward"
+   },
+   "rdf:rest": {
+    "@id": "_:b1"
+   }
+  },
+  {
+   "@id": "_:b1",
+   "rdf:first": {
+    "@id": "tendero:acceptsBid"
+   },
+   "rdf:rest": {
+    "@id": "rdf:nil"
+   }
+  }
+ ]
+}

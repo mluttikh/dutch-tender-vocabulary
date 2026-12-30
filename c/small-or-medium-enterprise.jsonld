@@ -1,0 +1,53 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:small-or-medium-enterprise",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Small or medium-sized enterprise",
+     "@language": "en"
+    },
+    {
+     "@value": "Midden- en kleinbedrijf",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": [
+    {
+     "@value": "SME",
+     "@language": "en"
+    },
+    {
+     "@value": "mkb",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A company with fewer than 250 people, and with a yearly turnover or balance sheet below the limits of the European Union.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een bedrijf met minder dan 250 medewerkers en met een jaaromzet of balanstotaal onder de grenzen van de Europese Unie.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:organization"
+   },
+   "skos:inScheme": {
+    "@id": "tender:parties"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

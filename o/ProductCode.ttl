@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:ProductCode
+    a owl:Class ;
+    rdfs:label "Product code"@en,
+        "Productcode"@nl ;
+    skos:definition "A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought."@en,
+        "Een code uit de Gemeenschappelijke woordenlijst overheidsopdrachten (CPV) van de Europese Unie voor het soort leveringen, diensten of werken dat wordt ingekocht."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    dcterms:subject tender:product-code ;
+    rdfs:isDefinedBy tender:tendering .

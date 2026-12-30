@@ -1,0 +1,85 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/placeholder-amount",
+ "page": "c/placeholder-amount.html",
+ "name": "Placeholder amount",
+ "kind": "term",
+ "id": "placeholder-amount",
+ "path": "vocab/contracts/placeholder-amount.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Placeholder amount",
+  "nl": "Symbolisch bedrag"
+ },
+ "definitions": {
+  "en": "An amount, such as 1 euro, that was only entered because the form asked for one.",
+  "nl": "Een bedrag, zoals 1 euro, dat alleen is ingevuld omdat het formulier erom vroeg."
+ },
+ "synonyms": {
+  "en": [
+   "dummy amount"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Treat a placeholder amount as unknown, not as zero, because the real amount was only left out."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/estimated-value"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value",
+   "name": "Award value",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Placeholder amount is a top term of Awards and contracts."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award value and Estimated value."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure",
+ "page": "o/TenderProcedure.html",
+ "name": "Tender procedure",
+ "kind": "class",
+ "id": "TenderProcedure",
+ "path": "vocab/tendering/_ontology/TenderProcedure.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Tender procedure",
+  "nl": "Aanbesteding"
+ },
+ "definitions": {
+  "en": "The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract.",
+  "nl": "De stappen waarmee een aanbestedende dienst bekendmaakt wat die nodig heeft, inschrijvingen ontvangt en kiest wie de opdracht krijgt."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure"
+ ],
+ "superclasses": [],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode"
+ ],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/bidsDueOn",
+   "range": [
+    [
+     {
+      "key": "http://www.w3.org/2001/XMLSchema#date"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasLot",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMainProductCode",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProcedureType",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Buyer",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice"
+   ]
+  },
+  {
+   "how": "The value of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/aboutProcedure",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/buysIn",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/isLotOf"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Tender procedure is a top class: it is not a kind of another class."
+  },
+  {
+   "aspect": "not",
+   "text": "A Tender procedure is never also an Award, Bid, Contract, Lot, Notice, Organization and 2 more."
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+ "page": "o/Lot.html",
+ "name": "Lot",
+ "kind": "class",
+ "id": "Lot",
+ "path": "vocab/tendering/_ontology/Lot.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Lot",
+  "nl": "Perceel"
+ },
+ "definitions": {
+  "en": "A part of what is bought in a tender procedure, for which companies can bid separately.",
+  "nl": "Een deel van wat in een aanbesteding wordt ingekocht, waarop bedrijven apart kunnen inschrijven."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot"
+ ],
+ "superclasses": [],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+ ],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/isLotOf"
+   },
+   ": exactly 1 ",
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/concernsProduct",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasFrameworkMaximum",
+   "range": [
+    [
+     {
+      "key": "http://www.w3.org/2001/XMLSchema#decimal"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProductCode",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/isLotOf",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/numberOfBids",
+   "range": [
+    [
+     {
+      "key": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+   ]
+  },
+  {
+   "how": "The value of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/bidForLot",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/forLot",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasLot"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Lot is a top class: it is not a kind of another class."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Lot is lot of: exactly 1 Tender procedure."
+  },
+  {
+   "aspect": "not",
+   "text": "A Lot is never also an Award, Bid, Contract, Notice, Organization, Procedure type and 2 more."
+  }
+ ]
+}

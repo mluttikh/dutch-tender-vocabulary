@@ -1,0 +1,103 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date",
+ "page": "c/contract-date.html",
+ "name": "Contract date",
+ "kind": "term",
+ "id": "contract-date",
+ "path": "vocab/contracts/contract-date.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Contract date",
+  "nl": "Datum van ondertekening"
+ },
+ "definitions": {
+  "en": "The day on which a contract was signed.",
+  "nl": "De dag waarop een overeenkomst is ondertekend."
+ },
+ "synonyms": {
+  "en": [
+   "date of signature"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Use the contract date, not the award date, for when the work was agreed, because an award can still be challenged before the contract is signed."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-date",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#hasContractConclusionDate",
+   "name": "has Contract Conclusion Date",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-date",
+   "name": "Award date",
+   "from": [
+    "a usage rule of Contract date",
+    "a usage rule of Award date"
+   ]
+  }
+ ],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-date",
+   "name": "Award date",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Contract date is a top term of Awards and contracts."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award date and Contract."
+  }
+ ]
+}

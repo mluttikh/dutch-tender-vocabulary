@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "procedure-type": "http://publications.europa.eu/resource/authority/procurement-procedure-type/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:open-procedure",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Open procedure",
+     "@language": "en"
+    },
+    {
+     "@value": "Openbare procedure",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type in which any interested company can bid at once.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure waarbij elk geïnteresseerd bedrijf meteen kan inschrijven.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:exactMatch": {
+    "@id": "procedure-type:open"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Openbaar",
+    "@type": "tender:procedure-names"
+   }
+  }
+ ]
+}

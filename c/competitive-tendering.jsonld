@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "procedure-type": "http://publications.europa.eu/resource/authority/procurement-procedure-type/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:competitive-tendering",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Competitive tendering for public transport",
+     "@language": "en"
+    },
+    {
+     "@value": "Concurrentiegerichte aanbesteding",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type for running public transport, under the European rules for passenger transport by rail and road.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure voor het uitvoeren van openbaar vervoer, volgens de Europese regels voor personenvervoer per spoor en over de weg.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:closeMatch": {
+    "@id": "procedure-type:comp-tend"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Concurrentiegerichte aanbesteding",
+    "@type": "tender:procedure-names"
+   }
+  }
+ ]
+}

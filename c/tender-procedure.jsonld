@@ -1,0 +1,80 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:tender-procedure",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Tender procedure",
+     "@language": "en"
+    },
+    {
+     "@value": "Aanbesteding",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": [
+    {
+     "@value": "procurement procedure",
+     "@language": "en"
+    },
+    {
+     "@value": "aanbestedingsprocedure",
+     "@language": "nl"
+    }
+   ],
+   "skos:hiddenLabel": {
+    "@value": "tender",
+    "@language": "en"
+   },
+   "skos:definition": [
+    {
+     "@value": "The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract.",
+     "@language": "en"
+    },
+    {
+     "@value": "De stappen waarmee een aanbestedende dienst bekendmaakt wat die nodig heeft, inschrijvingen ontvangt en kiest wie de opdracht krijgt.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": {
+    "@value": "Count tender procedures, not notices, for how many tenders there were, because one procedure can have several notices.",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "tender:buyer"
+    },
+    {
+     "@id": "tender:lot"
+    },
+    {
+     "@id": "tender:notice"
+    },
+    {
+     "@id": "tender:procedure-type"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "tender:tendering"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:closeMatch": {
+    "@id": "epo:Procedure"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:AwardNotice",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Award notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Aankondiging van een gegunde opdracht",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A notice that says who won a tender procedure, for each of its lots.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een aankondiging waarin per perceel staat wie een aanbesteding heeft gewonnen.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": {
+    "@id": "tendero:Notice"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:award-notice"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   }
+  }
+ ]
+}

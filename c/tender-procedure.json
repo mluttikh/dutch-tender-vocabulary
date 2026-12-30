@@ -1,0 +1,125 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure",
+ "page": "c/tender-procedure.html",
+ "name": "Tender procedure",
+ "kind": "term",
+ "id": "tender-procedure",
+ "path": "vocab/tendering/tender-procedure.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Tender procedure",
+  "nl": "Aanbesteding"
+ },
+ "definitions": {
+  "en": "The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract.",
+  "nl": "De stappen waarmee een aanbestedende dienst bekendmaakt wat die nodig heeft, inschrijvingen ontvangt en kiest wie de opdracht krijgt."
+ },
+ "synonyms": {
+  "en": [
+   "procurement procedure"
+  ],
+  "nl": [
+   "aanbestedingsprocedure"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Count tender procedures, not notices, for how many tenders there were, because one procedure can have several notices."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/estimated-value",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/submission-deadline"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#Procedure",
+   "name": "Procedure",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice",
+   "name": "Notice",
+   "from": [
+    "a usage rule of Tender procedure"
+   ]
+  }
+ ],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer",
+   "name": "Buyer",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot",
+   "name": "Lot",
+   "field": "scope"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice",
+   "name": "Notice",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Tender procedure is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Buyer, Estimated value, Lot, Notice, Procedure type and Submission deadline."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Tender procedure."
+  }
+ ]
+}

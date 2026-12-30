@@ -1,0 +1,64 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:contract-date",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Contract date",
+     "@language": "en"
+    },
+    {
+     "@value": "Datum van ondertekening",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": {
+    "@value": "date of signature",
+    "@language": "en"
+   },
+   "skos:definition": [
+    {
+     "@value": "The day on which a contract was signed.",
+     "@language": "en"
+    },
+    {
+     "@value": "De dag waarop een overeenkomst is ondertekend.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": {
+    "@value": "Use the contract date, not the award date, for when the work was agreed, because an award can still be challenged before the contract is signed.",
+    "@language": "en"
+   },
+   "skos:related": [
+    {
+     "@id": "tender:award-date"
+    },
+    {
+     "@id": "tender:contract"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "tender:contracts"
+   },
+   "skos:inScheme": {
+    "@id": "tender:contracts"
+   },
+   "skos:closeMatch": {
+    "@id": "epo:hasContractConclusionDate"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

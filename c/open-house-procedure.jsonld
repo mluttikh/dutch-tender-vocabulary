@@ -1,0 +1,47 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:open-house-procedure",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Open house procedure",
+     "@language": "en"
+    },
+    {
+     "@value": "Open-houseprocedure",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type in which every company that meets the conditions gets a contract, without a choice between them.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure waarin elk bedrijf dat aan de voorwaarden voldoet een overeenkomst krijgt, zonder dat er tussen hen wordt gekozen.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Open House",
+    "@type": "tender:procedure-names"
+   }
+  }
+ ]
+}

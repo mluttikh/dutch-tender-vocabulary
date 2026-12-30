@@ -1,0 +1,107 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+ "page": "c/award.html",
+ "name": "Award",
+ "kind": "term",
+ "id": "award",
+ "path": "vocab/contracts/award.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Award",
+  "nl": "Gunning"
+ },
+ "definitions": {
+  "en": "The buyer's choice of one supplier for one lot.",
+  "nl": "De keuze van een aanbestedende dienst voor één leverancier voor één perceel."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "A lot that is awarded to three suppliers has three awards.",
+  "nl": "Een perceel dat aan drie leveranciers wordt gegund, heeft drie gunningen."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-criterion",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-date",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/early-termination-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-winners",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#TenderAwardOutcome",
+   "name": "Tender Award Outcome",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value",
+   "name": "Award value",
+   "field": "usage"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date",
+   "name": "Contract date",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Award is a top term of Awards and contracts."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award criterion, Award date, Award notice, Award value, Contract, Early termination notice and 3 more."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Award."
+  }
+ ]
+}

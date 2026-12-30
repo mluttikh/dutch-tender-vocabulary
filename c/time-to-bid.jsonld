@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:time-to-bid",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Time to bid",
+     "@language": "en"
+    },
+    {
+     "@value": "Inschrijftermijn",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The time between the contract notice and the last day on which a company can send in its bid.",
+     "@language": "en"
+    },
+    {
+     "@value": "De tijd tussen de aankondiging van de opdracht en de laatste dag waarop een bedrijf kan inschrijven.",
+     "@language": "nl"
+    }
+   ],
+   "skos:related": [
+    {
+     "@id": "tender:contract-notice"
+    },
+    {
+     "@id": "tender:submission-deadline"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "tender:tendering"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

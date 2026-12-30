@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:contract
+    a skos:Concept ;
+    skos:prefLabel "Contract"@en,
+        "Overeenkomst"@nl ;
+    skos:altLabel "agreement"@en ;
+    skos:definition "An agreement between a buyer and a supplier with binding promises on both sides."@en,
+        "Een afspraak tussen een aanbestedende dienst en een leverancier waarin beide zich ergens toe verplichten."@nl ;
+    skos:related tender:award ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:Contract ;
+    adms:status admsstatus:UnderDevelopment .

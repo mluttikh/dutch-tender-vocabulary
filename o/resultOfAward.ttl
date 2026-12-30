@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:resultOfAward
+    a owl:ObjectProperty ;
+    rdfs:label "result of award"@en,
+        "volgt uit gunning"@nl ;
+    skos:definition "The award that the contract carries out."@en,
+        "De gunning die het contract uitvoert."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Contract ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range tendero:Award .

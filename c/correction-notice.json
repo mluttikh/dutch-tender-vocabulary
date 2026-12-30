@@ -1,0 +1,82 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/correction-notice",
+ "page": "c/correction-notice.html",
+ "name": "Correction notice",
+ "kind": "term",
+ "id": "correction-notice",
+ "path": "vocab/tendering/correction-notice.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Correction notice",
+  "nl": "Rectificatie"
+ },
+ "definitions": {
+  "en": "A notice that changes or adds to an earlier notice of the same tender procedure.",
+  "nl": "Een aankondiging die een eerdere aankondiging van dezelfde aanbesteding wijzigt of aanvult."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [
+  {
+   "code": "REC",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice-codes"
+  }
+ ],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/CorrectionNotice"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Notice"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Correction notice is a kind of Notice."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Correction notice."
+  }
+ ]
+}

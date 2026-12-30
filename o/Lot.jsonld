@@ -1,0 +1,65 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:Lot",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Lot",
+     "@language": "en"
+    },
+    {
+     "@value": "Perceel",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A part of what is bought in a tender procedure, for which companies can bid separately.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een deel van wat in een aanbesteding wordt ingekocht, waarop bedrijven apart kunnen inschrijven.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": {
+    "@id": "_:b0"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:lot"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Restriction",
+   "owl:onClass": {
+    "@id": "tendero:TenderProcedure"
+   },
+   "owl:onProperty": {
+    "@id": "tendero:isLotOf"
+   },
+   "owl:qualifiedCardinality": {
+    "@value": "1",
+    "@type": "xsd:nonNegativeInteger"
+   }
+  }
+ ]
+}

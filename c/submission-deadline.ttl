@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:submission-deadline
+    a skos:Concept ;
+    skos:prefLabel "Submission deadline"@en,
+        "Sluitingsdatum"@nl ;
+    skos:altLabel "closing date"@en,
+        "uiterste inschrijfdatum"@nl ;
+    skos:definition "The last moment at which a company can send in its bid or its request to take part."@en,
+        "Het laatste moment waarop een bedrijf een inschrijving of een verzoek tot deelneming kan indienen."@nl ;
+    skos:related tender:bid,
+        tender:tender-procedure ;
+    skos:topConceptOf tender:tendering ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:hasReceiptTenderDeadline ;
+    adms:status admsstatus:UnderDevelopment .

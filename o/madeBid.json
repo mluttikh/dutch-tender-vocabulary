@@ -1,0 +1,117 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBid",
+ "page": "o/madeBid.html",
+ "name": "made bid",
+ "kind": "object",
+ "id": "madeBid",
+ "path": "vocab/parties/_ontology/madeBid.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "made bid",
+  "nl": "deed inschrijving"
+ },
+ "definitions": {
+  "en": "A bid that the organization made, alone or for a group.",
+  "nl": "Een inschrijving die de organisatie deed, alleen of namens een groep."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBy"
+ ],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/acceptsBid"
+  ]
+ ],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 1,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Organization links to any number of Bids; each Bid is linked from at least one Organization.",
+  "short": "any number of Bids per Organization; at least one Organization per Bid",
+  "toWords": "any number of Bids"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bidder"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "made bid links Organization to Bid."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Organization links to any number of Bids; each Bid is linked from at least one Organization (many-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "The other direction is made by."
+  },
+  {
+   "aspect": "is",
+   "text": "It follows from won award, then accepts bid."
+  }
+ ]
+}

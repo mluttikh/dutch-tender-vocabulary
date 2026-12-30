@@ -1,0 +1,91 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-procedure-with-negotiation",
+ "page": "c/competitive-procedure-with-negotiation.html",
+ "name": "Competitive procedure with negotiation",
+ "kind": "term",
+ "id": "competitive-procedure-with-negotiation",
+ "path": "vocab/tendering/competitive-procedure-with-negotiation.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Competitive procedure with negotiation",
+  "nl": "Mededingingsprocedure met onderhandeling"
+ },
+ "definitions": {
+  "en": "A procedure type in which the buyer selects companies and can negotiate with them about their first bids.",
+  "nl": "Een soort procedure waarbij de aanbestedende dienst bedrijven selecteert en met hen over hun eerste inschrijvingen kan onderhandelen."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [
+  {
+   "code": "Mededingingsprocedure met onderhandeling",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-names"
+  }
+ ],
+ "mappings": [
+  {
+   "kind": "Broader match",
+   "url": "http://publications.europa.eu/resource/authority/procurement-procedure-type/neg-w-call",
+   "name": "Negotiated with prior publication of a call for competition / competitive with negotiation",
+   "code": "",
+   "from": "EU procurement procedure types",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Procedure type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Competitive procedure with negotiation is a kind of Procedure type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Procedure type."
+  }
+ ]
+}

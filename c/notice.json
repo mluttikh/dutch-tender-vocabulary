@@ -1,0 +1,127 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice",
+ "page": "c/notice.html",
+ "name": "Notice",
+ "kind": "term",
+ "id": "notice",
+ "path": "vocab/tendering/notice.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Notice",
+  "nl": "Aankondiging"
+ },
+ "definitions": {
+  "en": "An official publication about a tender procedure, such as its start, a correction or its result.",
+  "nl": "Een officiële publicatie over een aanbesteding, zoals de start, een rectificatie of het resultaat."
+ },
+ "synonyms": {
+  "en": [
+   "publication"
+  ],
+  "nl": [
+   "publicatie"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Count notices for how much was published, not for how many tenders there were, because one tender procedure can have several."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-change-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/correction-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/early-termination-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/market-consultation-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/planning-notice"
+ ],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#Notice",
+   "name": "Notice",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure",
+   "name": "Tender procedure",
+   "from": [
+    "a usage rule of Tender procedure"
+   ]
+  }
+ ],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-maximum",
+   "name": "Framework maximum",
+   "field": "usage"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure",
+   "name": "Tender procedure",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Notice is a top term of Tendering."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 7 narrower terms: Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice, Market consultation notice and 1 more."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Tender procedure."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Notice."
+  }
+ ]
+}

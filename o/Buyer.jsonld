@@ -1,0 +1,86 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:Buyer",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Buyer",
+     "@language": "en"
+    },
+    {
+     "@value": "Aanbestedende dienst",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "An organization in the role of the one that buys in a tender procedure.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een organisatie in de rol van degene die in een aanbesteding inkoopt.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:buyer"
+   },
+   "owl:equivalentClass": {
+    "@id": "_:b0"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:parties"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Class",
+   "owl:intersectionOf": {
+    "@id": "_:b2"
+   }
+  },
+  {
+   "@id": "_:b1",
+   "@type": "owl:Restriction",
+   "owl:onProperty": {
+    "@id": "tendero:buysIn"
+   },
+   "owl:someValuesFrom": {
+    "@id": "tendero:TenderProcedure"
+   }
+  },
+  {
+   "@id": "_:b2",
+   "rdf:first": {
+    "@id": "tendero:Organization"
+   },
+   "rdf:rest": {
+    "@id": "_:b3"
+   }
+  },
+  {
+   "@id": "_:b3",
+   "rdf:first": {
+    "@id": "_:b1"
+   },
+   "rdf:rest": {
+    "@id": "rdf:nil"
+   }
+  }
+ ]
+}

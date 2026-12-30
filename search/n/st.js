@@ -1,0 +1,1 @@
+TermloomShard("n/st",[[119,"Other procedure in one stage","Andere procedure in één fase","Andere procedure in één fase"],[142,"Other procedure in several stages","Andere procedure in meerdere fasen","Andere procedure in meerdere fasen"],[165,"mart.fct_tender_progress.stopped_on_key","stopped_on_key"]]);

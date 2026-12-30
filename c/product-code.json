@@ -1,0 +1,87 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/product-code",
+ "page": "c/product-code.html",
+ "name": "Product code",
+ "kind": "term",
+ "id": "product-code",
+ "path": "vocab/tendering/product-code.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Product code",
+  "nl": "Productcode"
+ },
+ "definitions": {
+  "en": "A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought.",
+  "nl": "Een code uit de Gemeenschappelijke woordenlijst overheidsopdrachten (CPV) van de Europese Unie voor het soort leveringen, diensten of werken dat wordt ingekocht."
+ },
+ "synonyms": {
+  "en": [
+   "CPV code"
+  ],
+  "nl": [
+   "CPV-code"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Include every code below a product code when a question is about a whole field, such as construction, because buyers use the most precise code they can."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Product code is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Lot."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Product code."
+  }
+ ]
+}

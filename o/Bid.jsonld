@@ -1,0 +1,75 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:Bid",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Bid",
+     "@language": "en"
+    },
+    {
+     "@value": "Inschrijving",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The offer that a company makes in a tender procedure, to deliver what the buyer asks for.",
+     "@language": "en"
+    },
+    {
+     "@value": "Het aanbod dat een bedrijf in een aanbesteding doet om te leveren wat de aanbestedende dienst vraagt.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": [
+    {
+     "@id": "_:b0"
+    },
+    {
+     "@id": "_:b1"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:bid"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Restriction",
+   "owl:onProperty": {
+    "@id": "tendero:bidForLot"
+   },
+   "owl:someValuesFrom": {
+    "@id": "tendero:Lot"
+   }
+  },
+  {
+   "@id": "_:b1",
+   "@type": "owl:Restriction",
+   "owl:onProperty": {
+    "@id": "tendero:madeBy"
+   },
+   "owl:someValuesFrom": {
+    "@id": "tendero:Organization"
+   }
+  }
+ ]
+}

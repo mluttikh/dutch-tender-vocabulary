@@ -1,0 +1,17 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:private-procedure
+    a skos:Concept ;
+    skos:prefLabel "Private procedure"@en,
+        "Onderhandse procedure"@nl ;
+    skos:definition "A procedure type in which the buyer asks one or a few companies of its own choice for a bid, without a public call."@en,
+        "Een soort procedure waarin de aanbestedende dienst een of enkele zelfgekozen bedrijven om een inschrijving vraagt, zonder openbare oproep."@nl ;
+    skos:scopeNote "Most of these are never published, so counts of them say little."@en,
+        "De meeste worden nooit gepubliceerd, dus aantallen ervan zeggen weinig."@nl ;
+    skos:broader tender:procedure-type ;
+    skos:inScheme tender:tendering ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "Onderhandse procedure"^^tender:procedure-names .

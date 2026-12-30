@@ -1,0 +1,91 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/other-one-stage-procedure",
+ "page": "c/other-one-stage-procedure.html",
+ "name": "Other procedure in one stage",
+ "kind": "term",
+ "id": "other-one-stage-procedure",
+ "path": "vocab/tendering/other-one-stage-procedure.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Other procedure in one stage",
+  "nl": "Andere procedure in één fase"
+ },
+ "definitions": {
+  "en": "A procedure type with rules that the buyer sets itself, in which every company can send a bid at once.",
+  "nl": "Een soort procedure met regels die de aanbestedende dienst zelf bepaalt, waarin elk bedrijf meteen kan inschrijven."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [
+  {
+   "code": "Andere procedure in één fase",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-names"
+  }
+ ],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://publications.europa.eu/resource/authority/procurement-procedure-type/oth-single",
+   "name": "Other single stage procedure",
+   "code": "",
+   "from": "EU procurement procedure types",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Procedure type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Other procedure in one stage is a kind of Procedure type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Procedure type."
+  }
+ ]
+}

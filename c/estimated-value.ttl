@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:estimated-value
+    a skos:Concept ;
+    skos:prefLabel "Estimated value"@en,
+        "Geraamde waarde"@nl ;
+    skos:altLabel "raming"@nl ;
+    skos:definition "What the buyer expects the contract to cost, before there are any bids."@en,
+        "Wat de opdracht volgens de aanbestedende dienst gaat kosten, voordat er inschrijvingen zijn."@nl ;
+    skos:related tender:award-value,
+        tender:tender-procedure ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:hasEstimatedValue ;
+    adms:status admsstatus:UnderDevelopment .

@@ -1,0 +1,91 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/innovation-partnership",
+ "page": "c/innovation-partnership.html",
+ "name": "Innovation partnership",
+ "kind": "term",
+ "id": "innovation-partnership",
+ "path": "vocab/tendering/innovation-partnership.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Innovation partnership",
+  "nl": "Innovatiepartnerschap"
+ },
+ "definitions": {
+  "en": "A procedure type in which the buyer has something developed that isn't on the market yet, and buys the result from the same company.",
+  "nl": "Een soort procedure waarin de aanbestedende dienst iets laat ontwikkelen dat nog niet op de markt is, en het resultaat koopt van hetzelfde bedrijf."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [
+  {
+   "code": "Innovatiepartnerschap",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-names"
+  }
+ ],
+ "mappings": [
+  {
+   "kind": "Same as",
+   "url": "http://publications.europa.eu/resource/authority/procurement-procedure-type/innovation",
+   "name": "Innovation partnership",
+   "code": "",
+   "from": "EU procurement procedure types",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Procedure type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Innovation partnership is a kind of Procedure type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Procedure type."
+  }
+ ]
+}

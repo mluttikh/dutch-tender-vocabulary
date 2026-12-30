@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "procedure-type": "http://publications.europa.eu/resource/authority/procurement-procedure-type/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:other-one-stage-procedure",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Other procedure in one stage",
+     "@language": "en"
+    },
+    {
+     "@value": "Andere procedure in één fase",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type with rules that the buyer sets itself, in which every company can send a bid at once.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure met regels die de aanbestedende dienst zelf bepaalt, waarin elk bedrijf meteen kan inschrijven.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:closeMatch": {
+    "@id": "procedure-type:oth-single"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Andere procedure in één fase",
+    "@type": "tender:procedure-names"
+   }
+  }
+ ]
+}

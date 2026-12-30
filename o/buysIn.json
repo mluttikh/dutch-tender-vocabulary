@@ -1,0 +1,108 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/buysIn",
+ "page": "o/buysIn.html",
+ "name": "buys in",
+ "kind": "object",
+ "id": "buysIn",
+ "path": "vocab/parties/_ontology/buysIn.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "buys in",
+  "nl": "koopt in bij"
+ },
+ "definitions": {
+  "en": "A tender procedure in which the organization buys.",
+  "nl": "Een aanbesteding waarin de organisatie inkoopt."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer"
+ ],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": 1
+  },
+  "shape": "one-to-many",
+  "text": "Each Organization links to any number of Tender procedures; each Tender procedure is linked from at most one Organization.",
+  "short": "any number of Tender procedures per Organization; at most one Organization per Tender procedure",
+  "toWords": "any number of Tender procedures"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Buyer"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "buys in links Organization to Tender procedure."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Organization links to any number of Tender procedures; each Tender procedure is linked from at most one Organization (one-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "The other direction is has buyer."
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/MarketConsultationNotice",
+ "page": "o/MarketConsultationNotice.html",
+ "name": "Market consultation notice",
+ "kind": "class",
+ "id": "MarketConsultationNotice",
+ "path": "vocab/tendering/_ontology/MarketConsultationNotice.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Market consultation notice",
+  "nl": "Marktconsultatie"
+ },
+ "definitions": {
+  "en": "A notice in which a buyer asks companies for information or advice, before a tender procedure starts.",
+  "nl": "Een aankondiging waarin een aanbestedende dienst bedrijven om informatie of advies vraagt, voordat een aanbesteding begint."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/market-consultation-notice"
+ ],
+ "superclasses": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/AwardNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractChangeNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/CorrectionNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/EarlyTerminationNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PlanningNotice"
+ ],
+ "inheritedDisjoint": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+   "disjoint": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   ]
+  }
+ ],
+ "disjointSiblings": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/AwardNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractChangeNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/CorrectionNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/EarlyTerminationNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PlanningNotice"
+ ],
+ "rules": [],
+ "inheritedRules": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+   "rules": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/aboutProcedure"
+     },
+     ": exactly 1 ",
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+     }
+    ]
+   ]
+  }
+ ],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/aboutProcedure",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/publishedOn",
+     "range": [
+      [
+       {
+        "key": "http://www.w3.org/2001/XMLSchema#date"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/AwardNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractChangeNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/CorrectionNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/EarlyTerminationNotice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PlanningNotice"
+ ],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Notice"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Market consultation notice is a Notice."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Market consultation notice about procedure: exactly 1 Tender procedure (as every Notice)."
+  },
+  {
+   "aspect": "not",
+   "text": "A Market consultation notice is never also an Award notice, Contract change notice, Contract notice, Correction notice, Early termination notice or Planning notice."
+  }
+ ]
+}

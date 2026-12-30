@@ -1,0 +1,1 @@
+TermloomShard("n/fr",[[65,"Framework maximum","Maximumwaarde van een raamovereenkomst","framework ceiling","maximumwaarde"],[70,"Framework agreement","Raamovereenkomst","framework contract","raamcontract"],[157,"mart.fct_lot_result.framework_maximum","framework_maximum","has framework maximum"],[76,"has framework maximum","heeft maximum van raamovereenkomst"]]);

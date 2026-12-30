@@ -1,0 +1,50 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:Concession",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Concession",
+     "@language": "en"
+    },
+    {
+     "@value": "Concessieovereenkomst",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een overeenkomst waarin de leverancier een werk of dienst mag exploiteren, aan het gebruik verdient en daarvan ook het risico draagt.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": {
+    "@id": "tendero:Contract"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:concession"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:contracts"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix cmns-av: <https://www.omg.org/spec/Commons/AnnotationVocabulary/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:framework-maximum
+    a skos:Concept ;
+    skos:prefLabel "Framework maximum"@en,
+        "Maximumwaarde van een raamovereenkomst"@nl ;
+    skos:altLabel "framework ceiling"@en,
+        "maximumwaarde"@nl ;
+    skos:definition "The most that can be ordered under a framework agreement, by all suppliers in it together."@en,
+        "Het hoogste bedrag dat binnen een raamovereenkomst besteld kan worden, bij alle leveranciers samen."@nl ;
+    cmns-av:usageNote "Count a framework maximum once for each lot, not for each supplier, because the notices repeat it for every winner."@en,
+        "Use the award value, not the framework maximum, for what a supplier won, because a maximum may never be reached."@en ;
+    skos:related tender:award-value,
+        tender:framework-agreement ;
+    skos:topConceptOf tender:contracts ;
+    skos:inScheme tender:contracts ;
+    skos:closeMatch epo:hasFrameworkAgreementMaximumValue ;
+    adms:status admsstatus:UnderDevelopment .

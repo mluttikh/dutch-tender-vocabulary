@@ -1,0 +1,169 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Supplier",
+ "page": "o/Supplier.html",
+ "name": "Supplier",
+ "kind": "class",
+ "id": "Supplier",
+ "path": "vocab/parties/_ontology/Supplier.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "Supplier",
+  "nl": "Leverancier"
+ },
+ "definitions": {
+  "en": "A bidder that won a lot.",
+  "nl": "Een inschrijver die een perceel heeft gewonnen."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier"
+ ],
+ "superclasses": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+ ],
+ "subclasses": [],
+ "follows": [
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bidder",
+   "why": [
+    "Supplier is exactly Organization and won award some Award.",
+    "Every Award: accepts bid exactly 1 Bid.",
+    "\"won award\" then \"accepts bid\" gives \"made bid\".",
+    "Bidder is exactly Organization and made bid some Bid."
+   ]
+  }
+ ],
+ "disjoint": [],
+ "inheritedDisjoint": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+   "disjoint": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   ]
+  }
+ ],
+ "disjointSiblings": [],
+ "rules": [],
+ "inheritedRules": [],
+ "equivalent": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+   },
+   " and (",
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward"
+   },
+   ": at least one ",
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+   },
+   ")"
+  ]
+ ],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/buysIn",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBid",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties",
+  "Organization"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Supplier is an Organization."
+  },
+  {
+   "aspect": "is",
+   "text": "It follows from the rules that every Supplier is a Bidder."
+  },
+  {
+   "aspect": "is",
+   "text": "Anything that is Organization and (won award: at least one Award) is a Supplier, and the other way round."
+  }
+ ]
+}

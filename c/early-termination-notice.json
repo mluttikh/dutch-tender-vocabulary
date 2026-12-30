@@ -1,0 +1,88 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/early-termination-notice",
+ "page": "c/early-termination-notice.html",
+ "name": "Early termination notice",
+ "kind": "term",
+ "id": "early-termination-notice",
+ "path": "vocab/tendering/early-termination-notice.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Early termination notice",
+  "nl": "Vroegtijdige beëindiging"
+ },
+ "definitions": {
+  "en": "A notice that a tender procedure, or a part of it, stopped without an award.",
+  "nl": "Een aankondiging dat een aanbesteding, of een deel ervan, is gestopt zonder gunning."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award"
+ ],
+ "codes": [
+  {
+   "code": "VBE",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice-codes"
+  }
+ ],
+ "mappings": [],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/EarlyTerminationNotice"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Notice"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Early termination notice is a kind of Notice."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Early termination notice."
+  }
+ ]
+}

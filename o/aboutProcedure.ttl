@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:aboutProcedure
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "about procedure"@en,
+        "over aanbesteding"@nl ;
+    skos:definition "The tender procedure that the notice is about."@en,
+        "De aanbesteding waar de publicatie over gaat."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Notice ;
+    rdfs:isDefinedBy tender:tendering ;
+    rdfs:range tendero:TenderProcedure .

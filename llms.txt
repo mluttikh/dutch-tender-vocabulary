@@ -1,0 +1,37 @@
+# Dutch Tender Vocabulary
+
+> What the words in the open data about Dutch public tenders mean: tender procedures, lots, bids, awards and the amounts in them.
+
+License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Made from: [TenderNed](https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen), [names from the eProcurement Ontology (ePO) 5.2.0, © European Union, EUPL 1.2](https://github.com/OP-TED/ePO), [names of procedure types from the EU Vocabularies, © European Union](http://publications.europa.eu/resource/authority/procurement-procedure-type)
+
+Every term, group of terms, class, property and individual has a page (HTML) and the same as data next to it: <page>.md (the page in words, as Markdown), <page>.json (what the page shows, with the summary in words), <page>.ttl (Turtle) and <page>.jsonld (JSON-LD). For example c/<id>.html, c/<id>.md.
+
+## Modules
+
+- [Tendering](https://mluttikh.github.io/dutch-tender-vocabulary/m/tendering.html): 31 terms, 13 classes. How a tender procedure runs: its lots, its notices, its type, and the bids.
+- [Awards and contracts](https://mluttikh.github.io/dutch-tender-vocabulary/m/contracts.html): 12 terms, 5 classes. Who wins what, in what kind of contract, and for which amount.
+- [Parties](https://mluttikh.github.io/dutch-tender-vocabulary/m/parties.html): 7 terms, 5 classes. The organizations in a tender procedure, and the role each one has.
+
+## Data
+
+- [Turtle (RDF)](https://mluttikh.github.io/dutch-tender-vocabulary/downloads/tender.ttl): everything
+- [JSON-LD](https://mluttikh.github.io/dutch-tender-vocabulary/downloads/tender.jsonld): everything
+- [SHACL rules](https://mluttikh.github.io/dutch-tender-vocabulary/downloads/tender-shapes.ttl): everything
+- [Spreadsheet (CSV)](https://mluttikh.github.io/dutch-tender-vocabulary/downloads/tender.csv): everything
+- [API](https://mluttikh.github.io/dutch-tender-vocabulary/api/index.json): every module, with each term's page and data (JSON)
+- [Every term in words](https://mluttikh.github.io/dutch-tender-vocabulary/llms-full.txt): names, definitions and how they connect, as text
+
+## Context packs
+
+Each module's approved vocabulary, compact (at most 8,000 bytes each): read the one for the domain at hand first.
+
+- [Tendering](https://mluttikh.github.io/dutch-tender-vocabulary/packs/tendering.md) (JSON: https://mluttikh.github.io/dutch-tender-vocabulary/packs/tendering.json)
+- [Awards and contracts](https://mluttikh.github.io/dutch-tender-vocabulary/packs/contracts.md) (JSON: https://mluttikh.github.io/dutch-tender-vocabulary/packs/contracts.json)
+- [Parties](https://mluttikh.github.io/dutch-tender-vocabulary/packs/parties.md) (JSON: https://mluttikh.github.io/dutch-tender-vocabulary/packs/parties.json)
+
+## Data that uses the vocabulary
+
+- [Dutch tender mart](https://mluttikh.github.io/dutch-tender-vocabulary/data/dutch-tender-mart.html): dutch-tender-mart 0.1.0, 12 tables, 86 columns
+- [Where data uses each entity](https://mluttikh.github.io/dutch-tender-vocabulary/api/data.json): for each IRI, the tables, columns and codes that use it (JSON)

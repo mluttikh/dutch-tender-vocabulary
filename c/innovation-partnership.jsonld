@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "procedure-type": "http://publications.europa.eu/resource/authority/procurement-procedure-type/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:innovation-partnership",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Innovation partnership",
+     "@language": "en"
+    },
+    {
+     "@value": "Innovatiepartnerschap",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type in which the buyer has something developed that isn't on the market yet, and buys the result from the same company.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure waarin de aanbestedende dienst iets laat ontwikkelen dat nog niet op de markt is, en het resultaat koopt van hetzelfde bedrijf.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:exactMatch": {
+    "@id": "procedure-type:innovation"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Innovatiepartnerschap",
+    "@type": "tender:procedure-names"
+   }
+  }
+ ]
+}

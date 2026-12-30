@@ -1,0 +1,50 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:MarketConsultationNotice",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Market consultation notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Marktconsultatie",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A notice in which a buyer asks companies for information or advice, before a tender procedure starts.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een aankondiging waarin een aanbestedende dienst bedrijven om informatie of advies vraagt, voordat een aanbesteding begint.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": {
+    "@id": "tendero:Notice"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:market-consultation-notice"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   }
+  }
+ ]
+}

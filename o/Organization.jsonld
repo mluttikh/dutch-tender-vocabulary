@@ -1,0 +1,47 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:Organization",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Organization",
+     "@language": "en"
+    },
+    {
+     "@value": "Organisatie",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A company, a public body or an association that can act as one party.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een bedrijf, overheidsinstelling of vereniging die als één partij kan optreden.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:organization"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:parties"
+   }
+  }
+ ]
+}

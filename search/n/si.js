@@ -1,0 +1,1 @@
+TermloomShard("n/si",[[21,"signed on","getekend op"],[44,"Contract date","Datum van ondertekening","date of signature"],[113,"mart.dim_organization.is_sme","is_sme","Small or medium-sized enterprise","SME","mkb"],[117,"mart.fct_award.signed_on_key","signed_on_key","signed on"],[139,"Small or medium-sized enterprise","Midden- en kleinbedrijf","SME","mkb"]]);

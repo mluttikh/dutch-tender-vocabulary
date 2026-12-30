@@ -1,0 +1,80 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/subcontractor",
+ "page": "c/subcontractor.html",
+ "name": "Subcontractor",
+ "kind": "term",
+ "id": "subcontractor",
+ "path": "vocab/parties/subcontractor.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "Subcontractor",
+  "nl": "Onderaannemer"
+ },
+ "definitions": {
+  "en": "An organization that does a part of the work for the supplier, and has no contract with the buyer.",
+  "nl": "Een organisatie die een deel van het werk voor de leverancier doet en geen overeenkomst met de aanbestedende dienst heeft."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#Subcontractor",
+   "name": "Subcontractor",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Subcontractor is a top term of Parties."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Organization and Supplier."
+  }
+ ]
+}

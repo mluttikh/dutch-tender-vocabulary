@@ -1,0 +1,110 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/negotiated-procedure-without-prior-call",
+ "page": "c/negotiated-procedure-without-prior-call.html",
+ "name": "Negotiated procedure without prior call for competition",
+ "kind": "term",
+ "id": "negotiated-procedure-without-prior-call",
+ "path": "vocab/tendering/negotiated-procedure-without-prior-call.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Negotiated procedure without prior call for competition",
+  "nl": "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging"
+ },
+ "definitions": {
+  "en": "A procedure type in which the buyer negotiates with one or more companies of its choice, without first announcing the contract.",
+  "nl": "Een soort procedure waarbij de aanbestedende dienst onderhandelt met een of meer bedrijven naar keuze, zonder de opdracht eerst aan te kondigen."
+ },
+ "synonyms": {
+  "en": [
+   "negotiated procedure without prior publication"
+  ],
+  "nl": [
+   "onderhandeling zonder bekendmaking",
+   "onderhandelingsprocedure zonder voorafgaande aankondiging"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "The law allows it only in special cases, such as extreme urgency, or when only one company can deliver.",
+  "nl": "De wet staat dit alleen toe in bijzondere gevallen, zoals bij dwingende spoed, of als maar één bedrijf kan leveren."
+ },
+ "usage": {
+  "en": [
+   "Show these apart in a question about competition, because the buyer didn't have to ask for more bids."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [
+  {
+   "code": "Onderhandeling zonder bekendmaking",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-names"
+  },
+  {
+   "code": "Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-names"
+  }
+ ],
+ "mappings": [
+  {
+   "kind": "Same as",
+   "url": "http://publications.europa.eu/resource/authority/procurement-procedure-type/neg-wo-call",
+   "name": "Negotiated without prior call for competition",
+   "code": "",
+   "from": "EU procurement procedure types",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Procedure type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Negotiated procedure without prior call for competition is a kind of Procedure type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Procedure type."
+  }
+ ]
+}

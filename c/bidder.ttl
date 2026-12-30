@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:bidder
+    a skos:Concept ;
+    skos:prefLabel "Bidder"@en,
+        "Inschrijver"@nl ;
+    skos:altLabel "tenderer"@en ;
+    skos:definition "An organization in the role of one that made a bid."@en,
+        "Een organisatie in de rol van degene die een inschrijving heeft gedaan."@nl ;
+    skos:related tender:bid,
+        tender:organization ;
+    skos:topConceptOf tender:parties ;
+    skos:inScheme tender:parties ;
+    skos:closeMatch epo:Tenderer ;
+    adms:status admsstatus:UnderDevelopment .

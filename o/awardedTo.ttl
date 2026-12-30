@@ -1,0 +1,20 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:awardedTo
+    a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "awarded to"@en,
+        "gegund aan"@nl ;
+    skos:definition "The organization that won the lot."@en,
+        "De organisatie die het perceel won."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    owl:inverseOf tendero:wonAward ;
+    rdfs:domain tendero:Award ;
+    rdfs:isDefinedBy tender:contracts ;
+    rdfs:range tendero:Organization .

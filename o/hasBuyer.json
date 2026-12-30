@@ -1,0 +1,103 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBuyer",
+ "page": "o/hasBuyer.html",
+ "name": "has buyer",
+ "kind": "object",
+ "id": "hasBuyer",
+ "path": "vocab/tendering/_ontology/hasBuyer.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "has buyer",
+  "nl": "heeft aanbestedende dienst"
+ },
+ "definitions": {
+  "en": "The organization that buys in the tender procedure.",
+  "nl": "De organisatie die in de aanbesteding inkoopt."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/buysIn"
+ ],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "forward": {
+   "min": 0,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Tender procedure links to at most one Organization; each Organization is linked from any number of Tender procedures.",
+  "short": "at most one Organization per Tender procedure; any number of Tender procedures per Organization",
+  "toWords": "at most one Organization"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "has buyer links Tender procedure to Organization."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Tender procedure links to at most one Organization; each Organization is linked from any number of Tender procedures (many-to-one)."
+  },
+  {
+   "aspect": "is",
+   "text": "The other direction is buys in."
+  }
+ ]
+}

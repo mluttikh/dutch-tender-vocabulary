@@ -1,0 +1,50 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:early-termination-notice",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Early termination notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Vroegtijdige beëindiging",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A notice that a tender procedure, or a part of it, stopped without an award.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een aankondiging dat een aanbesteding, of een deel ervan, is gestopt zonder gunning.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:notice"
+   },
+   "skos:related": {
+    "@id": "tender:award"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "VBE",
+    "@type": "tender:notice-codes"
+   }
+  }
+ ]
+}

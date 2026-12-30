@@ -1,0 +1,98 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot",
+ "page": "c/lot.html",
+ "name": "Lot",
+ "kind": "term",
+ "id": "lot",
+ "path": "vocab/tendering/lot.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Lot",
+  "nl": "Perceel"
+ },
+ "definitions": {
+  "en": "A part of what is bought in a tender procedure, for which companies can bid separately.",
+  "nl": "Een deel van wat in een aanbesteding wordt ingekocht, waarop bedrijven apart kunnen inschrijven."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "A tender procedure that isn't divided counts as one with a single lot.",
+  "nl": "Een aanbesteding die niet is verdeeld, telt als een aanbesteding met één perceel."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-bids",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/product-code",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#Lot",
+   "name": "Lot",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+   "name": "Award",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Lot is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award, Bid, Number of bids, Product code and Tender procedure."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Lot."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "procedure-type": "http://publications.europa.eu/resource/authority/procurement-procedure-type/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:competitive-dialogue",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Competitive dialogue",
+     "@language": "en"
+    },
+    {
+     "@value": "Concurrentiegerichte dialoog",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type in which the buyer discusses possible solutions with selected companies before they make their final bid.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure waarbij de aanbestedende dienst mogelijke oplossingen bespreekt met geselecteerde bedrijven, voordat die hun definitieve inschrijving doen.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:exactMatch": {
+    "@id": "procedure-type:comp-dial"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Concurrentiegerichte dialoog",
+    "@type": "tender:procedure-names"
+   }
+  }
+ ]
+}

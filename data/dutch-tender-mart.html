@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dutch tender mart · Data · Dutch Tender Vocabulary</title>
+<link rel="stylesheet" href="../assets/tokens.css?v=97a96f13b1">
+<link rel="stylesheet" href="../assets/style.css?v=97a96f13b1">
+<script>(function () {
+  var root = document.documentElement, dark = [], locked = false;
+  root.classList.add("js");
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    var sheet = document.styleSheets[i], rules;
+    try { rules = sheet.cssRules; } catch (e) { locked = locked || /(tokens|style|site|editor)\.css/.test(sheet.href); continue; }
+    for (var j = 0; j < rules.length; j++) {
+      var m = rules[j].media;
+      if (m && /prefers-color-scheme:\s*dark/.test(m.mediaText)) dark.push([m, m.mediaText]);
+    }
+  }
+  function apply() {
+    var t;
+    try { t = localStorage.getItem("termloom-theme"); } catch (e) {}
+    if (locked || (t !== "light" && t !== "dark")) t = "";
+    dark.forEach(function (d) { d[0].mediaText = t ? (t === "dark" ? "all" : "not all") : d[1]; });
+    if (t) root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
+    root.style.colorScheme = t;
+    return t;
+  }
+  window.termloomTheme = function (theme) {
+    if (theme === undefined) return apply();
+    try { if (theme) localStorage.setItem("termloom-theme", theme); else localStorage.removeItem("termloom-theme"); } catch (e) {}
+    theme = apply();
+    dispatchEvent(new Event("termloom-theme"));
+    return theme;
+  };
+  window.termloomTheme.locked = locked; /* pages opened from a file: the browser keeps their rules from scripts */
+  addEventListener("storage", function (e) {
+    if (e.key === "termloom-theme") { apply(); dispatchEvent(new Event("termloom-theme")); }
+  });
+  apply();
+})();</script><script src="../assets/search.js?v=97a96f13b1" defer></script>
+<script src="../assets/app.js?v=97a96f13b1" defer></script>
+<script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": {"pathname": "/*.html"}}, {"not": {"href_matches": {"pathname": "/edit/*"}}}, {"not": {"href_matches": {"pathname": "/*/edit/*"}}}, {"not": {"selector_matches": "[target], [download], [rel~=nofollow]"}}]}, "eagerness": "moderate"}]}</script><link rel="alternate" type="application/atom+xml" title="Changes · Dutch Tender Vocabulary" href="../feed.xml">
+</head>
+<body class="site" data-root="../" data-v="97a96f13b1">
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="../index.html">Dutch Tender Vocabulary</a>    <nav class="site-switch" aria-label="Vocabulary or data"><a href="../index.html" aria-current="true">Vocabulary</a><a href="https://mluttikh.github.io/dutch-tender-mart/" title="Dutch tender mart">Data</a></nav><nav class="site-nav" aria-label="Sections">
+      <ul class="nav-list">
+        <li><a href="../terms.html">Terms</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-modules">
+          <summary>Modules</summary>
+          <ul class="nav-menu-list">
+<li><a href="../m/tendering.html">Tendering</a></li><li><a href="../m/contracts.html">Awards and contracts</a></li><li><a href="../m/parties.html">Parties</a></li>            <li class="nav-all"><a href="../index.html#modules">All 3 modules, with their progress</a></li>
+          </ul>
+        </details></li>        <li><a href="../recent.html">Changes</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-explore">
+          <summary aria-current="page">Explore</summary>
+          <ul class="nav-menu-list">
+            <li class="js-only"><a href="../map.html">Map</a></li>            <li><a href="../sources.html">Sources</a></li>            <li><a href="../data/index.html" aria-current="page">Data sources</a></li>          </ul>
+        </details></li>      </ul>
+      <details class="nav-menu nav-more js-only" hidden>
+        <summary>More</summary>
+        <ul class="nav-menu-list nav-more-list"></ul>
+      </details>
+    </nav>
+    <div class="search js-only">
+      <input id="q" type="search" placeholder="Search terms and tables" autocomplete="off" aria-label="Search terms and tables"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results"        data-propose="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=new-term.yml" data-ask="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=term-comment.yml">
+      <div class="search-pop" hidden>
+        <div class="search-facets" hidden>
+          <select id="q-module" aria-label="Only in module"></select>
+          <select id="q-status" aria-label="Only with status"></select>
+        </div>
+        <ol id="results" class="results" role="listbox" aria-label="Search results"></ol>
+      </div>
+    </div>
+    <button type="button" class="theme-toggle js-only" data-theme-now="" hidden><span data-for=""><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</span><span data-for="light"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</span><span data-for="dark"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</span></button>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><a href="../index.html">Home</a> › <a href="../data/index.html">Data</a> › Dutch tender mart</nav>
+<h1>Dutch tender mart</h1>
+<p class="muted">dutch-tender-mart 0.1.0 · duckdb · schema <code>mart</code> · 12 tables, 86 columns · <a href="https://mluttikh.github.io/dutch-tender-mart/">its website</a> · <a href="https://github.com/mluttikh/dutch-tender-mart">its repository</a></p>
+<p class="small">Made from <a href="https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen">TenderNed</a>, <a href="https://op.europa.eu/en/web/eu-vocabularies">CPV and NUTS, Publications Office of the European Union</a></p>
+<table class="plain">
+  <thead><tr><th>Table</th><th>Kind</th><th>Each row</th><th>What it holds</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/product-tree.html" data-card="../data/dutch-tender-mart/mart.bridge_product_tree.json">Product tree</a><br><code>mart.bridge_product_tree</code></td><td>Bridge table</td><td></td>
+<td>The tree of product codes flattened: a row for each code and every code above it, and one for each code and itself. With it, a sum for a broad code holds everything below it.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/tender-region.html" data-card="../data/dutch-tender-mart/mart.bridge_tender_region.json">Tender region</a><br><code>mart.bridge_tender_region</code></td><td>Bridge table</td><td></td>
+<td>Where the work is done or the goods are delivered. Most tenders name one region, and some name up to sixteen.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/date.html" data-card="../data/dutch-tender-mart/mart.dim_date.json">Date</a><br><code>mart.dim_date</code></td><td>Dimension</td><td></td>
+<td>The calendar, one row per day from the first to the last date in the mart.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/lot.html" data-card="../data/dutch-tender-mart/mart.dim_lot.json">Lot</a><br><code>mart.dim_lot</code></td><td>Dimension</td><td>is <a href="../o/Lot.html">Lot</a></td>
+<td>A part of a tender that has its own bids and its own winner. Most tenders have one.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/organization.html" data-card="../data/dutch-tender-mart/mart.dim_organization.json">Organization</a><br><code>mart.dim_organization</code></td><td>Dimension</td><td>is <a href="../o/Organization.html">Organization</a></td>
+<td>A buyer or a supplier. TenderNed numbers its buyers itself, and suppliers have a number of the Chamber of Commerce (KvK). So an organization that both buys and sells has two rows.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/product-code.html" data-card="../data/dutch-tender-mart/mart.dim_product_code.json">Product code</a><br><code>mart.dim_product_code</code></td><td>Dimension</td><td>is <a href="../o/ProductCode.html">Product code</a></td>
+<td>A kind of works, goods or services in the CPV, the list of the European Union that buyers classify their tenders with.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/region.html" data-card="../data/dutch-tender-mart/mart.dim_region.json">Region</a><br><code>mart.dim_region</code></td><td>Dimension</td><td></td>
+<td>A region of the NUTS, the European division of countries into regions. NL is the whole country, NL3 a part of it, NL36 a province and NL366 an area in it.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/tender.html" data-card="../data/dutch-tender-mart/mart.dim_tender.json">Tender</a><br><code>mart.dim_tender</code></td><td>Dimension</td><td>is <a href="../o/TenderProcedure.html">Tender procedure</a></td>
+<td>A tender, as its latest notice describes it. A tender keeps its number from the first plan to the last correction.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/award.html" data-card="../data/dutch-tender-mart/mart.fct_award.json">Award</a><br><code>mart.fct_award</code></td><td>Fact table</td><td>is <a href="../o/Award.html">Award</a></td>
+<td>A supplier that won a lot, with the contract that followed. If several notices award the lot, the latest one counts.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/lot-result.html" data-card="../data/dutch-tender-mart/mart.fct_lot_result.json">Lot result</a><br><code>mart.fct_lot_result</code></td><td>Fact table</td><td>is <a href="../o/Lot.html">Lot</a></td>
+<td>The result of a lot: how many bids there were, and between which amounts. If several notices award the lot, the latest one counts.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/notice.html" data-card="../data/dutch-tender-mart/mart.fct_notice.json">Notice</a><br><code>mart.fct_notice</code></td><td>Fact table</td><td>is <a href="../o/Notice.html">Notice</a></td>
+<td>A notice that a buyer published on TenderNed. It has no numbers, so count the rows.</td></tr>
+    <tr><td><a href="https://mluttikh.github.io/dutch-tender-mart/tables/tender-progress.html" data-card="../data/dutch-tender-mart/mart.fct_tender_progress.json">Tender progress</a><br><code>mart.fct_tender_progress</code></td><td>Fact table</td><td>is <a href="../o/TenderProcedure.html">Tender procedure</a></td>
+<td>How far a tender has got. A row changes with each new notice. Only what was published in the years of this mart is known, so an older tender can lack its first steps.</td></tr>
+  </tbody>
+</table>
+</main>
+<footer class="wrap foot">
+  <span>Dutch Tender Vocabulary · version 0.1.0 (e9af676) · built 2026-12-30<br>License: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · Made from <a href="https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen">TenderNed</a>, <a href="https://github.com/OP-TED/ePO">names from the eProcurement Ontology (ePO) 5.2.0, © European Union, EUPL 1.2</a>, <a href="http://publications.europa.eu/resource/authority/procurement-procedure-type">names of procedure types from the EU Vocabularies, © European Union</a></span>
+  <div class="theme-switch js-only" role="group" aria-label="Theme">
+    <button type="button" data-theme-choice="" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</button><button type="button" data-theme-choice="light" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</button><button type="button" data-theme-choice="dark" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</button>
+  </div>
+  <span><a href="../feedback.html">How to give feedback</a> · <a href="../picker.html">Use these terms in your forms</a> · made with termloom 0.25.0</span>
+</footer>
+</body>
+</html>

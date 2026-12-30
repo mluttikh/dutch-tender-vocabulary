@@ -1,0 +1,47 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:correction-notice",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Correction notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Rectificatie",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A notice that changes or adds to an earlier notice of the same tender procedure.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een aankondiging die een eerdere aankondiging van dezelfde aanbesteding wijzigt of aanvult.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:notice"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "REC",
+    "@type": "tender:notice-codes"
+   }
+  }
+ ]
+}

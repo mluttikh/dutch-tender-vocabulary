@@ -1,0 +1,94 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/market-consultation-notice",
+ "page": "c/market-consultation-notice.html",
+ "name": "Market consultation notice",
+ "kind": "term",
+ "id": "market-consultation-notice",
+ "path": "vocab/tendering/market-consultation-notice.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Market consultation notice",
+  "nl": "Marktconsultatie"
+ },
+ "definitions": {
+  "en": "A notice in which a buyer asks companies for information or advice, before a tender procedure starts.",
+  "nl": "Een aankondiging waarin een aanbestedende dienst bedrijven om informatie of advies vraagt, voordat een aanbesteding begint."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "No company can win anything in it.",
+  "nl": "Een bedrijf kan er niets mee winnen."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [
+  {
+   "code": "MAC",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice-codes"
+  }
+ ],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#PreMarketConsultationNotice",
+   "name": "Pre Market Consultation Notice",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/MarketConsultationNotice"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Notice"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Market consultation notice is a kind of Notice."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Market consultation notice."
+  }
+ ]
+}

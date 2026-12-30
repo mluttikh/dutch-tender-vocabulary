@@ -1,0 +1,191 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+ "page": "o/Award.html",
+ "name": "Award",
+ "kind": "class",
+ "id": "Award",
+ "path": "vocab/contracts/_ontology/Award.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Award",
+  "nl": "Gunning"
+ },
+ "definitions": {
+  "en": "The buyer's choice of one supplier for one lot.",
+  "nl": "De keuze van een aanbestedende dienst voor één leverancier voor één perceel."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award"
+ ],
+ "superclasses": [],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+ ],
+ "inheritedDisjoint": [],
+ "disjointSiblings": [],
+ "rules": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/acceptsBid"
+   },
+   ": exactly 1 ",
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+   }
+  ],
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedTo"
+   },
+   ": exactly 1 ",
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Supplier"
+   }
+  ],
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/forLot"
+   },
+   ": exactly 1 ",
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+   }
+  ]
+ ],
+ "inheritedRules": [],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/acceptsBid",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedOn",
+   "range": [
+    [
+     {
+      "key": "http://www.w3.org/2001/XMLSchema#date"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/awardedTo",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/forLot",
+   "range": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+     }
+    ]
+   ]
+  },
+  {
+   "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasAwardValue",
+   "range": [
+    [
+     {
+      "key": "http://www.w3.org/2001/XMLSchema#decimal"
+     }
+    ]
+   ]
+  }
+ ],
+ "inheritedProperties": [],
+ "members": [],
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Supplier"
+   ]
+  },
+  {
+   "how": "The value of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/resultOfAward",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Award is a top class: it is not a kind of another class."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Award accepts bid: exactly 1 Bid."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Award awarded to: exactly 1 Supplier."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Award for lot: exactly 1 Lot."
+  },
+  {
+   "aspect": "not",
+   "text": "An Award is never also a Bid, Contract, Lot, Notice, Organization, Procedure type and 2 more."
+  }
+ ]
+}

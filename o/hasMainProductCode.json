@@ -1,0 +1,97 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMainProductCode",
+ "page": "o/hasMainProductCode.html",
+ "name": "has main product code",
+ "kind": "object",
+ "id": "hasMainProductCode",
+ "path": "vocab/tendering/_ontology/hasMainProductCode.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "has main product code",
+  "nl": "heeft hoofdproductcode"
+ },
+ "definitions": {
+  "en": "The product code that fits the whole tender procedure best.",
+  "nl": "De productcode die het best past bij de hele aanbesteding."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+  "forward": {
+   "min": 0,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Tender procedure links to at most one Product code; each Product code is linked from any number of Tender procedures.",
+  "short": "at most one Product code per Tender procedure; any number of Tender procedures per Product code",
+  "toWords": "at most one Product code"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "has main product code links Tender procedure to Product code."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Tender procedure links to at most one Product code; each Product code is linked from any number of Tender procedures (many-to-one)."
+  }
+ ]
+}

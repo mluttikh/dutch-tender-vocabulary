@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+@prefix tendero: <https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/> .
+
+tendero:hasMember
+    a owl:ObjectProperty ;
+    rdfs:label "has member"@en,
+        "heeft lid"@nl ;
+    skos:definition "An organization in the consortium."@en,
+        "Een organisatie in de combinatie."@nl ;
+    adms:status admsstatus:UnderDevelopment ;
+    rdfs:domain tendero:Consortium ;
+    rdfs:isDefinedBy tender:parties ;
+    rdfs:range tendero:Organization .

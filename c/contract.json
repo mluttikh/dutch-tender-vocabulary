@@ -1,0 +1,106 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract",
+ "page": "c/contract.html",
+ "name": "Contract",
+ "kind": "term",
+ "id": "contract",
+ "path": "vocab/contracts/contract.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Contract",
+  "nl": "Overeenkomst"
+ },
+ "definitions": {
+  "en": "An agreement between a buyer and a supplier with binding promises on both sides.",
+  "nl": "Een afspraak tussen een aanbestedende dienst en een leverancier waarin beide zich ergens toe verplichten."
+ },
+ "synonyms": {
+  "en": [
+   "agreement"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/concession",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/public-contract"
+ ],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-change-notice",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#Contract",
+   "name": "Contract",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-date",
+   "name": "Contract date",
+   "field": "usage"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Contract is a top term of Awards and contracts."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 3 narrower terms: Concession, Framework agreement and Public contract."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award, Contract change notice, Contract date and Supplier."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Contract."
+  }
+ ]
+}

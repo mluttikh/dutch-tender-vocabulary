@@ -1,0 +1,101 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract-change-notice",
+ "page": "c/contract-change-notice.html",
+ "name": "Contract change notice",
+ "kind": "term",
+ "id": "contract-change-notice",
+ "path": "vocab/tendering/contract-change-notice.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Contract change notice",
+  "nl": "Aankondiging van een wijziging"
+ },
+ "definitions": {
+  "en": "A notice that a contract was changed after it was signed.",
+  "nl": "Een aankondiging dat een overeenkomst na de ondertekening is gewijzigd."
+ },
+ "synonyms": {
+  "en": [
+   "contract modification notice"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+ ],
+ "codes": [
+  {
+   "code": "AAW",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/notice-codes"
+  }
+ ],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#ContractModificationNotice",
+   "name": "Contract Modification Notice",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ContractChangeNotice"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Notice"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Contract change notice is a kind of Notice."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Contract."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Contract change notice."
+  }
+ ]
+}

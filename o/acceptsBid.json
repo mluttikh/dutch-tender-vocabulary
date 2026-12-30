@@ -1,0 +1,110 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/acceptsBid",
+ "page": "o/acceptsBid.html",
+ "name": "accepts bid",
+ "kind": "object",
+ "id": "acceptsBid",
+ "path": "vocab/contracts/_ontology/acceptsBid.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "accepts bid",
+  "nl": "kiest inschrijving"
+ },
+ "definitions": {
+  "en": "The bid that the buyer chose.",
+  "nl": "De inschrijving die de aanbestedende dienst koos."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+  "forward": {
+   "min": 1,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Award links to exactly one Bid; each Bid is linked from any number of Awards.",
+  "short": "exactly one Bid per Award; any number of Awards per Bid",
+  "toWords": "exactly one Bid"
+ },
+ "usedBy": [
+  {
+   "how": "Mentioned by",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBid"
+   ]
+  },
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "accepts bid links Award to Bid."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Award links to exactly one Bid; each Bid is linked from any number of Awards (many-to-one)."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "procedure-type": "http://publications.europa.eu/resource/authority/procurement-procedure-type/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:restricted-procedure",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Restricted procedure",
+     "@language": "en"
+    },
+    {
+     "@value": "Niet-openbare procedure",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type in which any company can ask to take part, but only the companies that the buyer selects can bid.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure waarbij elk bedrijf zich kan aanmelden, maar alleen de bedrijven die de aanbestedende dienst selecteert kunnen inschrijven.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:exactMatch": {
+    "@id": "procedure-type:restricted"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Niet-openbaar",
+    "@type": "tender:procedure-names"
+   }
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Concession",
+ "page": "o/Concession.html",
+ "name": "Concession",
+ "kind": "class",
+ "id": "Concession",
+ "path": "vocab/contracts/_ontology/Concession.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Concession",
+  "nl": "Concessieovereenkomst"
+ },
+ "definitions": {
+  "en": "A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that.",
+  "nl": "Een overeenkomst waarin de leverancier een werk of dienst mag exploiteren, aan het gebruik verdient en daarvan ook het risico draagt."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "terms": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/concession"
+ ],
+ "superclasses": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract"
+ ],
+ "subclasses": [],
+ "follows": [],
+ "disjoint": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PublicContract"
+ ],
+ "inheritedDisjoint": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+   "disjoint": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   ]
+  }
+ ],
+ "disjointSiblings": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PublicContract"
+ ],
+ "rules": [],
+ "inheritedRules": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+   "rules": [
+    [
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/resultOfAward"
+     },
+     ": at least one ",
+     {
+      "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+     }
+    ]
+   ]
+  }
+ ],
+ "equivalent": [],
+ "valuesUnder": [],
+ "values": 0,
+ "divisions": [],
+ "keys": [],
+ "properties": [],
+ "inheritedProperties": [
+  {
+   "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Contract",
+   "properties": [
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/resultOfAward",
+     "range": [
+      [
+       {
+        "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Award"
+       }
+      ]
+     ]
+    },
+    {
+     "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/signedOn",
+     "range": [
+      [
+       {
+        "key": "http://www.w3.org/2001/XMLSchema#date"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "members": [],
+ "usedBy": [],
+ "nonExamples": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/PublicContract"
+ ],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts",
+  "Contract"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Every Concession is a Contract."
+  },
+  {
+   "aspect": "has",
+   "text": "Every Concession result of award: at least one Award (as every Contract)."
+  },
+  {
+   "aspect": "not",
+   "text": "A Concession is never also a Public contract."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/competitive-dialogue",
+ "page": "c/competitive-dialogue.html",
+ "name": "Competitive dialogue",
+ "kind": "term",
+ "id": "competitive-dialogue",
+ "path": "vocab/tendering/competitive-dialogue.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Competitive dialogue",
+  "nl": "Concurrentiegerichte dialoog"
+ },
+ "definitions": {
+  "en": "A procedure type in which the buyer discusses possible solutions with selected companies before they make their final bid.",
+  "nl": "Een soort procedure waarbij de aanbestedende dienst mogelijke oplossingen bespreekt met geselecteerde bedrijven, voordat die hun definitieve inschrijving doen."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-type"
+ ],
+ "narrower": [],
+ "related": [],
+ "codes": [
+  {
+   "code": "Concurrentiegerichte dialoog",
+   "system": "https://mluttikh.github.io/dutch-tender-vocabulary/def/procedure-names"
+  }
+ ],
+ "mappings": [
+  {
+   "kind": "Same as",
+   "url": "http://publications.europa.eu/resource/authority/procurement-procedure-type/comp-dial",
+   "name": "Competitive dialogue",
+   "code": "",
+   "from": "EU procurement procedure types",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProcedureType"
+ ],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering",
+  "Procedure type"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Competitive dialogue is a kind of Procedure type."
+  },
+  {
+   "aspect": "is",
+   "text": "It is a value of the class Procedure type."
+  }
+ ]
+}

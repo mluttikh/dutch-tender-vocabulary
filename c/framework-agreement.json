@@ -1,0 +1,118 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement",
+ "page": "c/framework-agreement.html",
+ "name": "Framework agreement",
+ "kind": "term",
+ "id": "framework-agreement",
+ "path": "vocab/contracts/framework-agreement.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Framework agreement",
+  "nl": "Raamovereenkomst"
+ },
+ "definitions": {
+  "en": "A contract that sets the terms for orders that a buyer can place later, in a fixed period, without saying how many there will be.",
+  "nl": "Een overeenkomst met de voorwaarden voor opdrachten die een aanbestedende dienst later kan geven, binnen een vaste periode, zonder te zeggen hoeveel het er worden."
+ },
+ "synonyms": {
+  "en": [
+   "framework contract"
+  ],
+  "nl": [
+   "raamcontract"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "Unlike a dynamic purchasing system, it is closed to new suppliers once it is signed.",
+  "nl": "Anders dan een dynamisch aankoopsysteem is het na de ondertekening gesloten voor nieuwe leveranciers."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+  ]
+ ],
+ "things": [],
+ "thingTypes": {},
+ "broader": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/contract"
+ ],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-maximum"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#FrameworkAgreement",
+   "name": "Framework Agreement",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/FrameworkAgreement"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system",
+   "name": "Dynamic purchasing system",
+   "from": [
+    "the scope note of Framework agreement",
+    "the scope note of Dynamic purchasing system"
+   ]
+  }
+ ],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/dynamic-purchasing-system",
+   "name": "Dynamic purchasing system",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts",
+  "Contract"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Framework agreement is a kind of Contract."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Dynamic purchasing system and Framework maximum."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Framework agreement."
+  }
+ ]
+}

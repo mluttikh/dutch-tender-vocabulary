@@ -1,0 +1,55 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:contract-notice",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Contract notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Aankondiging van een opdracht",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": {
+    "@value": "aankondiging opdracht",
+    "@language": "nl"
+   },
+   "skos:definition": [
+    {
+     "@value": "A notice that starts a tender procedure and says how companies can bid or ask to take part.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een aankondiging waarmee een aanbesteding begint en waarin staat hoe bedrijven kunnen inschrijven of zich kunnen aanmelden.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:notice"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:closeMatch": {
+    "@id": "epo:CompetitionNotice"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "AAO",
+    "@type": "tender:notice-codes"
+   }
+  }
+ ]
+}

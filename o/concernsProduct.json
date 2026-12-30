@@ -1,0 +1,106 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/concernsProduct",
+ "page": "o/concernsProduct.html",
+ "name": "concerns product",
+ "kind": "object",
+ "id": "concernsProduct",
+ "path": "vocab/tendering/_ontology/concernsProduct.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "concerns product",
+  "nl": "betreft product"
+ },
+ "definitions": {
+  "en": "A product code that covers what is bought in the lot: its own, or one above it.",
+  "nl": "Een productcode waar onder valt wat in het perceel wordt ingekocht: de eigen code, of een die erboven staat."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasProductCode"
+ ],
+ "inverse": [],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [
+  [
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/concernsProduct",
+   "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasBroaderCode"
+  ]
+ ],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Lot",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/ProductCode",
+  "forward": {
+   "min": 0,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Lot links to any number of Product codes; each Product code is linked from any number of Lots.",
+  "short": "any number of Product codes per Lot; any number of Lots per Product code",
+  "toWords": "any number of Product codes"
+ },
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "concerns product links Lot to Product code."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Lot links to any number of Product codes; each Product code is linked from any number of Lots (many-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "It follows from concerns product, then has broader code."
+  }
+ ]
+}

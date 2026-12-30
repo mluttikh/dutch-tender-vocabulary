@@ -1,0 +1,1 @@
+TermloomShard("n/cp",[[40,"Product code","Productcode","CPV code","CPV-code"],[41,"Product code","mart.dim_product_code","Product code","CPV code","CPV-code"],[128,"mart.dim_product_code.cpv_code","cpv_code","dcterms:identifier"]]);

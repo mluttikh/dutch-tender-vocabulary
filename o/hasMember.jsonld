@@ -1,0 +1,49 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:hasMember",
+   "@type": "owl:ObjectProperty",
+   "rdfs:label": [
+    {
+     "@value": "has member",
+     "@language": "en"
+    },
+    {
+     "@value": "heeft lid",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "An organization in the consortium.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een organisatie in de combinatie.",
+     "@language": "nl"
+    }
+   ],
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "rdfs:domain": {
+    "@id": "tendero:Consortium"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:parties"
+   },
+   "rdfs:range": {
+    "@id": "tendero:Organization"
+   }
+  }
+ ]
+}

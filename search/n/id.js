@@ -1,0 +1,1 @@
+TermloomShard("n/id",[[121,"mart.dim_tender.tender_number","tender_number","dcterms:identifier"],[126,"mart.fct_notice.notice_number","notice_number","dcterms:identifier"],[128,"mart.dim_product_code.cpv_code","cpv_code","dcterms:identifier"],[155,"mart.dim_organization.organization_id","organization_id","dcterms:identifier"]]);

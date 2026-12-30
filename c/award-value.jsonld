@@ -1,0 +1,79 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "cmns-av": "https://www.omg.org/spec/Commons/AnnotationVocabulary/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:award-value",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Award value",
+     "@language": "en"
+    },
+    {
+     "@value": "Gegunde waarde",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "The amount for which a supplier won a lot.",
+     "@language": "en"
+    },
+    {
+     "@value": "Het bedrag waarvoor een leverancier een perceel heeft gewonnen.",
+     "@language": "nl"
+    }
+   ],
+   "skos:scopeNote": [
+    {
+     "@value": "It is what was agreed, and not what was paid in the end.",
+     "@language": "en"
+    },
+    {
+     "@value": "Het is wat is afgesproken, en niet wat uiteindelijk is betaald.",
+     "@language": "nl"
+    }
+   ],
+   "cmns-av:usageNote": [
+    {
+     "@value": "Add up award values only for the same currency, because euros and dollars together are no amount.",
+     "@language": "en"
+    },
+    {
+     "@value": "Leave out placeholder amounts and say how many awards have no value, because a total is lower than what was really awarded.",
+     "@language": "en"
+    }
+   ],
+   "skos:related": [
+    {
+     "@id": "tender:award"
+    },
+    {
+     "@id": "tender:framework-maximum"
+    },
+    {
+     "@id": "tender:placeholder-amount"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "tender:contracts"
+   },
+   "skos:inScheme": {
+    "@id": "tender:contracts"
+   },
+   "skos:broadMatch": {
+    "@id": "epo:hasAwardedValue"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

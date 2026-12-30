@@ -1,0 +1,83 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-bids",
+ "page": "c/number-of-bids.html",
+ "name": "Number of bids",
+ "kind": "term",
+ "id": "number-of-bids",
+ "path": "vocab/tendering/number-of-bids.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Number of bids",
+  "nl": "Aantal inschrijvingen"
+ },
+ "definitions": {
+  "en": "How many bids a buyer received for a lot.",
+  "nl": "Hoeveel inschrijvingen een aanbestedende dienst voor een perceel heeft ontvangen."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {
+  "en": "TenderNed calls this field \"requests\", but it counts bids. Open procedures have it too, and nobody asks to take part in those.",
+  "nl": "TenderNed noemt dit veld \"requests\", maar het telt inschrijvingen. Openbare procedures hebben het ook, en daar vraagt niemand om deel te nemen."
+ },
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/lot"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#hasReceivedTenders",
+   "name": "has Received Tenders",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Number of bids is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Bid and Lot."
+  }
+ ]
+}

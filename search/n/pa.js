@@ -1,0 +1,1 @@
+TermloomShard("n/pa",[[79,"Innovation partnership","Innovatiepartnerschap","Innovatiepartnerschap"],[103,"mart.dim_region.part_of_key","part_of_key"],[137,"mart.dim_product_code.parent_key","parent_key","has broader code"]]);

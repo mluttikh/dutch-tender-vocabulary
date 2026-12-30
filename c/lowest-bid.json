@@ -1,0 +1,71 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/lowest-bid",
+ "page": "c/lowest-bid.html",
+ "name": "Lowest bid",
+ "kind": "term",
+ "id": "lowest-bid",
+ "path": "vocab/tendering/lowest-bid.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "Lowest bid",
+  "nl": "Laagste inschrijving"
+ },
+ "definitions": {
+  "en": "The lowest amount for which a company offered to deliver a lot.",
+  "nl": "Het laagste bedrag waarvoor een bedrijf aanbood een perceel te leveren."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bid",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/highest-bid"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Lowest bid is a top term of Tendering."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Bid and Highest bid."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:FrameworkAgreement",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Framework agreement",
+     "@language": "en"
+    },
+    {
+     "@value": "Raamovereenkomst",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A contract that sets the terms for orders that a buyer can place later, in a fixed period, without saying how many there will be.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een overeenkomst met de voorwaarden voor opdrachten die een aanbestedende dienst later kan geven, binnen een vaste periode, zonder te zeggen hoeveel het er worden.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": {
+    "@id": "tendero:Contract"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:framework-agreement"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:contracts"
+   }
+  }
+ ]
+}

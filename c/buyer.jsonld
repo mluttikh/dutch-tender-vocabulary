@@ -1,0 +1,75 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:buyer",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Buyer",
+     "@language": "en"
+    },
+    {
+     "@value": "Aanbestedende dienst",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": [
+    {
+     "@value": "contracting authority",
+     "@language": "en"
+    },
+    {
+     "@value": "opdrachtgever",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "An organization in the role of the one that buys in a tender procedure.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een organisatie in de rol van degene die in een aanbesteding inkoopt.",
+     "@language": "nl"
+    }
+   ],
+   "skos:scopeNote": [
+    {
+     "@value": "The same organization can be a supplier in another tender procedure.",
+     "@language": "en"
+    },
+    {
+     "@value": "Dezelfde organisatie kan in een andere aanbesteding leverancier zijn.",
+     "@language": "nl"
+    }
+   ],
+   "skos:related": [
+    {
+     "@id": "tender:organization"
+    },
+    {
+     "@id": "tender:tender-procedure"
+    }
+   ],
+   "skos:topConceptOf": {
+    "@id": "tender:parties"
+   },
+   "skos:inScheme": {
+    "@id": "tender:parties"
+   },
+   "skos:closeMatch": {
+    "@id": "epo:Buyer"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   }
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "id": "parties",
+ "title": "Parties",
+ "page": "m/parties.html",
+ "terms": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder",
+   "id": "bidder",
+   "name": "Bidder",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/bidder.html",
+   "json": "c/bidder.json",
+   "ttl": "c/bidder.ttl",
+   "jsonld": "c/bidder.jsonld",
+   "md": "c/bidder.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer",
+   "id": "buyer",
+   "name": "Buyer",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/buyer.html",
+   "json": "c/buyer.json",
+   "ttl": "c/buyer.ttl",
+   "jsonld": "c/buyer.jsonld",
+   "md": "c/buyer.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/consortium",
+   "id": "consortium",
+   "name": "Consortium",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/consortium.html",
+   "json": "c/consortium.json",
+   "ttl": "c/consortium.ttl",
+   "jsonld": "c/consortium.jsonld",
+   "md": "c/consortium.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization",
+   "id": "organization",
+   "name": "Organization",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/organization.html",
+   "json": "c/organization.json",
+   "ttl": "c/organization.ttl",
+   "jsonld": "c/organization.jsonld",
+   "md": "c/organization.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/small-or-medium-enterprise",
+   "id": "small-or-medium-enterprise",
+   "name": "Small or medium-sized enterprise",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/small-or-medium-enterprise.html",
+   "json": "c/small-or-medium-enterprise.json",
+   "ttl": "c/small-or-medium-enterprise.ttl",
+   "jsonld": "c/small-or-medium-enterprise.jsonld",
+   "md": "c/small-or-medium-enterprise.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/subcontractor",
+   "id": "subcontractor",
+   "name": "Subcontractor",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/subcontractor.html",
+   "json": "c/subcontractor.json",
+   "ttl": "c/subcontractor.ttl",
+   "jsonld": "c/subcontractor.jsonld",
+   "md": "c/subcontractor.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier",
+   "id": "supplier",
+   "name": "Supplier",
+   "kind": "term",
+   "status": "draft",
+   "page": "c/supplier.html",
+   "json": "c/supplier.json",
+   "ttl": "c/supplier.ttl",
+   "jsonld": "c/supplier.jsonld",
+   "md": "c/supplier.md"
+  }
+ ],
+ "classes": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bidder",
+   "id": "Bidder",
+   "name": "Bidder",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Bidder.html",
+   "json": "o/Bidder.json",
+   "ttl": "o/Bidder.ttl",
+   "jsonld": "o/Bidder.jsonld",
+   "md": "o/Bidder.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Buyer",
+   "id": "Buyer",
+   "name": "Buyer",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Buyer.html",
+   "json": "o/Buyer.json",
+   "ttl": "o/Buyer.ttl",
+   "jsonld": "o/Buyer.jsonld",
+   "md": "o/Buyer.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Consortium",
+   "id": "Consortium",
+   "name": "Consortium",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Consortium.html",
+   "json": "o/Consortium.json",
+   "ttl": "o/Consortium.ttl",
+   "jsonld": "o/Consortium.jsonld",
+   "md": "o/Consortium.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+   "id": "Organization",
+   "name": "Organization",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Organization.html",
+   "json": "o/Organization.json",
+   "ttl": "o/Organization.ttl",
+   "jsonld": "o/Organization.jsonld",
+   "md": "o/Organization.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Supplier",
+   "id": "Supplier",
+   "name": "Supplier",
+   "kind": "class",
+   "status": "draft",
+   "page": "o/Supplier.html",
+   "json": "o/Supplier.json",
+   "ttl": "o/Supplier.ttl",
+   "jsonld": "o/Supplier.jsonld",
+   "md": "o/Supplier.md"
+  }
+ ],
+ "properties": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/buysIn",
+   "id": "buysIn",
+   "name": "buys in",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/buysIn.html",
+   "json": "o/buysIn.json",
+   "ttl": "o/buysIn.ttl",
+   "jsonld": "o/buysIn.jsonld",
+   "md": "o/buysIn.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/hasMember",
+   "id": "hasMember",
+   "name": "has member",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/hasMember.html",
+   "json": "o/hasMember.json",
+   "ttl": "o/hasMember.ttl",
+   "jsonld": "o/hasMember.jsonld",
+   "md": "o/hasMember.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBid",
+   "id": "madeBid",
+   "name": "made bid",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/madeBid.html",
+   "json": "o/madeBid.json",
+   "ttl": "o/madeBid.ttl",
+   "jsonld": "o/madeBid.jsonld",
+   "md": "o/madeBid.md"
+  },
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/wonAward",
+   "id": "wonAward",
+   "name": "won award",
+   "kind": "object",
+   "status": "draft",
+   "page": "o/wonAward.html",
+   "json": "o/wonAward.json",
+   "ttl": "o/wonAward.ttl",
+   "jsonld": "o/wonAward.jsonld",
+   "md": "o/wonAward.md"
+  }
+ ],
+ "individuals": [],
+ "groups": [],
+ "questions": [
+  {
+   "question": "Which organizations are a buyer in one tender procedure and a supplier in another?",
+   "phrasings": [
+    "Who both buys and sells?",
+    "Welke organisaties zijn zowel aanbestedende dienst als leverancier?"
+   ],
+   "onboarding": true,
+   "answered": false
+  },
+  {
+   "question": "Which kinds of bidder are there?",
+   "phrasings": [],
+   "onboarding": false,
+   "answered": true
+  }
+ ]
+}

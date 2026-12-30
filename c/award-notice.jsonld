@@ -1,0 +1,58 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:award-notice",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Award notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Aankondiging van een gegunde opdracht",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": {
+    "@value": "aankondiging gegunde opdracht",
+    "@language": "nl"
+   },
+   "skos:definition": [
+    {
+     "@value": "A notice that says who won a tender procedure, for each of its lots.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een aankondiging waarin per perceel staat wie een aanbesteding heeft gewonnen.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:notice"
+   },
+   "skos:related": {
+    "@id": "tender:award"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:closeMatch": {
+    "@id": "epo:ResultNotice"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "AGO",
+    "@type": "tender:notice-codes"
+   }
+  }
+ ]
+}

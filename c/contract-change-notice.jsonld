@@ -1,0 +1,58 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "epo": "http://data.europa.eu/a4g/ontology#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:contract-change-notice",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Contract change notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Aankondiging van een wijziging",
+     "@language": "nl"
+    }
+   ],
+   "skos:altLabel": {
+    "@value": "contract modification notice",
+    "@language": "en"
+   },
+   "skos:definition": [
+    {
+     "@value": "A notice that a contract was changed after it was signed.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een aankondiging dat een overeenkomst na de ondertekening is gewijzigd.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:notice"
+   },
+   "skos:related": {
+    "@id": "tender:contract"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:closeMatch": {
+    "@id": "epo:ContractModificationNotice"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "AAW",
+    "@type": "tender:notice-codes"
+   }
+  }
+ ]
+}

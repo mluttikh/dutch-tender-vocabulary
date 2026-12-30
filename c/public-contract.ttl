@@ -1,0 +1,14 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:public-contract
+    a skos:Concept ;
+    skos:prefLabel "Public contract"@en,
+        "Overheidsopdracht"@nl ;
+    skos:definition "A contract in which a buyer pays a supplier for works, goods or services."@en,
+        "Een overeenkomst waarin een aanbestedende dienst een leverancier betaalt voor werken, leveringen of diensten."@nl ;
+    skos:broader tender:contract ;
+    skos:inScheme tender:contracts ;
+    adms:status admsstatus:UnderDevelopment .

@@ -1,0 +1,108 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBy",
+ "page": "o/madeBy.html",
+ "name": "made by",
+ "kind": "object",
+ "id": "madeBy",
+ "path": "vocab/tendering/_ontology/madeBy.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "made by",
+  "nl": "gedaan door"
+ },
+ "definitions": {
+  "en": "The organization that made the bid.",
+  "nl": "De organisatie die de inschrijving deed."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/madeBid"
+ ],
+ "characteristics": [],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization",
+  "forward": {
+   "min": 1,
+   "max": null
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-many",
+  "text": "Each Bid links to at least one Organization; each Organization is linked from any number of Bids.",
+  "short": "at least one Organization per Bid; any number of Bids per Organization",
+  "toWords": "at least one Organization"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Bid"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "made by links Bid to Organization."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Bid links to at least one Organization; each Organization is linked from any number of Bids (many-to-many)."
+  },
+  {
+   "aspect": "is",
+   "text": "The other direction is made bid."
+  }
+ ]
+}

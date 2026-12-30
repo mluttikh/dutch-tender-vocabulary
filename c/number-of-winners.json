@@ -1,0 +1,71 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/number-of-winners",
+ "page": "c/number-of-winners.html",
+ "name": "Number of winners",
+ "kind": "term",
+ "id": "number-of-winners",
+ "path": "vocab/contracts/number-of-winners.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Number of winners",
+  "nl": "Aantal winnaars"
+ },
+ "definitions": {
+  "en": "How many suppliers won a lot.",
+  "nl": "Hoeveel leveranciers een perceel hebben gewonnen."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/supplier"
+ ],
+ "codes": [],
+ "mappings": [],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Number of winners is a top term of Awards and contracts."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award and Supplier."
+  }
+ ]
+}

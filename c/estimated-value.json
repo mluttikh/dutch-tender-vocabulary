@@ -1,0 +1,85 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/estimated-value",
+ "page": "c/estimated-value.html",
+ "name": "Estimated value",
+ "kind": "term",
+ "id": "estimated-value",
+ "path": "vocab/contracts/estimated-value.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Estimated value",
+  "nl": "Geraamde waarde"
+ },
+ "definitions": {
+  "en": "What the buyer expects the contract to cost, before there are any bids.",
+  "nl": "Wat de opdracht volgens de aanbestedende dienst gaat kosten, voordat er inschrijvingen zijn."
+ },
+ "synonyms": {
+  "nl": [
+   "raming"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/placeholder-amount",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/tender-procedure"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#hasEstimatedValue",
+   "name": "has Estimated Value",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Estimated value is a top term of Awards and contracts."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award value, Placeholder amount and Tender procedure."
+  }
+ ]
+}

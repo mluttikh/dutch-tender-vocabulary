@@ -1,0 +1,92 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-maximum",
+ "page": "c/framework-maximum.html",
+ "name": "Framework maximum",
+ "kind": "term",
+ "id": "framework-maximum",
+ "path": "vocab/contracts/framework-maximum.ttl",
+ "module": {
+  "id": "contracts",
+  "title": "Awards and contracts"
+ },
+ "labels": {
+  "en": "Framework maximum",
+  "nl": "Maximumwaarde van een raamovereenkomst"
+ },
+ "definitions": {
+  "en": "The most that can be ordered under a framework agreement, by all suppliers in it together.",
+  "nl": "Het hoogste bedrag dat binnen een raamovereenkomst besteld kan worden, bij alle leveranciers samen."
+ },
+ "synonyms": {
+  "en": [
+   "framework ceiling"
+  ],
+  "nl": [
+   "maximumwaarde"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Count a framework maximum once for each lot, not for each supplier, because the notices repeat it for every winner.",
+   "Use the award value, not the framework maximum, for what a supplier won, because a maximum may never be reached."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/award-value",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/framework-agreement"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://data.europa.eu/a4g/ontology#hasFrameworkAgreementMaximumValue",
+   "name": "has Framework Agreement Maximum Value",
+   "code": "",
+   "from": "eProcurement Ontology (ePO) 5.2.0",
+   "definition": ""
+  }
+ ],
+ "classes": [],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Awards and contracts"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Framework maximum is a top term of Awards and contracts."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Award value and Framework agreement."
+  }
+ ]
+}

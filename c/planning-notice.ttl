@@ -1,0 +1,18 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:planning-notice
+    a skos:Concept ;
+    skos:prefLabel "Planning notice"@en,
+        "Vooraankondiging"@nl ;
+    skos:altLabel "prior information notice"@en ;
+    skos:definition "A notice in which a buyer says what it plans to buy."@en,
+        "Een aankondiging waarin een aanbestedende dienst laat weten wat die van plan is in te kopen."@nl ;
+    skos:broader tender:notice ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:PlanningNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "VAK"^^tender:notice-codes .

@@ -1,0 +1,104 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/aboutProcedure",
+ "page": "o/aboutProcedure.html",
+ "name": "about procedure",
+ "kind": "object",
+ "id": "aboutProcedure",
+ "path": "vocab/tendering/_ontology/aboutProcedure.ttl",
+ "module": {
+  "id": "tendering",
+  "title": "Tendering"
+ },
+ "labels": {
+  "en": "about procedure",
+  "nl": "over aanbesteding"
+ },
+ "definitions": {
+  "en": "The tender procedure that the notice is about.",
+  "nl": "De aanbesteding waar de publicatie over gaat."
+ },
+ "synonyms": {},
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {},
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "terms": [],
+ "domain": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice"
+   }
+  ]
+ ],
+ "range": [
+  [
+   {
+    "key": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure"
+   }
+  ]
+ ],
+ "superproperties": [],
+ "subproperties": [],
+ "inverse": [],
+ "characteristics": [
+  "functional"
+ ],
+ "same": [],
+ "disjointProperties": [],
+ "chains": [],
+ "relationship": {
+  "from": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice",
+  "to": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/TenderProcedure",
+  "forward": {
+   "min": 1,
+   "max": 1
+  },
+  "reverse": {
+   "min": 0,
+   "max": null
+  },
+  "shape": "many-to-one",
+  "text": "Each Notice links to exactly one Tender procedure; each Tender procedure is linked from any number of Notices.",
+  "short": "exactly one Tender procedure per Notice; any number of Notices per Tender procedure",
+  "toWords": "exactly one Tender procedure"
+ },
+ "usedBy": [
+  {
+   "how": "In the rules of",
+   "keys": [
+    "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Notice"
+   ]
+  }
+ ],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Tendering"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "about procedure links Notice to Tender procedure."
+  },
+  {
+   "aspect": "has",
+   "text": "Each Notice links to exactly one Tender procedure; each Tender procedure is linked from any number of Notices (many-to-one)."
+  }
+ ]
+}

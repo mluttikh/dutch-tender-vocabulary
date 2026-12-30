@@ -1,0 +1,53 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:PublicContract",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Public contract",
+     "@language": "en"
+    },
+    {
+     "@value": "Overheidsopdracht",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A contract in which a buyer pays a supplier for works, goods or services.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een overeenkomst waarin een aanbestedende dienst een leverancier betaalt voor werken, leveringen of diensten.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": {
+    "@id": "tendero:Contract"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:public-contract"
+   },
+   "owl:disjointWith": {
+    "@id": "tendero:Concession"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:contracts"
+   }
+  }
+ ]
+}

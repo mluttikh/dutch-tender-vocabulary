@@ -1,0 +1,107 @@
+{
+ "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/organization",
+ "page": "c/organization.html",
+ "name": "Organization",
+ "kind": "term",
+ "id": "organization",
+ "path": "vocab/parties/organization.ttl",
+ "module": {
+  "id": "parties",
+  "title": "Parties"
+ },
+ "labels": {
+  "en": "Organization",
+  "nl": "Organisatie"
+ },
+ "definitions": {
+  "en": "A company, a public body or an association that can act as one party.",
+  "nl": "Een bedrijf, overheidsinstelling of vereniging die als één partij kan optreden."
+ },
+ "synonyms": {
+  "en": [
+   "organisation"
+  ]
+ },
+ "ai": [],
+ "examples": {
+  "texts": {},
+  "items": []
+ },
+ "scope": {},
+ "usage": {
+  "en": [
+   "Don't recognize an organization by its number in the source, because it has another number as a buyer than as a supplier."
+  ]
+ },
+ "notes": {},
+ "history": {},
+ "sources": [],
+ "status": "draft",
+ "deprecated": false,
+ "replacedBy": null,
+ "replacements": [],
+ "why": "",
+ "paths": [],
+ "things": [],
+ "thingTypes": {},
+ "broader": [],
+ "narrower": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/small-or-medium-enterprise"
+ ],
+ "related": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/bidder",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer",
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/subcontractor"
+ ],
+ "codes": [],
+ "mappings": [
+  {
+   "kind": "Close match",
+   "url": "http://www.w3.org/ns/org#Organization",
+   "name": "Organization",
+   "code": "",
+   "from": "Organization ontology",
+   "definition": ""
+  }
+ ],
+ "classes": [
+  "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/Organization"
+ ],
+ "valueOf": [],
+ "notConfusedWith": [],
+ "mentionedIn": [
+  {
+   "iri": "https://mluttikh.github.io/dutch-tender-vocabulary/def/buyer",
+   "name": "Buyer",
+   "field": "scope"
+  }
+ ],
+ "memberOf": [],
+ "more": [],
+ "usedBy": [],
+ "nonExamples": [],
+ "stewards": [
+  "@mluttikh"
+ ],
+ "where": [
+  "Parties"
+ ],
+ "summary": [
+  {
+   "aspect": "is",
+   "text": "Organization is a top term of Parties."
+  },
+  {
+   "aspect": "has",
+   "text": "It has 1 narrower term: Small or medium-sized enterprise."
+  },
+  {
+   "aspect": "is",
+   "text": "It is related to Bidder, Buyer and Subcontractor."
+  },
+  {
+   "aspect": "is",
+   "text": "In the ontology it is the class Organization."
+  }
+ ]
+}

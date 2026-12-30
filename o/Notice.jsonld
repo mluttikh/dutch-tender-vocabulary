@@ -1,0 +1,65 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/",
+  "tendero": "https://mluttikh.github.io/dutch-tender-vocabulary/def/ontology/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "tendero:Notice",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@value": "Notice",
+     "@language": "en"
+    },
+    {
+     "@value": "Aankondiging",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "An official publication about a tender procedure, such as its start, a correction or its result.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een officiële publicatie over een aanbesteding, zoals de start, een rectificatie of het resultaat.",
+     "@language": "nl"
+    }
+   ],
+   "rdfs:subClassOf": {
+    "@id": "_:b0"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "dcterms:subject": {
+    "@id": "tender:notice"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "tender:tendering"
+   }
+  },
+  {
+   "@id": "_:b0",
+   "@type": "owl:Restriction",
+   "owl:onClass": {
+    "@id": "tendero:TenderProcedure"
+   },
+   "owl:onProperty": {
+    "@id": "tendero:aboutProcedure"
+   },
+   "owl:qualifiedCardinality": {
+    "@value": "1",
+    "@type": "xsd:nonNegativeInteger"
+   }
+  }
+ ]
+}

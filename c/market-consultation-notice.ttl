@@ -1,0 +1,19 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix admsstatus: <http://purl.org/adms/status/> .
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tender: <https://mluttikh.github.io/dutch-tender-vocabulary/def/> .
+
+tender:market-consultation-notice
+    a skos:Concept ;
+    skos:prefLabel "Market consultation notice"@en,
+        "Marktconsultatie"@nl ;
+    skos:definition "A notice in which a buyer asks companies for information or advice, before a tender procedure starts."@en,
+        "Een aankondiging waarin een aanbestedende dienst bedrijven om informatie of advies vraagt, voordat een aanbesteding begint."@nl ;
+    skos:scopeNote "No company can win anything in it."@en,
+        "Een bedrijf kan er niets mee winnen."@nl ;
+    skos:broader tender:notice ;
+    skos:inScheme tender:tendering ;
+    skos:closeMatch epo:PreMarketConsultationNotice ;
+    adms:status admsstatus:UnderDevelopment ;
+    skos:notation "MAC"^^tender:notice-codes .

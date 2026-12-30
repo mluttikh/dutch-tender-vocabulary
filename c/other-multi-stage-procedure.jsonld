@@ -1,0 +1,51 @@
+{
+ "@context": {
+  "adms": "http://www.w3.org/ns/adms#",
+  "admsstatus": "http://purl.org/adms/status/",
+  "procedure-type": "http://publications.europa.eu/resource/authority/procurement-procedure-type/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "tender": "https://mluttikh.github.io/dutch-tender-vocabulary/def/"
+ },
+ "@graph": [
+  {
+   "@id": "tender:other-multi-stage-procedure",
+   "@type": "skos:Concept",
+   "skos:prefLabel": [
+    {
+     "@value": "Other procedure in several stages",
+     "@language": "en"
+    },
+    {
+     "@value": "Andere procedure in meerdere fasen",
+     "@language": "nl"
+    }
+   ],
+   "skos:definition": [
+    {
+     "@value": "A procedure type with rules that the buyer sets itself, in which only companies that got through an earlier stage can send a bid.",
+     "@language": "en"
+    },
+    {
+     "@value": "Een soort procedure met regels die de aanbestedende dienst zelf bepaalt, waarin alleen bedrijven die een eerdere fase doorkwamen kunnen inschrijven.",
+     "@language": "nl"
+    }
+   ],
+   "skos:broader": {
+    "@id": "tender:procedure-type"
+   },
+   "skos:inScheme": {
+    "@id": "tender:tendering"
+   },
+   "skos:closeMatch": {
+    "@id": "procedure-type:oth-mult"
+   },
+   "adms:status": {
+    "@id": "admsstatus:UnderDevelopment"
+   },
+   "skos:notation": {
+    "@value": "Andere procedure in meerdere fasen",
+    "@type": "tender:procedure-names"
+   }
+  }
+ ]
+}
