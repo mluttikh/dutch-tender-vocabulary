@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms by subject · Dutch Tender Vocabulary</title>
+<link rel="stylesheet" href="assets/tokens.css?v=d7d72d23c3">
+<link rel="stylesheet" href="assets/style.css?v=d7d72d23c3">
+<script>(function () {
+  var root = document.documentElement, dark = [], locked = false;
+  root.classList.add("js");
+  for (var i = 0; i < document.styleSheets.length; i++) {
+    var sheet = document.styleSheets[i], rules;
+    try { rules = sheet.cssRules; } catch (e) { locked = locked || /(tokens|style|site|editor)\.css/.test(sheet.href); continue; }
+    for (var j = 0; j < rules.length; j++) {
+      var m = rules[j].media;
+      if (m && /prefers-color-scheme:\s*dark/.test(m.mediaText)) dark.push([m, m.mediaText]);
+    }
+  }
+  function apply() {
+    var t;
+    try { t = localStorage.getItem("termloom-theme"); } catch (e) {}
+    if (locked || (t !== "light" && t !== "dark")) t = "";
+    dark.forEach(function (d) { d[0].mediaText = t ? (t === "dark" ? "all" : "not all") : d[1]; });
+    if (t) root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
+    root.style.colorScheme = t;
+    return t;
+  }
+  window.termloomTheme = function (theme) {
+    if (theme === undefined) return apply();
+    try { if (theme) localStorage.setItem("termloom-theme", theme); else localStorage.removeItem("termloom-theme"); } catch (e) {}
+    theme = apply();
+    dispatchEvent(new Event("termloom-theme"));
+    return theme;
+  };
+  window.termloomTheme.locked = locked; /* pages opened from a file: the browser keeps their rules from scripts */
+  addEventListener("storage", function (e) {
+    if (e.key === "termloom-theme") { apply(); dispatchEvent(new Event("termloom-theme")); }
+  });
+  apply();
+})();</script><script src="assets/search.js?v=d7d72d23c3" defer></script>
+<script src="assets/app.js?v=d7d72d23c3" defer></script>
+<script type="speculationrules">{"prerender": [{"where": {"and": [{"href_matches": {"pathname": "/*.html"}}, {"not": {"href_matches": {"pathname": "/edit/*"}}}, {"not": {"href_matches": {"pathname": "/*/edit/*"}}}, {"not": {"selector_matches": "[target], [download], [rel~=nofollow]"}}]}, "eagerness": "moderate"}]}</script><link rel="alternate" type="application/atom+xml" title="Changes · Dutch Tender Vocabulary" href="feed.xml">
+</head>
+<body class="site" data-root="" data-v="d7d72d23c3">
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="index.html">Dutch Tender Vocabulary</a>    <nav class="site-switch" aria-label="Vocabulary or data"><a href="index.html" aria-current="true">Vocabulary</a><a href="https://mluttikh.github.io/dutch-tender-mart/" title="Dutch tender mart">Data</a></nav><nav class="site-nav" aria-label="Sections">
+      <ul class="nav-list">
+        <li><a href="terms.html" aria-current="page">Terms</a></li>
+        <li class="nav-keep"><details class="nav-menu nav-modules">
+          <summary>Subjects</summary>
+          <ul class="nav-menu-list">
+<li><a href="m/tendering.html">Tendering</a></li><li><a href="m/contracts.html">Awards and contracts</a></li><li><a href="m/parties.html">Parties</a></li>            <li class="nav-all"><a href="progress.html">All 3 subjects, with their progress</a></li>
+          </ul>
+        </details></li>        <li><a href="recent.html">Changes</a></li>        <li class="nav-keep"><details class="nav-menu nav-explore">
+          <summary>Explore</summary>
+          <ul class="nav-menu-list">            <li><a href="sources.html">Sources</a></li>            <li><a href="data/index.html">Data sources</a></li>          </ul>
+        </details></li>      </ul>
+      <details class="nav-menu nav-more js-only" hidden>
+        <summary>More</summary>
+        <ul class="nav-menu-list nav-more-list"></ul>
+      </details>
+    </nav>
+<div class="search js-only">
+  <input id="q" type="search" autocomplete="off" placeholder="Search terms and tables" aria-label="Search terms and tables"    role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results"    data-propose="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=new-term.yml" data-ask="https://github.com/mluttikh/dutch-tender-vocabulary/issues/new?template=term-comment.yml">
+  <div class="search-pop" hidden>
+    <div class="search-facets" hidden>
+      <select id="q-module" aria-label="Only in one subject"></select>
+      <select id="q-status" aria-label="Only with status"></select>
+    </div>
+    <ol id="results" class="results" role="listbox" aria-label="Search results"></ol>
+  </div>
+</div>    <button type="button" class="theme-toggle js-only" data-theme-now="" hidden><span data-for=""><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</span><span data-for="light"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</span><span data-for="dark"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</span></button>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><a href="index.html">Home</a> › Terms</nav>
+<h1>Terms</h1>
+<nav class="page-order" aria-label="Order"><a href="terms.html">A to Z</a><a href="terms-by-subject.html" aria-current="true">By subject</a></nav>
+
+<p class="lead">All 55 terms, by subject. The number and the bar say how many terms are below, at every level.</p>
+<p class="muted">Every term is a draft.</p><div class="toolbar js-only">
+  <button type="button" data-tree="open">Expand all</button>
+  <button type="button" data-tree="close">Collapse all</button>
+</div>
+<ul class="tree root subjects"><li><details open>
+<summary><span class="subject"><a href="m/tendering.html">Tendering</a></span><span class="size" aria-hidden="true"><span style="width: 100.0%"></span></span><span class="count">35<span class="said"> terms below</span></span></summary>
+<ul class="tree"><li><details>
+<summary><span class="subject"><a href="c/procedure-type.html" title="The rules that decide who can bid in a tender procedure and whether the buyer can negotiate.">Procedure type</a></span><span class="size" aria-hidden="true"><span style="width: 34.3%"></span></span><span class="count">12<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/competitive-dialogue.html" title="A procedure type in which the buyer discusses possible solutions with selected companies before they make their final bid.">Competitive dialogue</a></li><li><a href="c/competitive-procedure-with-negotiation.html" title="A procedure type in which the buyer selects companies and can negotiate with them about their first bids.">Competitive procedure with negotiation</a></li><li><a href="c/competitive-tendering.html" title="A procedure type for running public transport, under the European rules for passenger transport by rail and road.">Competitive tendering for public transport</a></li><li><a href="c/iib-services-procedure.html" title="A procedure type for services that the European rules of 2004 freed from most of their requirements, such as health care, education and legal advice.">IIB services procedure</a></li><li><a href="c/innovation-partnership.html" title="A procedure type in which the buyer has something developed that isn&#39;t on the market yet, and buys the result from the same company.">Innovation partnership</a></li><li><a href="c/negotiated-procedure-without-prior-call.html" title="A procedure type in which the buyer negotiates with one or more companies of its choice, without first announcing the contract.">Negotiated procedure without prior call for competition</a></li><li><a href="c/open-house-procedure.html" title="A procedure type in which every company that meets the conditions gets a contract, without a choice between them.">Open house procedure</a></li><li><a href="c/open-procedure.html" title="A procedure type in which any interested company can bid at once.">Open procedure</a></li><li><a href="c/other-one-stage-procedure.html" title="A procedure type with rules that the buyer sets itself, in which every company can send a bid at once.">Other procedure in one stage</a></li><li><a href="c/other-multi-stage-procedure.html" title="A procedure type with rules that the buyer sets itself, in which only companies that got through an earlier stage can send a bid.">Other procedure in several stages</a></li><li><a href="c/private-procedure.html" title="A procedure type in which the buyer asks one or a few companies of its own choice for a bid, without a public call.">Private procedure</a></li><li><a href="c/restricted-procedure.html" title="A procedure type in which any company can ask to take part, but only the companies that the buyer selects can bid.">Restricted procedure</a></li></ul></details></li>
+<li><details>
+<summary><span class="subject"><a href="c/notice.html" title="An official publication about a tender procedure, such as its start, a correction or its result.">Notice</a></span><span class="size" aria-hidden="true"><span style="width: 20.0%"></span></span><span class="count">7<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/award-notice.html" title="A notice that says who won a tender procedure, for each of its lots.">Award notice</a></li><li><a href="c/contract-change-notice.html" title="A notice that a contract was changed after it was signed.">Contract change notice</a></li><li><a href="c/contract-notice.html" title="A notice that starts a tender procedure and says how companies can bid or ask to take part.">Contract notice</a></li><li><a href="c/correction-notice.html" title="A notice that changes or adds to an earlier notice of the same tender procedure.">Correction notice</a></li><li><a href="c/early-termination-notice.html" title="A notice that a tender procedure, or a part of it, stopped without an award.">Early termination notice</a></li><li><a href="c/market-consultation-notice.html" title="A notice in which a buyer asks companies for information or advice, before a tender procedure starts.">Market consultation notice</a></li><li><a href="c/planning-notice.html" title="A notice in which a buyer says what it plans to buy.">Planning notice</a></li></ul></details></li>
+</ul><ul class="single"><li><a href="c/award-criterion.html" title="What a buyer compares bids on to choose the best one, such as the price or the quality.">Award criterion</a></li><li><a href="c/bid.html" title="The offer that a company makes in a tender procedure, to deliver what the buyer asks for.">Bid</a></li><li><a href="c/call-for-competition.html" title="A public request to companies to bid for a contract, or to ask to take part.">Call for competition</a></li><li><a href="c/dynamic-purchasing-system.html" title="An electronic system for buying common things, which new suppliers can join for as long as it runs.">Dynamic purchasing system</a></li><li><a href="c/highest-bid.html" title="The highest amount for which a company offered to deliver a lot.">Highest bid</a></li><li><a href="c/hiring-website.html" title="A website where buyers ask for temporary staff, and that publishes each assignment as a tender procedure of its own.">Hiring website</a></li><li><a href="c/lot.html" title="A part of what is bought in a tender procedure, for which companies can bid separately.">Lot</a></li><li><a href="c/lowest-bid.html" title="The lowest amount for which a company offered to deliver a lot.">Lowest bid</a></li><li><a href="c/number-of-bids.html" title="How many bids a buyer received for a lot.">Number of bids</a></li><li><a href="c/product-code.html" title="A code from the Common Procurement Vocabulary (CPV) of the European Union for the kind of goods, services or works that is bought.">Product code</a></li><li><a href="c/submission-deadline.html" title="The last moment at which a company can send in its bid or its request to take part.">Submission deadline</a></li><li><a href="c/tender-procedure.html" title="The steps by which a buyer announces what it needs, receives bids, and chooses who gets the contract.">Tender procedure</a></li><li><a href="c/time-to-bid.html" title="The time between the contract notice and the last day on which a company can send in its bid.">Time to bid</a></li><li><a href="c/time-to-contract.html" title="The time between the contract notice of a tender procedure and the day on which the contract is signed.">Time to contract</a></li></ul></details></li>
+<li><details open>
+<summary><span class="subject"><a href="m/contracts.html">Awards and contracts</a></span><span class="size" aria-hidden="true"><span style="width: 37.1%"></span></span><span class="count">13<span class="said"> terms below</span></span></summary>
+<ul class="tree"><li><details>
+<summary><span class="subject"><a href="c/contract.html" title="An agreement between a buyer and a supplier with binding promises on both sides.">Contract</a></span><span class="size" aria-hidden="true"><span style="width: 11.4%"></span></span><span class="count">4<span class="said"> terms below</span></span></summary>
+<ul class="tree"><li><details>
+<summary><span class="subject"><a href="c/public-contract.html" title="A contract in which a buyer pays a supplier for works, goods or services.">Public contract</a></span><span class="size" aria-hidden="true"><span style="width: 2.9%"></span></span><span class="count">1<span class="said"> term below</span></span></summary>
+<ul class="single"><li><a href="c/contract-under-dynamic-purchasing-system.html" title="A public contract for which only the suppliers in a dynamic purchasing system can bid.">Contract under a dynamic purchasing system</a></li></ul></details></li>
+</ul><ul class="single"><li><a href="c/concession.html" title="A contract in which the supplier may run a work or a service and earns from its use, and also bears the risk of that.">Concession</a></li><li><a href="c/framework-agreement.html" title="A contract that sets the terms for orders that a buyer can place later, in a fixed period, without saying how many there will be.">Framework agreement</a></li></ul></details></li>
+</ul><ul class="single"><li><a href="c/award.html" title="The buyer&#39;s choice of one supplier for one lot.">Award</a></li><li><a href="c/award-date.html" title="The day on which the buyer chose the supplier.">Award date</a></li><li><a href="c/award-value.html" title="The amount for which a supplier won a lot.">Award value</a></li><li><a href="c/contract-date.html" title="The day on which a contract was signed.">Contract date</a></li><li><a href="c/estimated-value.html" title="What the buyer expects the contract to cost, before there are any bids.">Estimated value</a></li><li><a href="c/framework-maximum.html" title="The most that can be ordered under a framework agreement, by all suppliers in it together.">Framework maximum</a></li><li><a href="c/number-of-winners.html" title="How many suppliers won a lot.">Number of winners</a></li><li><a href="c/placeholder-amount.html" title="An amount, such as 1 euro, that was only entered because the form asked for one.">Placeholder amount</a></li></ul></details></li>
+<li><details open>
+<summary><span class="subject"><a href="m/parties.html">Parties</a></span><span class="size" aria-hidden="true"><span style="width: 20.0%"></span></span><span class="count">7<span class="said"> terms below</span></span></summary>
+<ul class="tree"><li><details>
+<summary><span class="subject"><a href="c/bidder.html" title="An organization in the role of one that made a bid.">Bidder</a></span><span class="size" aria-hidden="true"><span style="width: 5.7%"></span></span><span class="count">2<span class="said"> terms below</span></span></summary>
+<ul class="single"><li><a href="c/consortium.html" title="A group of organizations that makes one bid together.">Consortium</a></li><li><a href="c/supplier.html" title="A bidder that won a lot.">Supplier</a></li></ul></details></li>
+<li><details>
+<summary><span class="subject"><a href="c/organization.html" title="A company, a public body or an association that can act as one party.">Organization</a></span><span class="size" aria-hidden="true"><span style="width: 2.9%"></span></span><span class="count">1<span class="said"> term below</span></span></summary>
+<ul class="single"><li><a href="c/small-or-medium-enterprise.html" title="A company with fewer than 250 people, and with a yearly turnover or balance sheet below the limits of the European Union.">Small or medium-sized enterprise</a></li></ul></details></li>
+</ul><ul class="single"><li><a href="c/buyer.html" title="An organization in the role of the one that buys in a tender procedure.">Buyer</a></li><li><a href="c/subcontractor.html" title="An organization that does a part of the work for the supplier, and has no contract with the buyer.">Subcontractor</a></li></ul></details></li>
+</ul>
+</main>
+<footer class="wrap foot">
+  <span>Dutch Tender Vocabulary · version 0.2.0 (f5ffb58) · built 2027-01-02<br>License: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · Made from <a href="https://www.tenderned.nl/cms/nl/aanbesteden-in-cijfers/datasets-aanbestedingen">TenderNed</a>, <a href="https://github.com/OP-TED/ePO">names from the eProcurement Ontology (ePO) 5.2.0, © European Union, EUPL 1.2</a>, <a href="http://publications.europa.eu/resource/authority/procurement-procedure-type">names of procedure types from the EU Vocabularies, © European Union</a></span>
+  <div class="theme-switch js-only" role="group" aria-label="Theme">
+    <button type="button" data-theme-choice="" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>System</button><button type="button" data-theme-choice="light" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>Light</button><button type="button" data-theme-choice="dark" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>Dark</button>
+  </div>
+  <span><a href="feedback.html">How to give feedback</a> · <a href="picker.html">Use these terms in your forms</a> · made with termloom 0.26.0</span>
+</footer>
+</body>
+</html>
